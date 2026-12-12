@@ -1,0 +1,9 @@
+pin;name;candidate_net;constraint
+1;VCC1;LOGIC_3V3;"local decoupling; rail TBD"
+2;IN+;PERMIT_ACTIVE_HIGH;"defined low on reset; HW gate"
+3;IN-;VETO_ACTIVE_HIGH;"defined high on reset; HW trip"
+4;GND1;GND_IC;input side only
+5;VCC2;FLOAT_DRV_SUPPLY;"independent 12V class; supervisor TBD"
+6;OUTH;GATE_ON_BUS;individual R_on to each gate
+7;OUTL;GATE_OFF_BUS;individual R_off to each gate
+8;VEE2;SOURCE_KELVIN;"never general ground; decoupling to VCC2"

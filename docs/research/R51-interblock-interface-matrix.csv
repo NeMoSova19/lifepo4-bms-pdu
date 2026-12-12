@@ -1,0 +1,160 @@
+signal_or_path;source;destination;type;constraint;blockers
+B_PLUS;BATTERY;MAIN_SWITCH;power;"common fuse; total current and charging direction";BL05/06/07
+B_MINUS;BATTERY;CURRENT_TEMP;power;"battery side shunt; no chassis bypass";BL05/10
+P_MINUS;CURRENT_TEMP;MOTOR/AUX/CHARGE;power;"load side shunt; separate returns to node";BL05/10/13
+PROTECTED_BUS;MAIN_SWITCH;MOTOR/AUX/CHARGE;power;"after common pair; charger may energize bus";BL06/07
+BAT_SENSE;BATTERY;PAC_CORE;analog;separate protected Kelvin sense to BAT;BL02/10
+PACK_COMMON_SENSE;PROTECTED_BUS;PAC_CORE;analog;PACK+ dedicated input, not MOTOR voltage;BL02/07
+VIN;BATTERY;BMS_POWER;power;upstream supply through protection, reference TBD;BL02
+GND_IC;B_MINUS via reference TBD;PAC_CORE;reference;"VSS+EP; controlled joining to GND_DC_DC";BL02/10
+GND_DC_DC;BMS_POWER;B_MINUS reference TBD;reference;"switching returns; not arbitrary isolated ground";BL02/10
+VP;BMS_POWER;PAC_CORE / BMS auxiliary supplies;power;12 V nominal, verify power margin;BL02/06
+LOGIC_3V3;BMS_POWER;HW_SAFETY / ADC / BAL control;power;"switched peripheral rail; not shorted to VCCIO";BL02/11
+VCCIO;PAC_CORE;PAC GPIO;power;"internal rail; no assumed external load";BL02/11
+VCC33;PAC_CORE;analog reference domain;power;not tied to VCCIO;BL02
+VCP;PAC_CORE;PAC gate subsystem;power;"no external load; CVCP connection verify";BL02/06
+CHG_DRV;PAC_CORE;HW_SAFETY;floating analog;BAT-referenced level sense, no CMOS direct;BL06
+DSG_DRV;PAC_CORE;HW_SAFETY;floating analog;"PACK+ referenced; source follower/reset inhibit unresolved";BL06
+FUSE_DRV;PAC_CORE;HW_SAFETY;analog output;"VP-level output; not coil/logic direct";BL06/07
+ISNSP_KELVIN / ISNSN_KELVIN;CURRENT_TEMP;PAC_CORE;analog pair;polarity, filter, comparator transfer TBD;BL05
+HW_GLOBAL_OK;HW_SAFETY;all drivers / BAL;hardware permit;actual detection and fail-off circuit TBD;BL06
+CHG_OK / DSG_OK;HW_SAFETY;MAIN_SWITCH / HW_SAFETY;hardware permit;"derived from floating outputs; not GPIO flags";BL06
+HARNESS_OK_HW;J_ID + detection logic;HW_SAFETY / BAL;hardware permit;"presence interlock direct; parity/ID validation via firmware separate; physical proof TBD";BL03/06
+CHARGE_CONNECTED_VALID / CONNECTED;CHARGE_PORT;HW_SAFETY;hardware status;"unknown prohibits motor/pre/charge; independent of I2C";BL07
+MOTOR_OFF_HW;MOTOR_BRANCH;HW_SAFETY / CHARGE_PORT;hardware status;"physical main + pre OFF, voltage discharge/backfeed; not command";BL07/08
+PRE_WINDOW_HW;HW_SAFETY;PRE branch;hardware permit;independent timeout, no indefinite overlap;BL07/08
+DRIVER_POWER_OK;floating supervisors;HW_SAFETY;hardware permit;each supply must meet VGS margin, local fail-off;BL06
+MOTOR_REQ;PAC_CORE PG0;HW_SAFETY;request;"default OFF; cannot override veto";BL06/11
+AUX_REQ;PAC_CORE PG1;HW_SAFETY;request;"optional variant; default OFF";BL06/11
+CHARGE_REQ;PAC_CORE PG2;HW_SAFETY;request;default OFF;BL07/11
+PRE_REQ;PAC_CORE PG3;HW_SAFETY;request;default OFF;BL07/11
+BAL_A_REQ;PAC_CORE PF2;BAL;request;mutual exclusion plus global veto;BL04/06
+BAL_B_REQ;PAC_CORE PF3;BAL;request;mutual exclusion plus global veto;BL04/06
+BAL_BANK_A_SINK;BAL control;odd LED cathodes;power control;"distinct bank; no BATN tie";BL04
+BAL_BANK_B_SINK;BAL control;even LED cathodes;power control;"distinct bank; no BATN tie";BL04
+MOTOR_PERMIT_HW;HW_SAFETY;MOTOR driver;hardware permit;independent local trip and charger veto;BL06/07
+AUX_PERMIT_HW;HW_SAFETY;AUX driver;hardware permit;"independent local trip; no guarantee hold-up";BL06/07
+CHARGE_PERMIT_HW;HW_SAFETY;CHARGE driver;hardware permit;"motor off proof; charger source isolation";BL06/07
+PRE_PERMIT_HW;HW_SAFETY;PRE driver;hardware permit;timeout and controlled overlap;BL06/07
+LOCAL_MOTOR_OK / AUX_OK / CHARGE_OK;branch comparators;HW_SAFETY;hardware permit;"direct physical veto; separate diagnostic copies";BL05/07
+DRIVE_ENABLE;system interlock;external drives;interface;"no assigned physical output; requires new request, feedback and system agreement";BL08/11/14
+SYS_READY_STATUS;system interlock;PAC PF6;status;not hardware permit or proof of brake readiness;BL08/11
+CHARGE_CONTEXT_SAFE_STATUS;CHARGE_PORT;PAC PF7;status;diagnostic mirror only;BL07/11
+HW_FAULT_STATUS;HW_SAFETY;PAC PD4;status;diagnostic mirror only;BL06/11
+MOTOR_OUT;MOTOR_BRANCH;drives;power;"120A/180s and 150A/10s; no regen requested but reverse energy possible";BL07/08
+AUX_OUT;AUX_BRANCH;external converters;power;"raw battery; optional; no on-board DC/DC for computers";BL07/08
+CHARGE_PORT;charger;CHARGE branch;power;"CC/CV; reverse blocking and detect unknown";BL07/08
+MOTOR_V_SENSE;MOTOR branch divider;PAC AD3;analog;"not PACK+; scale, clamps and discharge feedback TBD";BL07/11
+AUX_V_SENSE;AUX divider;PAC AD1;analog;"defined state if absent; scale TBD";BL08/11
+CHARGE_V_SENSE;CHARGE divider;PAC AD2;analog;not sole proof of charger connection;BL07/11
+I2C_SCL / I2C_SDA;PAC PE0/PE1;ADS1115 A/B, TCA9539;bus;"voltage levels / addresses / pullups / reset; no critical trip";BL11
+NTC_CHG / NTC_DSG;temperature sensors;PAC AD4/AD5;analog;calibration, protection, freshness TBD;BL11/12
+CAN_TX / CAN_RX;PAC PD0/PD5;ISO1042;logic;"optional; prevent backfeed when absent or off";BL11/13
+GND_CAN;isolated DC/DC;CAN transceiver bus side;reference;not tied to P_MINUS or GND_IC by default;BL10/13
+CANH / CANL;ISO1042;CAN connector;bus;optional, termination and TVS TBD;BL09/13/14
+SWDIO / SWCLK;PAC PF1/PF0;service header;logic;no earthed programmer on live pack without suitable isolation;BL10/11/13
+EXTCLK_RESERVE;clock option;PAC PE2;logic;SDK and clock accuracy TBD;BL02/11
+COOLANT_OK;independent cooling system;status input;status;"pump not powered from VP; hardware thermal limits TBD";BL12
+CHASSIS_SHIELD;chassis / cable shields;enclosure/plate;reference;no assumed B_MINUS or P_MINUS bond;BL09/10/13
+V0 -> VB_FILT_0;J_S:1;PAC VB0;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V1 -> VB_FILT_1;J_S:2;PAC VB1;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V2 -> VB_FILT_2;J_S:3;PAC VB2;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V3 -> VB_FILT_3;J_S:4;PAC VB3;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V4 -> VB_FILT_4;J_S:5;PAC VB4;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V5 -> VB_FILT_5;J_S:6;PAC VB5;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V6 -> VB_FILT_6;J_S:7;PAC VB6;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V7 -> VB_FILT_7;J_S:8;PAC VB7;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V8 -> VB_FILT_8;J_S:9;PAC VB8;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V9 -> VB_FILT_9;J_S:10;PAC VB9;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V10 -> VB_FILT_10;J_S:11;PAC VB10;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V11 -> VB_FILT_11;J_S:12;PAC VB11;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V12 -> VB_FILT_12;J_S:13;PAC VB12;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V13 -> VB_FILT_13;J_S:14;PAC VB13;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V14 -> VB_FILT_14;J_S:15;PAC VB14;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V15 -> VB_FILT_15;J_S:16;PAC VB15;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V16 -> VB_FILT_16;J_S:17;PAC VB16;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V17 -> VB_FILT_17;J_S:18;PAC VB17;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V18 -> VB_FILT_18;J_S:19;PAC VB18;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V19 -> VB_FILT_19;J_S:20;PAC VB19;analog;"RC separate from balance power; harness mapping R49";BL03/04
+V20 -> VB_FILT_20;J_S:21;PAC VB20;analog;"RC separate from balance power; harness mapping R49";BL03/04
+A1_N;J_BAL / channel 1;ETA1 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A1_C;J_BAL / channel 1;ETA1 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A1_P;J_BAL / channel 1;ETA1 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A2_N;J_BAL / channel 2;ETA2 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A2_C;J_BAL / channel 2;ETA2 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A2_P;J_BAL / channel 2;ETA2 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A3_N;J_BAL / channel 3;ETA3 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A3_C;J_BAL / channel 3;ETA3 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A3_P;J_BAL / channel 3;ETA3 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A4_N;J_BAL / channel 4;ETA4 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A4_C;J_BAL / channel 4;ETA4 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A4_P;J_BAL / channel 4;ETA4 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A5_N;J_BAL / channel 5;ETA5 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A5_C;J_BAL / channel 5;ETA5 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A5_P;J_BAL / channel 5;ETA5 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A6_N;J_BAL / channel 6;ETA6 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A6_C;J_BAL / channel 6;ETA6 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A6_P;J_BAL / channel 6;ETA6 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A7_N;J_BAL / channel 7;ETA7 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A7_C;J_BAL / channel 7;ETA7 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A7_P;J_BAL / channel 7;ETA7 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A8_N;J_BAL / channel 8;ETA8 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A8_C;J_BAL / channel 8;ETA8 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A8_P;J_BAL / channel 8;ETA8 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A9_N;J_BAL / channel 9;ETA9 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A9_C;J_BAL / channel 9;ETA9 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A9_P;J_BAL / channel 9;ETA9 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A10_N;J_BAL / channel 10;ETA10 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A10_C;J_BAL / channel 10;ETA10 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A10_P;J_BAL / channel 10;ETA10 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A11_N;J_BAL / channel 11;ETA11 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A11_C;J_BAL / channel 11;ETA11 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A11_P;J_BAL / channel 11;ETA11 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A12_N;J_BAL / channel 12;ETA12 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A12_C;J_BAL / channel 12;ETA12 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A12_P;J_BAL / channel 12;ETA12 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A13_N;J_BAL / channel 13;ETA13 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A13_C;J_BAL / channel 13;ETA13 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A13_P;J_BAL / channel 13;ETA13 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A14_N;J_BAL / channel 14;ETA14 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A14_C;J_BAL / channel 14;ETA14 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A14_P;J_BAL / channel 14;ETA14 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A15_N;J_BAL / channel 15;ETA15 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A15_C;J_BAL / channel 15;ETA15 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A15_P;J_BAL / channel 15;ETA15 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A16_N;J_BAL / channel 16;ETA16 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A16_C;J_BAL / channel 16;ETA16 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A16_P;J_BAL / channel 16;ETA16 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A17_N;J_BAL / channel 17;ETA17 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A17_C;J_BAL / channel 17;ETA17 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A17_P;J_BAL / channel 17;ETA17 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A18_N;J_BAL / channel 18;ETA18 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A18_C;J_BAL / channel 18;ETA18 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A18_P;J_BAL / channel 18;ETA18 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A19_N;J_BAL / channel 19;ETA19 BATN;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A19_C;J_BAL / channel 19;ETA19 BATC;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+A19_P;J_BAL / channel 19;ETA19 BATP;floating power;"local isolated terminal; active only for k<N; NC otherwise";BL03/04
+NTC_BAT1;external sensor/feedback or strap;ADS1115_A:0;telemetry;"input only; non-primary protection; verify physical level";BL11
+NTC_BAT2;external sensor/feedback or strap;ADS1115_A:1;telemetry;"input only; non-primary protection; verify physical level";BL11
+NTC_BAT3;external sensor/feedback or strap;ADS1115_A:2;telemetry;"input only; non-primary protection; verify physical level";BL11
+NTC_SHUNT;external sensor/feedback or strap;ADS1115_A:3;telemetry;"input only; non-primary protection; verify physical level";BL11
+NTC_PLATE;external sensor/feedback or strap;ADS1115_B:0;telemetry;"input only; non-primary protection; verify physical level";BL11
+I_MOTOR_TELEM;external sensor/feedback or strap;ADS1115_B:1;telemetry;"input only; non-primary protection; verify physical level";BL11
+I_AUX_TELEM;external sensor/feedback or strap;ADS1115_B:2;telemetry;"input only; non-primary protection; verify physical level";BL11
+I_CHARGE_TELEM;external sensor/feedback or strap;ADS1115_B:3;telemetry;"input only; non-primary protection; verify physical level";BL11
+ID0;external sensor/feedback or strap;TCA9539:0;telemetry;"input only; non-primary protection; verify physical level";BL11
+ID1;external sensor/feedback or strap;TCA9539:1;telemetry;"input only; non-primary protection; verify physical level";BL11
+ID2;external sensor/feedback or strap;TCA9539:2;telemetry;"input only; non-primary protection; verify physical level";BL11
+ID3;external sensor/feedback or strap;TCA9539:3;telemetry;"input only; non-primary protection; verify physical level";BL11
+PARITY;external sensor/feedback or strap;TCA9539:4;telemetry;"input only; non-primary protection; verify physical level";BL11
+PRESENCE_STATUS;external sensor/feedback or strap;TCA9539:5;telemetry;"input only; non-primary protection; verify physical level";BL11
+AUX_PRESENT;external sensor/feedback or strap;TCA9539:6;telemetry;"input only; non-primary protection; verify physical level";BL11
+CAN_PRESENT;external sensor/feedback or strap;TCA9539:7;telemetry;"input only; non-primary protection; verify physical level";BL11
+MOTOR_MAIN_FB;external sensor/feedback or strap;TCA9539:8;telemetry;"input only; non-primary protection; verify physical level";BL11
+PRE_OFF_FB;external sensor/feedback or strap;TCA9539:9;telemetry;"input only; non-primary protection; verify physical level";BL11
+AUX_PGOOD;external sensor/feedback or strap;TCA9539:10;telemetry;"input only; non-primary protection; verify physical level";BL11
+CHARGE_FB;external sensor/feedback or strap;TCA9539:11;telemetry;"input only; non-primary protection; verify physical level";BL11
+LOCAL_MOTOR_FAULT;external sensor/feedback or strap;TCA9539:12;telemetry;"input only; non-primary protection; verify physical level";BL11
+LOCAL_AUX_FAULT;external sensor/feedback or strap;TCA9539:13;telemetry;"input only; non-primary protection; verify physical level";BL11
+LOCAL_CHARGE_FAULT;external sensor/feedback or strap;TCA9539:14;telemetry;"input only; non-primary protection; verify physical level";BL11
+COOLANT_OK;external sensor/feedback or strap;TCA9539:15;telemetry;"input only; non-primary protection; verify physical level";BL11

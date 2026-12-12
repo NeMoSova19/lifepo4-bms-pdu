@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.kicad_sch -text diff whitespace=cr-at-eol
+*.kicad_pcb -text diff whitespace=cr-at-eol
+*.kicad_mod -text diff whitespace=cr-at-eol
+*.kicad_sym -text diff whitespace=cr-at-eol
+*.kicad_pro -text diff whitespace=cr-at-eol
+sym-lib-table -text diff whitespace=cr-at-eol
+fp-lib-table -text diff whitespace=cr-at-eol
+*.png binary
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.cir text eol=lf

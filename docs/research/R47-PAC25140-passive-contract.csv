@@ -1,0 +1,17 @@
+Component;Node_A;Node_B;Nominal_or_constraint;Status
+CVCC33;VCC33;GND_IC;2.2–10uF;DS table3
+CVCC18;VCC18;GND_IC;2.2–4.7uF;DS table3
+CVCORE;VCORE;GND_IC;2.2–10uF;DS table3
+CVCCIO;VCCIO;GND_IC;2.2–10uF;DS table3
+CVSYS;VSYS;GND_IC;4.7–10uF >=10V;DS table3/27
+CVP1;VP;GND_IC;10uF;DS table27
+CVP2;VP;GND_IC;100uF;DS table27
+CVIN1;VIN;GND_IC;>=1uF 200V;DS table27
+CVIN2;VIN;GND_IC;100nF 200V;DS table27
+CVIN3;VIN;GND_IC;>=22uF 200V;DS table27
+CBST;BST;SRC;>=2.2uF;DS table27
+CVCP;VCP;VIN;"0.47uF; rating TBD";verify BAT/VIN
+RREGO;REGO;VSYS;TBD;"connection textual p15; value open"
+RCS;CSM_SIDE;VP;TBD;"p14/table1; value open"
+LBUCK;SW_BUCK;CSM_SIDE;100uH;"candidate topology; verify Fig3"
+DBUCK;GND_DC_DC (anode);SW_BUCK (cathode);TBD;"candidate topology; verify Fig3"

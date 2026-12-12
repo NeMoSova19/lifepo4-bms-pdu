@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "При цитировании укажите исходный проект, автора и идентификатор использованного коммита."
+title: "LiFePO4 BMS/PDU для электрической тележки"
+type: software
+authors:
+  - name: NeMoSova19
+    website: https://github.com/NeMoSova19
+repository-code: https://github.com/NeMoSova19/lifepo4-bms-pdu
+url: https://github.com/NeMoSova19/lifepo4-bms-pdu
+license-url: https://github.com/NeMoSova19/lifepo4-bms-pdu/blob/main/LICENSE
+abstract: "Исследования, расчёты и каркас KiCad для универсальной системы управления LiFePO4-батареей и распределения питания."
+keywords:
+  - LiFePO4
+  - BMS
+  - PDU
+  - KiCad
+  - PAC25140
+  - ETA3000D2I

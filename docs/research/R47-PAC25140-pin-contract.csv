@@ -1,0 +1,70 @@
+Pin;Existing_symbol;Logical_net_or_role;Connection_or_constraint;Status
+1;PF1;SWDIO;"PF1 R18; implementation TBD";partial
+2;PF0;SWCLK;"PF0 R18; implementation TBD";partial
+3;VCC33;VCC33;"C to VSS; 2.2–10uF";DS text
+4;PG0;IO_TBD;R50 pin mux and safety allocation;open
+5;PG1;IO_TBD;R50 pin mux and safety allocation;open
+6;PG2;IO_TBD;R50 pin mux and safety allocation;open
+7;PG3;IO_TBD;R50 pin mux and safety allocation;open
+8;PB;PB_WAKE_TBD;wake circuit TBD;open
+9;AIO0;AIO0_TBD;analog circuit TBD;open
+10;ISNSN;ISNSN_KELVIN;polarity / filter TBD R42;open
+11;ISNSP;ISNSP_KELVIN;polarity / filter TBD R42;open
+12;VB0;VB_FILT_0;"R08/R41; exact RC and harness TBD";partial
+13;VB1;VB_FILT_1;"R08/R41; exact RC and harness TBD";partial
+14;VB2;VB_FILT_2;"R08/R41; exact RC and harness TBD";partial
+15;VB3;VB_FILT_3;"R08/R41; exact RC and harness TBD";partial
+16;VB4;VB_FILT_4;"R08/R41; exact RC and harness TBD";partial
+17;VB5;VB_FILT_5;"R08/R41; exact RC and harness TBD";partial
+18;VB6;VB_FILT_6;"R08/R41; exact RC and harness TBD";partial
+19;VB7;VB_FILT_7;"R08/R41; exact RC and harness TBD";partial
+20;VB8;VB_FILT_8;"R08/R41; exact RC and harness TBD";partial
+21;VB9;VB_FILT_9;"R08/R41; exact RC and harness TBD";partial
+22;VB10;VB_FILT_10;"R08/R41; exact RC and harness TBD";partial
+23;VB11;VB_FILT_11;"R08/R41; exact RC and harness TBD";partial
+24;VB12;VB_FILT_12;"R08/R41; exact RC and harness TBD";partial
+25;VB13;VB_FILT_13;"R08/R41; exact RC and harness TBD";partial
+26;VB14;VB_FILT_14;"R08/R41; exact RC and harness TBD";partial
+27;VB15;VB_FILT_15;"R08/R41; exact RC and harness TBD";partial
+28;VB16;VB_FILT_16;"R08/R41; exact RC and harness TBD";partial
+29;VB17;VB_FILT_17;"R08/R41; exact RC and harness TBD";partial
+30;VB18;VB_FILT_18;"R08/R41; exact RC and harness TBD";partial
+31;VB19;VB_FILT_19;"R08/R41; exact RC and harness TBD";partial
+32;VB20;VB_FILT_20;"R08/R41; exact RC and harness TBD";partial
+33;BAT;BAT_SENSE;"top of stack; protection TBD";partial
+34;CHG;CHG_DRV;hardware drive R48;open
+35;VCP;VCP;"0.47uF to VIN per table; verify BAT/VIN";partial
+36;VIN;VIN;"1u+100n+22u minimum; protected supply TBD";partial
+37;DSG;DSG_DRV;hardware drive R48;open
+38;PACK+;PACK_COMMON_SENSE;"architecture A protected common bus; input circuit TBD";partial
+39;BST;BST;>=2.2uF to SRC;DS text
+40;DRM;DRM;"Q_BUCK gate; circuit TBD";partial
+41;SRC;SRC;Q_BUCK source;partial
+42;FUSE;FUSE_DRV;hardware protection TBD;open
+43;VSYS;VSYS;4.7–10uF to VSS;DS text
+44;REGO;REGO;"resistor to VSYS; value TBD";partial
+45;VP;VP;10uF + 100uF to VSS;DS text
+46;CSM;CSM;"positive side of RCS; RCS to VP";partial
+47;PD5;IO_TBD;R50 pin mux and safety allocation;open
+48;PD4;IO_TBD;R50 pin mux and safety allocation;open
+49;PD3/AD1;IO_TBD;R50 pin mux and safety allocation;open
+50;VSS;GND_IC;"VSS + EP; connection to B- TBD";partial
+51;PD2/AD2;IO_TBD;R50 pin mux and safety allocation;open
+52;PD1/AD3;IO_TBD;R50 pin mux and safety allocation;open
+53;PD0/AD4;IO_TBD;R50 pin mux and safety allocation;open
+54;PE0;IO_TBD;R50 pin mux and safety allocation;open
+55;PE1;IO_TBD;R50 pin mux and safety allocation;open
+56;PE2;IO_TBD;R50 pin mux and safety allocation;open
+57;PE3;IO_TBD;R50 pin mux and safety allocation;open
+58;VCC18;VCC18;"2.2–4.7uF to VSS; no load";DS text
+59;PE4;IO_TBD;R50 pin mux and safety allocation;open
+60;PE5;IO_TBD;R50 pin mux and safety allocation;open
+61;VCORE;VCORE;"2.2–10uF to VSS; no load";DS text
+62;VCCIO;VCCIO;2.2–10uF to VSS;DS text
+63;PF7/AD7;IO_TBD;R50 pin mux and safety allocation;open
+64;PF6/AD6;IO_TBD;R50 pin mux and safety allocation;open
+65;PF5/AD5;IO_TBD;R50 pin mux and safety allocation;open
+66;PF4/AD4;IO_TBD;R50 pin mux and safety allocation;open
+67;PF3;IO_TBD;R50 pin mux and safety allocation;open
+68;PF2;IO_TBD;R50 pin mux and safety allocation;open
+69;VSS_EP;GND_IC;"EP tied to VSS; local pad convention";DS text

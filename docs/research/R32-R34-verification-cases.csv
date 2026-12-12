@@ -1,0 +1,22 @@
+id,test,acceptance,level,status
+SOC01,positive discharge/negative charge,signed integration agrees analytical value,host,partial pass
+SOC02,stale or saturated I,"estimate invalid, no invented zero",host/SIL,partial pass
+SOC03,power loss or change profile,old q not reused without validated identity,SIL,planned
+SOC04,offset temperature drift,calibrated error budget,EVK,planned
+SOC05,OCV plateau/hysteresis,no unjustified correction,cell characterization,planned
+BAL01,two banks requested,both vetoed,host,pass abstract
+BAL02,motor request or fault,both vetoed,host/HIL,partial pass
+BAL03,EN disabled and feedback,"physical transfer stops, measured latency",limited energy,planned
+BAL04,adjacent voltage staircase,limited/no progress report,SIL,planned
+BAL05,ETA startup and quiet windows,valid measurements within deadlines,EVK,planned
+CAN01,missing/mixed/duplicate frames,reject incomplete snapshot,host,pass abstract
+CAN02,150 A encoding,no overflow,host,pass abstract
+CAN03,bus off/timeout,local protection continues,HIL,planned
+DIAG01,flash interrupted,last valid record or explicit gap,SIL/EVK,planned
+DIAG02,reset during impulse,"safe restart, no automatic traction",EMC lab,planned
+CFG01,N=10..20,masks and hardware consistency,host/EVK,partial pass
+CFG02,wrong N/physical code,no permits,host/HIL,partial pass
+CFG03,open wire or invalid voltage,no permits,host/HIL,partial pass
+CFG04,config CRC/version or calibration fault,no permits,SIL,planned
+CFG05,change N in run,reject and maintain safety,HIL,planned
+CFG06,unused BAL physical exclusion,no parasitic powering,limited energy,planned

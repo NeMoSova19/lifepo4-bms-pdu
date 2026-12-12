@@ -1,0 +1,8 @@
+path;necessary_conditions_candidate;direct_hardware_requirement;note
+COMMON;global_ok & chg_ok & dsg_ok & driver_ok & harness_ok;AFE-derived veto and power supervision;"conservative both-direction off; feedback separate"
+MOTOR;common & motor_ok & charger_valid & !charger_connected & sys_ready & motor_req & pre_ready;local comparator + charger interlock;"no automatic restart; pre/main overlap only controlled"
+PRE;common & motor_ok & charger_valid & !charger_connected & sys_ready & pre_req;hardware timeout + motor fault veto;separate branch
+CHARGE;common & charge_ok & charger_valid & charger_connected & motor_off_confirmed & charge_req;charger interlock and feedback;prevent backfeed even with charger source
+AUX;common & aux_present & aux_ok & aux_req;"local hardware fault; global veto";"independent of MOTOR fault; no hold-up guarantee"
+DRIVE_ENABLE;motor & motor_closed & pre_off_confirmed;system interlock TBD;"not gate command; no auto restart"
+BAL;global_ok & harness_ok & quiet_safe & bank_req;"global veto; mutual exclusion";"R46 active groups; both requested -> both off"

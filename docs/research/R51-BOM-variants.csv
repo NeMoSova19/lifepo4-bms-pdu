@@ -1,0 +1,68 @@
+ID;block;MPN_or_spec;AUX_CAN;AUX_noCAN;noAUX_CAN;noAUX_noCAN;status;condition
+B001;CORE;PAC25140SR;1;1;1;1;BASELINE;"Визуально проверить footprint, EVK, питание; не подменять N/41N"
+B002;CORE;PAC25140EVK1-B;0;0;0;0;LAB;1 комплект на команду, проверить поддержку и комплектность
+B003;BAL;ETA3000D2I;19;19;19;19;BASELINE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B004;BAL;XAL4020-102MEC;19;19;19;19;TEST_CANDIDATE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B005;BAL;100k 1% 0603;19;19;19;19;TEST_CANDIDATE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B006;BAL;1nF C0G 50V;19;19;19;19;TEST_CANDIDATE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B007;BAL;10nF X7R 50V;19;19;19;19;TEST_CANDIDATE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B008;BAL;1uF X7R >=25V (exact MPN TBD);38;38;38;38;TEST_CANDIDATE;"2 per channel; verify effective C and original typical diagram"
+B009;BAL;GRM32ER71E226KE15L;0;0;0;0;HISTORICAL_OPTION;"22uF not connected until verified; historical 10uF also not baseline"
+B010;BAL;AQY412S;19;19;19;19;TEST_CANDIDATE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B011;BAL;270R 1% >=0.1W;19;19;19;19;TEST_CANDIDATE;"B03: 19 оснащённых каналов; N−1 активных, безопасная реконфигурация без пайки; номиналы/EN проверить"
+B012;BAL;TLP4176A;0;0;0;0;ALTERNATIVE;"Не суммировать с AQY412S; проверить NC/утечки/изоляцию"
+B013;BAL;Локальная защита отводов, разъёмы, банк-драйверы;TBD;TBD;TBD;TBD;OPEN;КЗ локальной группы, сопротивление измерений, аппаратный inhibit
+B014;CORE_POWER;7447714101 100uH;1;1;1;1;CANDIDATE;Насыщение/реальный buck
+B015;CORE_POWER;TPS62162QDSGRQ1;1;1;1;1;CANDIDATE;"Только VP; проверить ток/выбросы"
+B016;CORE_POWER;HV buck MOSFET + диод + CSM/REGO;TBD;TBD;TBD;TBD;OPEN;Оригинальный Figure 3/EVK, расчёт
+B017;CORE_POWER;"VIN caps 200V; VP, VSYS, VCP, LDO, BST decoupling";TBD;TBD;TBD;TBD;OPEN;Эффективная C, ESR, номиналы и подключения
+B018;CELL_SENSE;100R/100nF differential RC;TBD;TBD;TBD;TBD;TEST_CANDIDATE;Точная сеть VB и ошибки, open wire
+B019;CURRENT;WSBS8518L2500JK20;1;1;1;1;CANDIDATE;"250uOhm candidate; compare 125uOhm; choose only after comparator transfer verification"
+B020;CURRENT;ISNS filter and clamps;TBD;TBD;TBD;TBD;OPEN;SCP timing, CM range, calibration
+B021;TEMP;103AT-2;7;7;7;7;CANDIDATE;"Механика, изоляция, MUX; число датчиков уточнить"
+B022;TEMP;NTC divider / excitation / protection;TBD;TBD;TBD;TBD;OPEN;"5 external ADC NTC and 2 PAC NTC; timing, reference TBD"
+B023;MAIN_SWITCH;IAUTN15S6N025TATMA1;16;16;16;16;SCENARIO_ONLY;"8+8 common only; compare 6+6/10+10; not purchase quantity"
+B024;MAIN_SWITCH;IAUTN15S6N025 (TOLL) / logic-level alternatives;0;0;0;0;ALTERNATIVE;Пересчитать потери, не footprint-compatible
+B025;GATE;UCC5350SBQDRQ1;5;5;4;4;SCENARIO_ONLY;"Full variant A: 2 common plus 3 common-source branch drivers; 4 without AUX; 8/6 all common-drain; PRE excluded"
+B026;GATE;Floating DC/DC, Rg/Rgs, VGS clamp, level sense;TBD;TBD;TBD;TBD;OPEN;"Питание не от VCP; fail-off"
+B027;MOTOR;Branch switching / local overcurrent / feedback;TBD;TBD;TBD;TBD;OPEN;Селективность и SOA, независимый запрет
+B028;PRECHARGE;TE 2-1904058-7;1;1;1;1;CANDIDATE;"DC make/break при реальных токах; катушка, индуктивность"
+B029;PRECHARGE;"Vishay LPS family; R=22R example";TBD;TBD;TBD;TBD;OPEN;C, Iload, pulse energy, branch fuse, reverse blocking
+B030;SURGE;5KP78A / 5KP85A;TBD;TBD;TBD;TBD;CANDIDATE;"Рейтинг импульсов и выбор положения; не взаимозаменяемы автоматически"
+B031;SURGE;ESD/EFT/surge, sustained OV disconnect;TBD;TBD;TBD;TBD;OPEN;Согласованный профиль воздействий
+B032;SAFETY;BQ77216 (exact OPN TBD);0;0;0;0;EXCLUDED_B03;"Не включать в базовый BOM: решение автора B03; исторический кандидат"
+B033;SAFETY;TPS3430-Q1 (OPN TBD);0;0;0;0;EXCLUDED_B03;"Не включать в базовый BOM: решение автора B03; исторический кандидат"
+B034;SAFETY;MBB150/MBB200 or EV fuse;TBD;TBD;TBD;TBD;CANDIDATE;"DC voltage, prospective fault, min breaking, I2t, thermal; B03: перерасчёт общего тока MOTOR+AUX"
+B035;SAFETY;DCNHE150;TBD;TBD;TBD;TBD;OPTION;DC break rating, coil, согласование
+B036;SAFETY;Charge connector / topology / independent branch fuses;TBD;TBD;TBD;TBD;OPEN;"CC/CV отдельный порт; MOTOR OFF, AUX ON если предусмотрен; обратные токи/селективность"
+B037;CAN;ISO1042QDWVRQ1;1;0;1;0;OPTIONAL_CAN;"При CAN_PRESENT=1: ±70V not guaranteed at 73V fault; grounding"
+B038;CAN;SN6505BQDBVRQ1;1;0;1;0;OPTIONAL_CAN;При CAN_PRESENT=1: Трансформатор, rectifier, 5V regulation, power
+B039;CAN;ESD2CAN36-Q1;1;0;1;0;OPTIONAL_CAN;"При CAN_PRESENT=1: ESD vs DC fault; footprint"
+B040;CAN;60.4R 1%;2;0;2;0;OPTIONAL_CAN;При CAN_PRESENT=1: Отключаемая termination
+B041;CAN;4.7nF;1;0;1;0;OPTIONAL_CAN;При CAN_PRESENT=1: Split termination, EMC
+B042;CAN;CMC, connector, isolated domain;TBD;0;TBD;0;OPTIONAL_CAN;При CAN_PRESENT=1: Bus topology / shielding
+B043;SERVICE;"SWD / EXTCLK option; UART not allocated";TBD;TBD;TBD;TBD;OPEN;SDK and MUX
+B044;AUX;Cincon CQB100W14 / CRT100W12;0;0;0;0;EXCLUDED_B03;"Не включать в базовый BOM: решение автора B03; исторический кандидат"
+B045;AUX;LM5146-Q1;0;0;0;0;EXCLUDED_B03;"Не включать в базовый BOM: решение автора B03; исторический кандидат"
+B046;AUX;Raw battery AUX branch switch, OV/OC, damped EMI, voltage feedback;TBD;TBD;0;0;OPTIONAL_AUX;"AUX_PRESENT=1, без DC/DC вычислителей и резерва; десятки А TBD, селективность/inrush/reverse"
+B047;MECH;BERGQUIST TGP 5000 0.508mm;TBD;TBD;TBD;TBD;CANDIDATE;Площадь, давление, dielectric, temperature
+B048;MECH;Laird Tflex HD90500;TBD;TBD;TBD;TBD;ALTERNATIVE;Подтвердить изоляцию
+B049;MECH;Copper bars 20x2 or 25x3mm;TBD;TBD;TBD;TBD;CANDIDATE;"Механика, длина, стыки, thermal; B03: перерасчёт общего тока MOTOR+AUX"
+B050;MECH;Anderson SB175 / SurLok Plus;TBD;TBD;TBD;TBD;CANDIDATE;"Выбрать контакты и корпус, derating; B03: перерасчёт общего тока MOTOR+AUX"
+B051;MECH;Cold plate, supports, enclosure, harness, 35–70mm2 cables;TBD;TBD;TBD;TBD;OPEN;"Coolant, geometry, seals, EMC; B03: перерасчёт общего тока MOTOR+AUX"
+B052;MECH;Coolant sensors / leak / flow;TBD;TBD;TBD;TBD;OPTION;System interface and fail response
+B053;BAL_CONFIG;Аппаратное конфигурирование 10–20S без перепайки, ID, разъёмы/коммутация TBD;TBD;TBD;TBD;TBD;OPEN;"Проверить все 11 конфигураций и неактивные ETA; обесточенная настройка"
+B054;CHARGE;CC/CV charge detection, hardware motor inhibit and port protection;TBD;TBD;TBD;TBD;OPEN;"MOTOR физически OFF; AUX ON если есть и безопасно; зарядные/обратные токи"
+B055;MOTOR/AUX/CHARGE;INA296A-Q1 + analog comparator/latch (candidate);3;3;2;2;SCENARIO_ONLY;"3 branch current amplifiers, 2 without AUX; comparator/latch separate TBD"
+B056;AUX;"DM inductor, Ceff, RC damping; CM optional";TBD;TBD;0;0;OPTIONAL_AUX;Не фиксировать номиналы до входного импеданса DC/DC, тока и EMC
+B057;CHARGE;Bidirectional blocking branch FET/driver, interlock, feedback;TBD;TBD;TBD;TBD;OPEN;"CC/CV external; proof hardware inhibit, reverse feed and current limits"
+B058;CURRENT;WSBS8518L1250JK20;0;0;0;0;ALTERNATIVE;alternative to B019, never both
+B059;MOTOR;IAUTN15S6N025TATMA1;12;12;12;12;SCENARIO_ONLY;"6+6, common source candidate; SOA TBD"
+B060;AUX;IAUTN15S6N025TATMA1;4;4;0;0;OPTIONAL_AUX_SCENARIO;2+2, absent without AUX
+B061;CHARGE;IAUTN15S6N025TATMA1;4;4;4;4;SCENARIO_ONLY;"2+2 placeholder; current unknown"
+B062;MEASURE;ADS1115-Q1;2;2;2;2;CANDIDATE;8 slow inputs, not primary protection
+B063;STATUS;TCA9539-Q1;1;1;1;1;CANDIDATE;16 input channels, no power commands
+B064;HW_SAFETY;ISO7710F / floating level detectors / supervisors;TBD;TBD;TBD;TBD;OPEN;"direct AFE veto; exact topology and count open"
+B065;HW_SAFETY;Branch comparators / latch / direct charger and harness interlock;TBD;TBD;TBD;TBD;OPEN;no dependency on I2C or CAN
+B066;BMS_POWER;Driver floating bias supplies;5;5;4;4;SCENARIO_ONLY;"5/4 combined domains; 8/6 common drain alternative; not PRE"
+B067;BAL_CONFIG;J_S, J_BAL1..3, J_ID;5;5;5;5;CANDIDATE;"88 logical positions; actual connector selection TBD"

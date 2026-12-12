@@ -1,0 +1,21 @@
+ID;Requirement;Authority;Research;Verification;Blockers
+REQ-01;"10–20S2P LiFePO4, целевая 14S2P, перенастройка без перепайки; N−1 активных каналов";USER + DERIVED_ENGINEERING;R01/R03/R34;T01 T02 T22;BL01 BL03
+REQ-02;PAC25140 и встроенный WDT, без внешнего MCU/вторичного защитного контроллера/внешнего WDT в базовой версии;BASELINE;R01/R27;T01 T03;BL02 BL11
+REQ-03;"Активная ETA3000 с EN; D2I базовый кандидат. Прежний ориентир 1–1,5 А уточнить (что измеряется); снижение не согласовано.";USER;R04–R06/R17/R32;T04 T05 T06;BL03 BL04
+REQ-04;"MOTOR 120 А ≤180 с, 150 А ≤10 с; AUX десятки А дополнительно, общий ток суммарный; длительный ток TBD";USER + DERIVED_ENGINEERING;R09/R12/R19/R24/R43–R45;T07 T15 T22 T27 T30;BL01 BL05 BL06 BL12
+REQ-05;"Измерения групп, тока, температуры; open wire и validity";BASELINE;R08–R10/R34;T02 T07 T08;BL03 BL05 BL11
+REQ-06;Защита заряда/разряда, аппаратное отключение при критическом отказе;BASELINE;R11/R13/R16/R30/R43–R45;T09 T10 T11 T28 T29;BL05 BL06 BL07
+REQ-07;"Отдельный независимый жидкостный контур; параметры/диагностика TBD";USER + DERIVED_ENGINEERING;R19/R20;T15 T16;BL12
+REQ-08;Экранирование/земля, исключить обход шунта и барьеров;USER;R21/R22;T12 T17;BL10 BL13
+REQ-HV-01;"Обычные ESD/коммутационные импульсы; предпочтительно без ухудшения, худший случай восстановление после reset без опасного самозапуска; уровни TBD";USER + DERIVED_ENGINEERING;A01/R15/R22;T17 T18;BL09 BL10
+REQ-PWR-01;"MOTOR/AUX raw battery; AUX исключаемый вариант на одной PCB; селективность, подавление помех, целевой no reset при локальном MOTOR fault";USER + DERIVED_ENGINEERING;A01/R26/R43–R45;T10 T13 T14 T17 T23 T24 T27 T30;BL07 BL08 BL09 BL11
+REQ-09;Отдельный моторный предзаряд, не обходить общую защиту;PROPOSED;R14/A01/R43–R45;T13 T28 T29;BL07 BL08
+REQ-10;"CAN опционально, SWD/UART для разработки; локальная защита без CAN";USER + DERIVED_ENGINEERING;R18/R33/R43–R45;T03 T19 T26 T30;BL11 BL14
+REQ-11;"SoC с калибровкой и validity; SoH дополнительный";PROPOSED;R31;T19 T20;BL01 BL05
+REQ-12;Безопасное состояние при reset/некорректной конфигурации, контролируемое пробуждение;PROPOSED;R24/R29/R34;T02 T09 T20;BL02 BL06 BL11
+REQ-13;"Потребление хранения по шине и отводам; цели 1mA/100uA не утверждены";PROPOSED;R24;T20;BL02 BL04
+REQ-14;Согласовать работу при потере тяги/питания вычислителей на уклоне;PROPOSED;R16/A01/R29;T10 T14 T22;BL07 BL08 BL14
+REQ-15;"Одна PCB; ERC/DRC без необъяснённых ошибок, проверенная библиотека/BOM";USER + DERIVED_ENGINEERING;R01/R26/R39;T01 T21;BL02 BL03 BL09 BL10 BL11
+REQ-16;"CC/CV, отдельный зарядный разъём; MOTOR физически OFF, AUX ON при наличии и безопасной зарядке; рекуперация не нужна";USER + DERIVED_ENGINEERING;A01/R11/R14/R16/R29/R30/R43–R45;T10 T11 T13 T22 T24 T27 T30 T28 T29;BL01 BL07 BL08 BL14
+REQ-17;Автономность телеги ≥3 ч по согласованному профилю;USER;R24/R31/B03;T25;BL01 BL08 BL12
+REQ-18;"Варианты AUX_PRESENT и CAN_PRESENT; безопасное отсутствие ветви/интерфейса";USER + DERIVED_ENGINEERING;R18/R26/R29/B03/R43–R45;T23 T26 T27 T30;BL07 BL08 BL11 BL14

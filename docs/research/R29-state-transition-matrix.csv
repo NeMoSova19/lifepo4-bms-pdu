@@ -1,0 +1,29 @@
+machine;from;condition;to;action
+GLOBAL;any;reset;BOOT_SAFE;all off
+GLOBAL;any;global fault/HW inhibit;GLOBAL_FAULT;hardware cut all
+GLOBAL;BOOT_SAFE;init completed outputs off;SELF_TEST;all off
+GLOBAL;SELF_TEST;config/calibration/AFE/feedback valid;READY;no automatic branch request
+GLOBAL;SELF_TEST;test fail;GLOBAL_FAULT;all off
+GLOBAL;READY;service request and all branches off;SERVICE;all off
+GLOBAL;READY;storage request and off confirmed;STORAGE;all off
+GLOBAL;STORAGE;valid wake;BOOT_SAFE;all off
+GLOBAL;SERVICE;exit service;BOOT_SAFE;all off
+GLOBAL;GLOBAL_FAULT;cause removed + authorized ack;SELF_TEST;"all off; fresh req needed"
+MOTOR;OFF;fresh req + permit + voltage valid + (AUX_PRESENT=0 OR AUX enabled and PGOOD) + confirmed not charging + system readiness;PRECHARGE;"precharge on; drive inhibit"
+MOTOR;PRECHARGE;delta/current/hold OK + validated precharge qualification;MAIN_CLOSE;"main req; precharge until feedback"
+MOTOR;MAIN_CLOSE;main feedback OK;PRE_OPEN_VERIFY;"precharge off; verify off"
+MOTOR;PRE_OPEN_VERIFY;main OK + precharge off confirmed + (AUX_PRESENT=0 OR AUX PGOOD valid) + precharge qualification + system readiness;RUN;drive permit
+MOTOR;PRECHARGE/MAIN_CLOSE/PRE_OPEN_VERIFY;timeout or invalid or fault;FAULT;"cut; latch"
+MOTOR;RUN;stop request;STOPPING;"coordinated bounded stop; no drive permit; hardware critical bypass"
+MOTOR;STOPPING;stop criteria or safety deadline;OFF;"cut; verify off"
+MOTOR;any;motor fault or inhibit;FAULT;"cut; global priority"
+MOTOR;FAULT;authorized ack cause removed;OFF;fresh req required
+AUX;OFF;AUX_PRESENT=1 + (fresh req OR charging) + permit;STARTING;enable branch
+AUX;STARTING;PGOOD valid;ON;monitor
+AUX;STARTING;timeout/fault;FAULT;"cut; latch"
+AUX;ON;stop request AND not charging (global/local safety veto always priority);STOPPING;bounded shutdown if safe
+AUX;STOPPING;done or deadline;OFF;cut
+AUX;any;local fault or global inhibit;FAULT;"cut; evaluate motion"
+AUX;FAULT;authorized ack cause removed;OFF;fresh req required
+AUX;any;AUX_PRESENT=0;ABSENT;"physical branch disabled; local PGOOD not required"
+MOTOR;any;charge active or unsafe/unknown charge context;OFF/FAULT;"hardware inhibit MOTOR/precharge/drive; verify deenergized"

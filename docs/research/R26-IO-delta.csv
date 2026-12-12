@@ -1,0 +1,13 @@
+Новый_сигнал;Тип;Предлагаемая_реализация;Статус
+MOTOR_REQ;digital out;GPIO запрос, HW_OK независим;TBD
+AUX_REQ;digital out;GPIO запрос, HW_OK независим;TBD
+MOTOR_V_SENSE;analog;"отдельный измерительный канал; PACK+ не заменяет";TBD
+MOTOR_FEEDBACK;digital/analog;диагностика команды и напряжения, контакт при наличии;TBD
+AUX_PGOOD;digital in;"Напряжение сырого AUX, только если AUX_PRESENT=1; не готовность вычислителя";TBD
+BRANCH_FAULT;hardware + input;прямой запрет, статус может агрегироваться;TBD
+BRANCH_CURRENT;analog or hardware;ветвевая защита автономна, телеметрия опционально;TBD
+COOLANT_OK;digital/CAN;системная диагностика, критичность определить;TBD
+CHARGE_CONTEXT;hardware + status;"Аппаратное обнаружение/запрет MOTOR при зарядке; AUX разрешён при безопасной зарядке";TBD
+COMPUTE_READY;digital/CAN + system interlock;"Системная готовность отдельна от AUX_PGOOD; CAN опционально, физический интерфейс TBD";TBD
+AUX_PRESENT;hardware variant ID;"Проверяемый признак комплектации; не переключать в движении";TBD
+CAN_PRESENT;hardware variant ID;"Проверяемый признак комплектации; не переключать в движении";TBD

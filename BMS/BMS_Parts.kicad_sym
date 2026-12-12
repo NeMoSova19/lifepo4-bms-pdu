@@ -1,0 +1,989 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (symbol "PAC25140"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 53.34 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "PAC25140"
+      (at 0 50.8 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "BMS_Parts:Qorvo_TQFN-68-1EP_10x10mm_P0.5mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.qorvo.com/products/r/ra007615"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Qorvo 10S to 20S smart battery monitor with MCU, QFN-68"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "PAC25140_0_1"
+      (rectangle
+        (start -19.05 48.26)
+        (end 19.05 -48.26)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "PAC25140_1_1"
+      (pin power_in line
+        (at -21.59 45.72 0)
+        (length 2.54)
+        (name "BAT"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "33"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -21.59 43.18 0)
+        (length 2.54)
+        (name "VIN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "36"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -21.59 40.64 0)
+        (length 2.54)
+        (name "PACK+"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "38"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -21.59 38.1 0)
+        (length 2.54)
+        (name "VP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "45"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 35.56 0)
+        (length 2.54)
+        (name "CSM"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "46"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 33.02 0)
+        (length 2.54)
+        (name "ISNSN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "10"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 30.48 0)
+        (length 2.54)
+        (name "ISNSP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "11"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 27.94 0)
+        (length 2.54)
+        (name "VB0"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "12"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 25.4 0)
+        (length 2.54)
+        (name "VB1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "13"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 22.86 0)
+        (length 2.54)
+        (name "VB2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "14"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 20.32 0)
+        (length 2.54)
+        (name "VB3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "15"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 17.78 0)
+        (length 2.54)
+        (name "VB4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "16"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 15.24 0)
+        (length 2.54)
+        (name "VB5"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "17"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 12.7 0)
+        (length 2.54)
+        (name "VB6"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "18"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 10.16 0)
+        (length 2.54)
+        (name "VB7"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "19"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 7.62 0)
+        (length 2.54)
+        (name "VB8"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "20"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 5.08 0)
+        (length 2.54)
+        (name "VB9"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "21"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 2.54 0)
+        (length 2.54)
+        (name "VB10"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "22"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 0 0)
+        (length 2.54)
+        (name "VB11"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "23"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -2.54 0)
+        (length 2.54)
+        (name "VB12"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "24"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -5.08 0)
+        (length 2.54)
+        (name "VB13"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "25"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -7.62 0)
+        (length 2.54)
+        (name "VB14"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "26"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -10.16 0)
+        (length 2.54)
+        (name "VB15"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "27"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -12.7 0)
+        (length 2.54)
+        (name "VB16"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "28"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -15.24 0)
+        (length 2.54)
+        (name "VB17"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "29"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -17.78 0)
+        (length 2.54)
+        (name "VB18"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "30"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -20.32 0)
+        (length 2.54)
+        (name "VB19"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "31"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -22.86 0)
+        (length 2.54)
+        (name "VB20"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "32"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -21.59 -25.4 0)
+        (length 2.54)
+        (name "AIO0"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -21.59 -27.94 0)
+        (length 2.54)
+        (name "PB"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -21.59 -30.48 0)
+        (length 2.54)
+        (name "VSS"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "50"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -21.59 -33.02 0)
+        (length 2.54)
+        (name "VSS_EP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "69"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 21.59 45.72 180)
+        (length 2.54)
+        (name "CHG"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "34"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 21.59 43.18 180)
+        (length 2.54)
+        (name "DSG"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "37"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 21.59 40.64 180)
+        (length 2.54)
+        (name "BST"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "39"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 21.59 38.1 180)
+        (length 2.54)
+        (name "DRM"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "40"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 21.59 35.56 180)
+        (length 2.54)
+        (name "SRC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "41"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 21.59 33.02 180)
+        (length 2.54)
+        (name "FUSE"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "42"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 21.59 30.48 180)
+        (length 2.54)
+        (name "VCP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "35"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 21.59 27.94 180)
+        (length 2.54)
+        (name "VSYS"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "43"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 21.59 25.4 180)
+        (length 2.54)
+        (name "REGO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "44"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 21.59 22.86 180)
+        (length 2.54)
+        (name "VCC33"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 21.59 20.32 180)
+        (length 2.54)
+        (name "VCC18"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "58"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 21.59 17.78 180)
+        (length 2.54)
+        (name "VCORE"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "61"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 21.59 15.24 180)
+        (length 2.54)
+        (name "VCCIO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "62"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 12.7 180)
+        (length 2.54)
+        (name "PD5"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "47"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 10.16 180)
+        (length 2.54)
+        (name "PD4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "48"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 7.62 180)
+        (length 2.54)
+        (name "PD3/AD1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "49"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 5.08 180)
+        (length 2.54)
+        (name "PD2/AD2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "51"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 2.54 180)
+        (length 2.54)
+        (name "PD1/AD3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "52"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 0 180)
+        (length 2.54)
+        (name "PD0/AD4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "53"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -2.54 180)
+        (length 2.54)
+        (name "PE0"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "54"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -5.08 180)
+        (length 2.54)
+        (name "PE1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "55"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -7.62 180)
+        (length 2.54)
+        (name "PE2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "56"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -10.16 180)
+        (length 2.54)
+        (name "PE3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "57"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -12.7 180)
+        (length 2.54)
+        (name "PE4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "59"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -15.24 180)
+        (length 2.54)
+        (name "PE5"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "60"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -17.78 180)
+        (length 2.54)
+        (name "PF1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -20.32 180)
+        (length 2.54)
+        (name "PF0"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -22.86 180)
+        (length 2.54)
+        (name "PF2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "68"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -25.4 180)
+        (length 2.54)
+        (name "PF3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "67"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -27.94 180)
+        (length 2.54)
+        (name "PF4/AD4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "66"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -30.48 180)
+        (length 2.54)
+        (name "PF5/AD5"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "65"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -33.02 180)
+        (length 2.54)
+        (name "PF6/AD6"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "64"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -35.56 180)
+        (length 2.54)
+        (name "PF7/AD7"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "63"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -38.1 180)
+        (length 2.54)
+        (name "PG0"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -40.64 180)
+        (length 2.54)
+        (name "PG1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -43.18 180)
+        (length 2.54)
+        (name "PG2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at 21.59 -45.72 180)
+        (length 2.54)
+        (name "PG3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "ETA3000S2G"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "ETA3000S2G"
+      (at 0 7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230717/2FD4E108EC3C68D06D894D4D17347BBC.pdf"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "ETA Solutions ETA3000 inductive two-cell balancer, SOT-23-6"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "ETA3000S2G_0_1"
+      (rectangle
+        (start -7.62 5.08)
+        (end 7.62 -5.08)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "ETA3000S2G_1_1"
+      (pin passive line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "ISET"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -10.16 0 0)
+        (length 2.54)
+        (name "BATN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 10.16 -2.54 180)
+        (length 2.54)
+        (name "BIAS"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 10.16 2.54 180)
+        (length 2.54)
+        (name "SW"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -10.16 2.54 0)
+        (length 2.54)
+        (name "BATP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 10.16 0 180)
+        (length 2.54)
+        (name "BATC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "ETA3000D2I"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 12.7 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "ETA3000D2I"
+      (at 0 10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230717/2FD4E108EC3C68D06D894D4D17347BBC.pdf"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "ETA Solutions two-cell inductive balancer with EN and STAT, DFN-8"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "ETA3000D2I_0_1"
+      (rectangle
+        (start -10.16 7.62)
+        (end 10.16 -7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "ETA3000D2I_1_1"
+      (pin power_in line
+        (at -12.7 5.08 0)
+        (length 2.54)
+        (name "BATP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 2.54 0)
+        (length 2.54)
+        (name "BATC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -12.7 0 0)
+        (length 2.54)
+        (name "BATN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 -2.54 0)
+        (length 2.54)
+        (name "EN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -12.7 -5.08 0)
+        (length 2.54)
+        (name "ISET"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 12.7 5.08 180)
+        (length 2.54)
+        (name "SW"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 12.7 2.54 180)
+        (length 2.54)
+        (name "BIAS"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin open_collector line
+        (at 12.7 0 180)
+        (length 2.54)
+        (name "STAT"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 12.7 -5.08 180)
+        (length 2.54)
+        (name "EP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+)

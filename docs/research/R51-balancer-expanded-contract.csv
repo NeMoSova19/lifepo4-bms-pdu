@@ -1,0 +1,533 @@
+channel;component_local;terminal;net;function;status
+1;U_BAL;1;A1_C;BATC;confirmed pin / midpoint
+1;U_BAL;2;A1_P;BATP;confirmed pin
+1;U_BAL;3;A1_SW;SW;confirmed pin
+1;U_BAL;4;A1_N;BATN;confirmed pin
+1;U_BAL;5;A1_BIAS;BIAS;confirmed pin
+1;U_BAL;6;A1_STAT;STAT;"local reserve; feedback TBD"
+1;U_BAL;7;A1_ISET;ISET;confirmed pin
+1;U_BAL;8;A1_EN;EN;local control candidate
+1;U_BAL;9;A1_N;EP;local pad convention
+1;L;1;A1_SW;1uH initial;functional connection supported by Fig1 description
+1;L;2;A1_C;1uH initial;current candidate only
+1;CTOP;1;A1_P;1uF initial;"p4; effective C verify"
+1;CTOP;2;A1_C;1uF initial;p4
+1;CBOT;1;A1_C;1uF initial;p4
+1;CBOT;2;A1_N;1uF initial;p4
+1;CBIAS;1;A1_BIAS;10nF;p4
+1;CBIAS;2;A1_SW;10nF;p4
+1;CISET;1;A1_ISET;1nF;p4
+1;CISET;2;A1_N;1nF;p4
+1;RISET;1;A1_ISET;100k / test variants;p8
+1;RISET;2;A1_N;100k / test variants;p8
+1;NC_RELAY;CONTACT_A;A1_EN;AQY412S candidate;physical number TBD
+1;NC_RELAY;CONTACT_B;A1_N;AQY412S candidate;physical number TBD
+1;NC_RELAY;LED_A;LED1_A;AQY412S candidate;physical number TBD
+1;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+1;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+1;RLED;2;LED1_A;270R candidate;separate resistor
+1;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+2;U_BAL;1;A2_C;BATC;confirmed pin / midpoint
+2;U_BAL;2;A2_P;BATP;confirmed pin
+2;U_BAL;3;A2_SW;SW;confirmed pin
+2;U_BAL;4;A2_N;BATN;confirmed pin
+2;U_BAL;5;A2_BIAS;BIAS;confirmed pin
+2;U_BAL;6;A2_STAT;STAT;"local reserve; feedback TBD"
+2;U_BAL;7;A2_ISET;ISET;confirmed pin
+2;U_BAL;8;A2_EN;EN;local control candidate
+2;U_BAL;9;A2_N;EP;local pad convention
+2;L;1;A2_SW;1uH initial;functional connection supported by Fig1 description
+2;L;2;A2_C;1uH initial;current candidate only
+2;CTOP;1;A2_P;1uF initial;"p4; effective C verify"
+2;CTOP;2;A2_C;1uF initial;p4
+2;CBOT;1;A2_C;1uF initial;p4
+2;CBOT;2;A2_N;1uF initial;p4
+2;CBIAS;1;A2_BIAS;10nF;p4
+2;CBIAS;2;A2_SW;10nF;p4
+2;CISET;1;A2_ISET;1nF;p4
+2;CISET;2;A2_N;1nF;p4
+2;RISET;1;A2_ISET;100k / test variants;p8
+2;RISET;2;A2_N;100k / test variants;p8
+2;NC_RELAY;CONTACT_A;A2_EN;AQY412S candidate;physical number TBD
+2;NC_RELAY;CONTACT_B;A2_N;AQY412S candidate;physical number TBD
+2;NC_RELAY;LED_A;LED2_A;AQY412S candidate;physical number TBD
+2;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+2;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+2;RLED;2;LED2_A;270R candidate;separate resistor
+2;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+3;U_BAL;1;A3_C;BATC;confirmed pin / midpoint
+3;U_BAL;2;A3_P;BATP;confirmed pin
+3;U_BAL;3;A3_SW;SW;confirmed pin
+3;U_BAL;4;A3_N;BATN;confirmed pin
+3;U_BAL;5;A3_BIAS;BIAS;confirmed pin
+3;U_BAL;6;A3_STAT;STAT;"local reserve; feedback TBD"
+3;U_BAL;7;A3_ISET;ISET;confirmed pin
+3;U_BAL;8;A3_EN;EN;local control candidate
+3;U_BAL;9;A3_N;EP;local pad convention
+3;L;1;A3_SW;1uH initial;functional connection supported by Fig1 description
+3;L;2;A3_C;1uH initial;current candidate only
+3;CTOP;1;A3_P;1uF initial;"p4; effective C verify"
+3;CTOP;2;A3_C;1uF initial;p4
+3;CBOT;1;A3_C;1uF initial;p4
+3;CBOT;2;A3_N;1uF initial;p4
+3;CBIAS;1;A3_BIAS;10nF;p4
+3;CBIAS;2;A3_SW;10nF;p4
+3;CISET;1;A3_ISET;1nF;p4
+3;CISET;2;A3_N;1nF;p4
+3;RISET;1;A3_ISET;100k / test variants;p8
+3;RISET;2;A3_N;100k / test variants;p8
+3;NC_RELAY;CONTACT_A;A3_EN;AQY412S candidate;physical number TBD
+3;NC_RELAY;CONTACT_B;A3_N;AQY412S candidate;physical number TBD
+3;NC_RELAY;LED_A;LED3_A;AQY412S candidate;physical number TBD
+3;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+3;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+3;RLED;2;LED3_A;270R candidate;separate resistor
+3;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+4;U_BAL;1;A4_C;BATC;confirmed pin / midpoint
+4;U_BAL;2;A4_P;BATP;confirmed pin
+4;U_BAL;3;A4_SW;SW;confirmed pin
+4;U_BAL;4;A4_N;BATN;confirmed pin
+4;U_BAL;5;A4_BIAS;BIAS;confirmed pin
+4;U_BAL;6;A4_STAT;STAT;"local reserve; feedback TBD"
+4;U_BAL;7;A4_ISET;ISET;confirmed pin
+4;U_BAL;8;A4_EN;EN;local control candidate
+4;U_BAL;9;A4_N;EP;local pad convention
+4;L;1;A4_SW;1uH initial;functional connection supported by Fig1 description
+4;L;2;A4_C;1uH initial;current candidate only
+4;CTOP;1;A4_P;1uF initial;"p4; effective C verify"
+4;CTOP;2;A4_C;1uF initial;p4
+4;CBOT;1;A4_C;1uF initial;p4
+4;CBOT;2;A4_N;1uF initial;p4
+4;CBIAS;1;A4_BIAS;10nF;p4
+4;CBIAS;2;A4_SW;10nF;p4
+4;CISET;1;A4_ISET;1nF;p4
+4;CISET;2;A4_N;1nF;p4
+4;RISET;1;A4_ISET;100k / test variants;p8
+4;RISET;2;A4_N;100k / test variants;p8
+4;NC_RELAY;CONTACT_A;A4_EN;AQY412S candidate;physical number TBD
+4;NC_RELAY;CONTACT_B;A4_N;AQY412S candidate;physical number TBD
+4;NC_RELAY;LED_A;LED4_A;AQY412S candidate;physical number TBD
+4;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+4;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+4;RLED;2;LED4_A;270R candidate;separate resistor
+4;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+5;U_BAL;1;A5_C;BATC;confirmed pin / midpoint
+5;U_BAL;2;A5_P;BATP;confirmed pin
+5;U_BAL;3;A5_SW;SW;confirmed pin
+5;U_BAL;4;A5_N;BATN;confirmed pin
+5;U_BAL;5;A5_BIAS;BIAS;confirmed pin
+5;U_BAL;6;A5_STAT;STAT;"local reserve; feedback TBD"
+5;U_BAL;7;A5_ISET;ISET;confirmed pin
+5;U_BAL;8;A5_EN;EN;local control candidate
+5;U_BAL;9;A5_N;EP;local pad convention
+5;L;1;A5_SW;1uH initial;functional connection supported by Fig1 description
+5;L;2;A5_C;1uH initial;current candidate only
+5;CTOP;1;A5_P;1uF initial;"p4; effective C verify"
+5;CTOP;2;A5_C;1uF initial;p4
+5;CBOT;1;A5_C;1uF initial;p4
+5;CBOT;2;A5_N;1uF initial;p4
+5;CBIAS;1;A5_BIAS;10nF;p4
+5;CBIAS;2;A5_SW;10nF;p4
+5;CISET;1;A5_ISET;1nF;p4
+5;CISET;2;A5_N;1nF;p4
+5;RISET;1;A5_ISET;100k / test variants;p8
+5;RISET;2;A5_N;100k / test variants;p8
+5;NC_RELAY;CONTACT_A;A5_EN;AQY412S candidate;physical number TBD
+5;NC_RELAY;CONTACT_B;A5_N;AQY412S candidate;physical number TBD
+5;NC_RELAY;LED_A;LED5_A;AQY412S candidate;physical number TBD
+5;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+5;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+5;RLED;2;LED5_A;270R candidate;separate resistor
+5;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+6;U_BAL;1;A6_C;BATC;confirmed pin / midpoint
+6;U_BAL;2;A6_P;BATP;confirmed pin
+6;U_BAL;3;A6_SW;SW;confirmed pin
+6;U_BAL;4;A6_N;BATN;confirmed pin
+6;U_BAL;5;A6_BIAS;BIAS;confirmed pin
+6;U_BAL;6;A6_STAT;STAT;"local reserve; feedback TBD"
+6;U_BAL;7;A6_ISET;ISET;confirmed pin
+6;U_BAL;8;A6_EN;EN;local control candidate
+6;U_BAL;9;A6_N;EP;local pad convention
+6;L;1;A6_SW;1uH initial;functional connection supported by Fig1 description
+6;L;2;A6_C;1uH initial;current candidate only
+6;CTOP;1;A6_P;1uF initial;"p4; effective C verify"
+6;CTOP;2;A6_C;1uF initial;p4
+6;CBOT;1;A6_C;1uF initial;p4
+6;CBOT;2;A6_N;1uF initial;p4
+6;CBIAS;1;A6_BIAS;10nF;p4
+6;CBIAS;2;A6_SW;10nF;p4
+6;CISET;1;A6_ISET;1nF;p4
+6;CISET;2;A6_N;1nF;p4
+6;RISET;1;A6_ISET;100k / test variants;p8
+6;RISET;2;A6_N;100k / test variants;p8
+6;NC_RELAY;CONTACT_A;A6_EN;AQY412S candidate;physical number TBD
+6;NC_RELAY;CONTACT_B;A6_N;AQY412S candidate;physical number TBD
+6;NC_RELAY;LED_A;LED6_A;AQY412S candidate;physical number TBD
+6;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+6;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+6;RLED;2;LED6_A;270R candidate;separate resistor
+6;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+7;U_BAL;1;A7_C;BATC;confirmed pin / midpoint
+7;U_BAL;2;A7_P;BATP;confirmed pin
+7;U_BAL;3;A7_SW;SW;confirmed pin
+7;U_BAL;4;A7_N;BATN;confirmed pin
+7;U_BAL;5;A7_BIAS;BIAS;confirmed pin
+7;U_BAL;6;A7_STAT;STAT;"local reserve; feedback TBD"
+7;U_BAL;7;A7_ISET;ISET;confirmed pin
+7;U_BAL;8;A7_EN;EN;local control candidate
+7;U_BAL;9;A7_N;EP;local pad convention
+7;L;1;A7_SW;1uH initial;functional connection supported by Fig1 description
+7;L;2;A7_C;1uH initial;current candidate only
+7;CTOP;1;A7_P;1uF initial;"p4; effective C verify"
+7;CTOP;2;A7_C;1uF initial;p4
+7;CBOT;1;A7_C;1uF initial;p4
+7;CBOT;2;A7_N;1uF initial;p4
+7;CBIAS;1;A7_BIAS;10nF;p4
+7;CBIAS;2;A7_SW;10nF;p4
+7;CISET;1;A7_ISET;1nF;p4
+7;CISET;2;A7_N;1nF;p4
+7;RISET;1;A7_ISET;100k / test variants;p8
+7;RISET;2;A7_N;100k / test variants;p8
+7;NC_RELAY;CONTACT_A;A7_EN;AQY412S candidate;physical number TBD
+7;NC_RELAY;CONTACT_B;A7_N;AQY412S candidate;physical number TBD
+7;NC_RELAY;LED_A;LED7_A;AQY412S candidate;physical number TBD
+7;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+7;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+7;RLED;2;LED7_A;270R candidate;separate resistor
+7;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+8;U_BAL;1;A8_C;BATC;confirmed pin / midpoint
+8;U_BAL;2;A8_P;BATP;confirmed pin
+8;U_BAL;3;A8_SW;SW;confirmed pin
+8;U_BAL;4;A8_N;BATN;confirmed pin
+8;U_BAL;5;A8_BIAS;BIAS;confirmed pin
+8;U_BAL;6;A8_STAT;STAT;"local reserve; feedback TBD"
+8;U_BAL;7;A8_ISET;ISET;confirmed pin
+8;U_BAL;8;A8_EN;EN;local control candidate
+8;U_BAL;9;A8_N;EP;local pad convention
+8;L;1;A8_SW;1uH initial;functional connection supported by Fig1 description
+8;L;2;A8_C;1uH initial;current candidate only
+8;CTOP;1;A8_P;1uF initial;"p4; effective C verify"
+8;CTOP;2;A8_C;1uF initial;p4
+8;CBOT;1;A8_C;1uF initial;p4
+8;CBOT;2;A8_N;1uF initial;p4
+8;CBIAS;1;A8_BIAS;10nF;p4
+8;CBIAS;2;A8_SW;10nF;p4
+8;CISET;1;A8_ISET;1nF;p4
+8;CISET;2;A8_N;1nF;p4
+8;RISET;1;A8_ISET;100k / test variants;p8
+8;RISET;2;A8_N;100k / test variants;p8
+8;NC_RELAY;CONTACT_A;A8_EN;AQY412S candidate;physical number TBD
+8;NC_RELAY;CONTACT_B;A8_N;AQY412S candidate;physical number TBD
+8;NC_RELAY;LED_A;LED8_A;AQY412S candidate;physical number TBD
+8;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+8;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+8;RLED;2;LED8_A;270R candidate;separate resistor
+8;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+9;U_BAL;1;A9_C;BATC;confirmed pin / midpoint
+9;U_BAL;2;A9_P;BATP;confirmed pin
+9;U_BAL;3;A9_SW;SW;confirmed pin
+9;U_BAL;4;A9_N;BATN;confirmed pin
+9;U_BAL;5;A9_BIAS;BIAS;confirmed pin
+9;U_BAL;6;A9_STAT;STAT;"local reserve; feedback TBD"
+9;U_BAL;7;A9_ISET;ISET;confirmed pin
+9;U_BAL;8;A9_EN;EN;local control candidate
+9;U_BAL;9;A9_N;EP;local pad convention
+9;L;1;A9_SW;1uH initial;functional connection supported by Fig1 description
+9;L;2;A9_C;1uH initial;current candidate only
+9;CTOP;1;A9_P;1uF initial;"p4; effective C verify"
+9;CTOP;2;A9_C;1uF initial;p4
+9;CBOT;1;A9_C;1uF initial;p4
+9;CBOT;2;A9_N;1uF initial;p4
+9;CBIAS;1;A9_BIAS;10nF;p4
+9;CBIAS;2;A9_SW;10nF;p4
+9;CISET;1;A9_ISET;1nF;p4
+9;CISET;2;A9_N;1nF;p4
+9;RISET;1;A9_ISET;100k / test variants;p8
+9;RISET;2;A9_N;100k / test variants;p8
+9;NC_RELAY;CONTACT_A;A9_EN;AQY412S candidate;physical number TBD
+9;NC_RELAY;CONTACT_B;A9_N;AQY412S candidate;physical number TBD
+9;NC_RELAY;LED_A;LED9_A;AQY412S candidate;physical number TBD
+9;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+9;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+9;RLED;2;LED9_A;270R candidate;separate resistor
+9;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+10;U_BAL;1;A10_C;BATC;confirmed pin / midpoint
+10;U_BAL;2;A10_P;BATP;confirmed pin
+10;U_BAL;3;A10_SW;SW;confirmed pin
+10;U_BAL;4;A10_N;BATN;confirmed pin
+10;U_BAL;5;A10_BIAS;BIAS;confirmed pin
+10;U_BAL;6;A10_STAT;STAT;"local reserve; feedback TBD"
+10;U_BAL;7;A10_ISET;ISET;confirmed pin
+10;U_BAL;8;A10_EN;EN;local control candidate
+10;U_BAL;9;A10_N;EP;local pad convention
+10;L;1;A10_SW;1uH initial;functional connection supported by Fig1 description
+10;L;2;A10_C;1uH initial;current candidate only
+10;CTOP;1;A10_P;1uF initial;"p4; effective C verify"
+10;CTOP;2;A10_C;1uF initial;p4
+10;CBOT;1;A10_C;1uF initial;p4
+10;CBOT;2;A10_N;1uF initial;p4
+10;CBIAS;1;A10_BIAS;10nF;p4
+10;CBIAS;2;A10_SW;10nF;p4
+10;CISET;1;A10_ISET;1nF;p4
+10;CISET;2;A10_N;1nF;p4
+10;RISET;1;A10_ISET;100k / test variants;p8
+10;RISET;2;A10_N;100k / test variants;p8
+10;NC_RELAY;CONTACT_A;A10_EN;AQY412S candidate;physical number TBD
+10;NC_RELAY;CONTACT_B;A10_N;AQY412S candidate;physical number TBD
+10;NC_RELAY;LED_A;LED10_A;AQY412S candidate;physical number TBD
+10;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+10;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+10;RLED;2;LED10_A;270R candidate;separate resistor
+10;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+11;U_BAL;1;A11_C;BATC;confirmed pin / midpoint
+11;U_BAL;2;A11_P;BATP;confirmed pin
+11;U_BAL;3;A11_SW;SW;confirmed pin
+11;U_BAL;4;A11_N;BATN;confirmed pin
+11;U_BAL;5;A11_BIAS;BIAS;confirmed pin
+11;U_BAL;6;A11_STAT;STAT;"local reserve; feedback TBD"
+11;U_BAL;7;A11_ISET;ISET;confirmed pin
+11;U_BAL;8;A11_EN;EN;local control candidate
+11;U_BAL;9;A11_N;EP;local pad convention
+11;L;1;A11_SW;1uH initial;functional connection supported by Fig1 description
+11;L;2;A11_C;1uH initial;current candidate only
+11;CTOP;1;A11_P;1uF initial;"p4; effective C verify"
+11;CTOP;2;A11_C;1uF initial;p4
+11;CBOT;1;A11_C;1uF initial;p4
+11;CBOT;2;A11_N;1uF initial;p4
+11;CBIAS;1;A11_BIAS;10nF;p4
+11;CBIAS;2;A11_SW;10nF;p4
+11;CISET;1;A11_ISET;1nF;p4
+11;CISET;2;A11_N;1nF;p4
+11;RISET;1;A11_ISET;100k / test variants;p8
+11;RISET;2;A11_N;100k / test variants;p8
+11;NC_RELAY;CONTACT_A;A11_EN;AQY412S candidate;physical number TBD
+11;NC_RELAY;CONTACT_B;A11_N;AQY412S candidate;physical number TBD
+11;NC_RELAY;LED_A;LED11_A;AQY412S candidate;physical number TBD
+11;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+11;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+11;RLED;2;LED11_A;270R candidate;separate resistor
+11;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+12;U_BAL;1;A12_C;BATC;confirmed pin / midpoint
+12;U_BAL;2;A12_P;BATP;confirmed pin
+12;U_BAL;3;A12_SW;SW;confirmed pin
+12;U_BAL;4;A12_N;BATN;confirmed pin
+12;U_BAL;5;A12_BIAS;BIAS;confirmed pin
+12;U_BAL;6;A12_STAT;STAT;"local reserve; feedback TBD"
+12;U_BAL;7;A12_ISET;ISET;confirmed pin
+12;U_BAL;8;A12_EN;EN;local control candidate
+12;U_BAL;9;A12_N;EP;local pad convention
+12;L;1;A12_SW;1uH initial;functional connection supported by Fig1 description
+12;L;2;A12_C;1uH initial;current candidate only
+12;CTOP;1;A12_P;1uF initial;"p4; effective C verify"
+12;CTOP;2;A12_C;1uF initial;p4
+12;CBOT;1;A12_C;1uF initial;p4
+12;CBOT;2;A12_N;1uF initial;p4
+12;CBIAS;1;A12_BIAS;10nF;p4
+12;CBIAS;2;A12_SW;10nF;p4
+12;CISET;1;A12_ISET;1nF;p4
+12;CISET;2;A12_N;1nF;p4
+12;RISET;1;A12_ISET;100k / test variants;p8
+12;RISET;2;A12_N;100k / test variants;p8
+12;NC_RELAY;CONTACT_A;A12_EN;AQY412S candidate;physical number TBD
+12;NC_RELAY;CONTACT_B;A12_N;AQY412S candidate;physical number TBD
+12;NC_RELAY;LED_A;LED12_A;AQY412S candidate;physical number TBD
+12;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+12;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+12;RLED;2;LED12_A;270R candidate;separate resistor
+12;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+13;U_BAL;1;A13_C;BATC;confirmed pin / midpoint
+13;U_BAL;2;A13_P;BATP;confirmed pin
+13;U_BAL;3;A13_SW;SW;confirmed pin
+13;U_BAL;4;A13_N;BATN;confirmed pin
+13;U_BAL;5;A13_BIAS;BIAS;confirmed pin
+13;U_BAL;6;A13_STAT;STAT;"local reserve; feedback TBD"
+13;U_BAL;7;A13_ISET;ISET;confirmed pin
+13;U_BAL;8;A13_EN;EN;local control candidate
+13;U_BAL;9;A13_N;EP;local pad convention
+13;L;1;A13_SW;1uH initial;functional connection supported by Fig1 description
+13;L;2;A13_C;1uH initial;current candidate only
+13;CTOP;1;A13_P;1uF initial;"p4; effective C verify"
+13;CTOP;2;A13_C;1uF initial;p4
+13;CBOT;1;A13_C;1uF initial;p4
+13;CBOT;2;A13_N;1uF initial;p4
+13;CBIAS;1;A13_BIAS;10nF;p4
+13;CBIAS;2;A13_SW;10nF;p4
+13;CISET;1;A13_ISET;1nF;p4
+13;CISET;2;A13_N;1nF;p4
+13;RISET;1;A13_ISET;100k / test variants;p8
+13;RISET;2;A13_N;100k / test variants;p8
+13;NC_RELAY;CONTACT_A;A13_EN;AQY412S candidate;physical number TBD
+13;NC_RELAY;CONTACT_B;A13_N;AQY412S candidate;physical number TBD
+13;NC_RELAY;LED_A;LED13_A;AQY412S candidate;physical number TBD
+13;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+13;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+13;RLED;2;LED13_A;270R candidate;separate resistor
+13;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+14;U_BAL;1;A14_C;BATC;confirmed pin / midpoint
+14;U_BAL;2;A14_P;BATP;confirmed pin
+14;U_BAL;3;A14_SW;SW;confirmed pin
+14;U_BAL;4;A14_N;BATN;confirmed pin
+14;U_BAL;5;A14_BIAS;BIAS;confirmed pin
+14;U_BAL;6;A14_STAT;STAT;"local reserve; feedback TBD"
+14;U_BAL;7;A14_ISET;ISET;confirmed pin
+14;U_BAL;8;A14_EN;EN;local control candidate
+14;U_BAL;9;A14_N;EP;local pad convention
+14;L;1;A14_SW;1uH initial;functional connection supported by Fig1 description
+14;L;2;A14_C;1uH initial;current candidate only
+14;CTOP;1;A14_P;1uF initial;"p4; effective C verify"
+14;CTOP;2;A14_C;1uF initial;p4
+14;CBOT;1;A14_C;1uF initial;p4
+14;CBOT;2;A14_N;1uF initial;p4
+14;CBIAS;1;A14_BIAS;10nF;p4
+14;CBIAS;2;A14_SW;10nF;p4
+14;CISET;1;A14_ISET;1nF;p4
+14;CISET;2;A14_N;1nF;p4
+14;RISET;1;A14_ISET;100k / test variants;p8
+14;RISET;2;A14_N;100k / test variants;p8
+14;NC_RELAY;CONTACT_A;A14_EN;AQY412S candidate;physical number TBD
+14;NC_RELAY;CONTACT_B;A14_N;AQY412S candidate;physical number TBD
+14;NC_RELAY;LED_A;LED14_A;AQY412S candidate;physical number TBD
+14;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+14;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+14;RLED;2;LED14_A;270R candidate;separate resistor
+14;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+15;U_BAL;1;A15_C;BATC;confirmed pin / midpoint
+15;U_BAL;2;A15_P;BATP;confirmed pin
+15;U_BAL;3;A15_SW;SW;confirmed pin
+15;U_BAL;4;A15_N;BATN;confirmed pin
+15;U_BAL;5;A15_BIAS;BIAS;confirmed pin
+15;U_BAL;6;A15_STAT;STAT;"local reserve; feedback TBD"
+15;U_BAL;7;A15_ISET;ISET;confirmed pin
+15;U_BAL;8;A15_EN;EN;local control candidate
+15;U_BAL;9;A15_N;EP;local pad convention
+15;L;1;A15_SW;1uH initial;functional connection supported by Fig1 description
+15;L;2;A15_C;1uH initial;current candidate only
+15;CTOP;1;A15_P;1uF initial;"p4; effective C verify"
+15;CTOP;2;A15_C;1uF initial;p4
+15;CBOT;1;A15_C;1uF initial;p4
+15;CBOT;2;A15_N;1uF initial;p4
+15;CBIAS;1;A15_BIAS;10nF;p4
+15;CBIAS;2;A15_SW;10nF;p4
+15;CISET;1;A15_ISET;1nF;p4
+15;CISET;2;A15_N;1nF;p4
+15;RISET;1;A15_ISET;100k / test variants;p8
+15;RISET;2;A15_N;100k / test variants;p8
+15;NC_RELAY;CONTACT_A;A15_EN;AQY412S candidate;physical number TBD
+15;NC_RELAY;CONTACT_B;A15_N;AQY412S candidate;physical number TBD
+15;NC_RELAY;LED_A;LED15_A;AQY412S candidate;physical number TBD
+15;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+15;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+15;RLED;2;LED15_A;270R candidate;separate resistor
+15;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+16;U_BAL;1;A16_C;BATC;confirmed pin / midpoint
+16;U_BAL;2;A16_P;BATP;confirmed pin
+16;U_BAL;3;A16_SW;SW;confirmed pin
+16;U_BAL;4;A16_N;BATN;confirmed pin
+16;U_BAL;5;A16_BIAS;BIAS;confirmed pin
+16;U_BAL;6;A16_STAT;STAT;"local reserve; feedback TBD"
+16;U_BAL;7;A16_ISET;ISET;confirmed pin
+16;U_BAL;8;A16_EN;EN;local control candidate
+16;U_BAL;9;A16_N;EP;local pad convention
+16;L;1;A16_SW;1uH initial;functional connection supported by Fig1 description
+16;L;2;A16_C;1uH initial;current candidate only
+16;CTOP;1;A16_P;1uF initial;"p4; effective C verify"
+16;CTOP;2;A16_C;1uF initial;p4
+16;CBOT;1;A16_C;1uF initial;p4
+16;CBOT;2;A16_N;1uF initial;p4
+16;CBIAS;1;A16_BIAS;10nF;p4
+16;CBIAS;2;A16_SW;10nF;p4
+16;CISET;1;A16_ISET;1nF;p4
+16;CISET;2;A16_N;1nF;p4
+16;RISET;1;A16_ISET;100k / test variants;p8
+16;RISET;2;A16_N;100k / test variants;p8
+16;NC_RELAY;CONTACT_A;A16_EN;AQY412S candidate;physical number TBD
+16;NC_RELAY;CONTACT_B;A16_N;AQY412S candidate;physical number TBD
+16;NC_RELAY;LED_A;LED16_A;AQY412S candidate;physical number TBD
+16;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+16;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+16;RLED;2;LED16_A;270R candidate;separate resistor
+16;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+17;U_BAL;1;A17_C;BATC;confirmed pin / midpoint
+17;U_BAL;2;A17_P;BATP;confirmed pin
+17;U_BAL;3;A17_SW;SW;confirmed pin
+17;U_BAL;4;A17_N;BATN;confirmed pin
+17;U_BAL;5;A17_BIAS;BIAS;confirmed pin
+17;U_BAL;6;A17_STAT;STAT;"local reserve; feedback TBD"
+17;U_BAL;7;A17_ISET;ISET;confirmed pin
+17;U_BAL;8;A17_EN;EN;local control candidate
+17;U_BAL;9;A17_N;EP;local pad convention
+17;L;1;A17_SW;1uH initial;functional connection supported by Fig1 description
+17;L;2;A17_C;1uH initial;current candidate only
+17;CTOP;1;A17_P;1uF initial;"p4; effective C verify"
+17;CTOP;2;A17_C;1uF initial;p4
+17;CBOT;1;A17_C;1uF initial;p4
+17;CBOT;2;A17_N;1uF initial;p4
+17;CBIAS;1;A17_BIAS;10nF;p4
+17;CBIAS;2;A17_SW;10nF;p4
+17;CISET;1;A17_ISET;1nF;p4
+17;CISET;2;A17_N;1nF;p4
+17;RISET;1;A17_ISET;100k / test variants;p8
+17;RISET;2;A17_N;100k / test variants;p8
+17;NC_RELAY;CONTACT_A;A17_EN;AQY412S candidate;physical number TBD
+17;NC_RELAY;CONTACT_B;A17_N;AQY412S candidate;physical number TBD
+17;NC_RELAY;LED_A;LED17_A;AQY412S candidate;physical number TBD
+17;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+17;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+17;RLED;2;LED17_A;270R candidate;separate resistor
+17;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+18;U_BAL;1;A18_C;BATC;confirmed pin / midpoint
+18;U_BAL;2;A18_P;BATP;confirmed pin
+18;U_BAL;3;A18_SW;SW;confirmed pin
+18;U_BAL;4;A18_N;BATN;confirmed pin
+18;U_BAL;5;A18_BIAS;BIAS;confirmed pin
+18;U_BAL;6;A18_STAT;STAT;"local reserve; feedback TBD"
+18;U_BAL;7;A18_ISET;ISET;confirmed pin
+18;U_BAL;8;A18_EN;EN;local control candidate
+18;U_BAL;9;A18_N;EP;local pad convention
+18;L;1;A18_SW;1uH initial;functional connection supported by Fig1 description
+18;L;2;A18_C;1uH initial;current candidate only
+18;CTOP;1;A18_P;1uF initial;"p4; effective C verify"
+18;CTOP;2;A18_C;1uF initial;p4
+18;CBOT;1;A18_C;1uF initial;p4
+18;CBOT;2;A18_N;1uF initial;p4
+18;CBIAS;1;A18_BIAS;10nF;p4
+18;CBIAS;2;A18_SW;10nF;p4
+18;CISET;1;A18_ISET;1nF;p4
+18;CISET;2;A18_N;1nF;p4
+18;RISET;1;A18_ISET;100k / test variants;p8
+18;RISET;2;A18_N;100k / test variants;p8
+18;NC_RELAY;CONTACT_A;A18_EN;AQY412S candidate;physical number TBD
+18;NC_RELAY;CONTACT_B;A18_N;AQY412S candidate;physical number TBD
+18;NC_RELAY;LED_A;LED18_A;AQY412S candidate;physical number TBD
+18;NC_RELAY;LED_K;BAL_BANK_B_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+18;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+18;RLED;2;LED18_A;270R candidate;separate resistor
+18;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
+19;U_BAL;1;A19_C;BATC;confirmed pin / midpoint
+19;U_BAL;2;A19_P;BATP;confirmed pin
+19;U_BAL;3;A19_SW;SW;confirmed pin
+19;U_BAL;4;A19_N;BATN;confirmed pin
+19;U_BAL;5;A19_BIAS;BIAS;confirmed pin
+19;U_BAL;6;A19_STAT;STAT;"local reserve; feedback TBD"
+19;U_BAL;7;A19_ISET;ISET;confirmed pin
+19;U_BAL;8;A19_EN;EN;local control candidate
+19;U_BAL;9;A19_N;EP;local pad convention
+19;L;1;A19_SW;1uH initial;functional connection supported by Fig1 description
+19;L;2;A19_C;1uH initial;current candidate only
+19;CTOP;1;A19_P;1uF initial;"p4; effective C verify"
+19;CTOP;2;A19_C;1uF initial;p4
+19;CBOT;1;A19_C;1uF initial;p4
+19;CBOT;2;A19_N;1uF initial;p4
+19;CBIAS;1;A19_BIAS;10nF;p4
+19;CBIAS;2;A19_SW;10nF;p4
+19;CISET;1;A19_ISET;1nF;p4
+19;CISET;2;A19_N;1nF;p4
+19;RISET;1;A19_ISET;100k / test variants;p8
+19;RISET;2;A19_N;100k / test variants;p8
+19;NC_RELAY;CONTACT_A;A19_EN;AQY412S candidate;physical number TBD
+19;NC_RELAY;CONTACT_B;A19_N;AQY412S candidate;physical number TBD
+19;NC_RELAY;LED_A;LED19_A;AQY412S candidate;physical number TBD
+19;NC_RELAY;LED_K;BAL_BANK_A_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+19;RLED;1;LOGIC_3V3;270R candidate;reserve supply
+19;RLED;2;LED19_A;270R candidate;separate resistor
+19;CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified

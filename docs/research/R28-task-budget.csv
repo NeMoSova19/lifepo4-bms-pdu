@@ -1,0 +1,13 @@
+task;period_candidate;function;qualification
+hardware_trip;async;без MCU;измерить полную задержку
+fault_irq;event;фиксирует и публикует fault;не основной выключатель
+current;2–5 ms;IADC, time/quality;проверить conversion/settling
+cell_scan;50–100 ms + overhead;10–20 каналов по 5 ms (сценарий);deadline зависит от защиты
+safety;5–10 ms;арбитр по свежим значениям;не заменяет SCP
+pdu;5–10 ms;автоматы и feedback;уточнить timing hardware
+temperature;100–500 ms;NTC, mux;проверить тепловую динамику
+balance;100–500 ms;проверка разрешения;"не период банков; R32"
+soc;20–100 ms;интеграция по timestamps;R31
+telemetry;100–1000 ms;CAN, UART;протокол TBD
+health_watchdog;window TBD;health всех задач;не ISR feed
+logging;event/deferred;ограничение записи;не блокировать защиты

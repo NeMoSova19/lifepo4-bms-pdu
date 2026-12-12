@@ -1,0 +1,85 @@
+﻿device,no,label,type,cache,expected,pad,X,Y,W,H
+PAC25140,1,PF1,bidirectional,"('PF1', 'bidirectional')",PF1,1,-4.925,-4.25,0.75,0.27
+PAC25140,2,PF0,bidirectional,"('PF0', 'bidirectional')",PF0,2,-4.925,-3.75,0.75,0.27
+PAC25140,3,VCC33,power_out,"('VCC33', 'power_out')",VCC33,3,-4.925,-3.25,0.75,0.27
+PAC25140,4,PG0,bidirectional,"('PG0', 'bidirectional')",PG0,4,-4.925,-2.75,0.75,0.27
+PAC25140,5,PG1,bidirectional,"('PG1', 'bidirectional')",PG1,5,-4.925,-2.25,0.75,0.27
+PAC25140,6,PG2,bidirectional,"('PG2', 'bidirectional')",PG2,6,-4.925,-1.75,0.75,0.27
+PAC25140,7,PG3,bidirectional,"('PG3', 'bidirectional')",PG3,7,-4.925,-1.25,0.75,0.27
+PAC25140,8,PB,input,"('PB', 'input')",PB,8,-4.925,-0.75,0.75,0.27
+PAC25140,9,AIO0,bidirectional,"('AIO0', 'bidirectional')",AIO0,9,-4.925,-0.25,0.75,0.27
+PAC25140,10,ISNSN,input,"('ISNSN', 'input')",ISNSN,10,-4.925,0.25,0.75,0.27
+PAC25140,11,ISNSP,input,"('ISNSP', 'input')",ISNSP,11,-4.925,0.75,0.75,0.27
+PAC25140,12,VB0,input,"('VB0', 'input')",VB0,12,-4.925,1.25,0.75,0.27
+PAC25140,13,VB1,input,"('VB1', 'input')",VB1,13,-4.925,1.75,0.75,0.27
+PAC25140,14,VB2,input,"('VB2', 'input')",VB2,14,-4.925,2.25,0.75,0.27
+PAC25140,15,VB3,input,"('VB3', 'input')",VB3,15,-4.925,2.75,0.75,0.27
+PAC25140,16,VB4,input,"('VB4', 'input')",VB4,16,-4.925,3.25,0.75,0.27
+PAC25140,17,VB5,input,"('VB5', 'input')",VB5,17,-4.925,3.75,0.75,0.27
+PAC25140,18,VB6,input,"('VB6', 'input')",VB6,18,-4.925,4.25,0.75,0.27
+PAC25140,19,VB7,input,"('VB7', 'input')",VB7,19,-4.25,4.925,0.27,0.75
+PAC25140,20,VB8,input,"('VB8', 'input')",VB8,20,-3.75,4.925,0.27,0.75
+PAC25140,21,VB9,input,"('VB9', 'input')",VB9,21,-3.25,4.925,0.27,0.75
+PAC25140,22,VB10,input,"('VB10', 'input')",VB10,22,-2.75,4.925,0.27,0.75
+PAC25140,23,VB11,input,"('VB11', 'input')",VB11,23,-2.25,4.925,0.27,0.75
+PAC25140,24,VB12,input,"('VB12', 'input')",VB12,24,-1.75,4.925,0.27,0.75
+PAC25140,25,VB13,input,"('VB13', 'input')",VB13,25,-1.25,4.925,0.27,0.75
+PAC25140,26,VB14,input,"('VB14', 'input')",VB14,26,-0.75,4.925,0.27,0.75
+PAC25140,27,VB15,input,"('VB15', 'input')",VB15,27,-0.25,4.925,0.27,0.75
+PAC25140,28,VB16,input,"('VB16', 'input')",VB16,28,0.25,4.925,0.27,0.75
+PAC25140,29,VB17,input,"('VB17', 'input')",VB17,29,0.75,4.925,0.27,0.75
+PAC25140,30,VB18,input,"('VB18', 'input')",VB18,30,1.25,4.925,0.27,0.75
+PAC25140,31,VB19,input,"('VB19', 'input')",VB19,31,1.75,4.925,0.27,0.75
+PAC25140,32,VB20,input,"('VB20', 'input')",VB20,32,2.25,4.925,0.27,0.75
+PAC25140,33,BAT,power_in,"('BAT', 'power_in')",BAT,33,2.75,4.925,0.27,0.75
+PAC25140,34,CHG,output,"('CHG', 'output')",CHG,34,3.25,4.925,0.27,0.75
+PAC25140,35,VCP,power_out,"('VCP', 'power_out')",VCP,35,3.75,4.925,0.27,0.75
+PAC25140,36,VIN,power_in,"('VIN', 'power_in')",VIN,36,4.925,4.25,0.75,0.27
+PAC25140,37,DSG,output,"('DSG', 'output')",DSG,37,4.925,3.25,0.75,0.27
+PAC25140,38,PACK+,passive,"('PACK+', 'passive')",PACK+,38,4.925,2.75,0.75,0.27
+PAC25140,39,BST,passive,"('BST', 'passive')",BST,39,4.925,1.75,0.75,0.27
+PAC25140,40,DRM,output,"('DRM', 'output')",DRM,40,4.925,1.25,0.75,0.27
+PAC25140,41,SRC,passive,"('SRC', 'passive')",SRC,41,4.925,0.75,0.75,0.27
+PAC25140,42,FUSE,output,"('FUSE', 'output')",FUSE,42,4.925,-0.25,0.75,0.27
+PAC25140,43,VSYS,power_out,"('VSYS', 'power_out')",VSYS,43,4.925,-0.75,0.75,0.27
+PAC25140,44,REGO,passive,"('REGO', 'passive')",REGO,44,4.925,-1.25,0.75,0.27
+PAC25140,45,VP,power_in,"('VP', 'power_in')",VP,45,4.925,-1.75,0.75,0.27
+PAC25140,46,CSM,input,"('CSM', 'input')",CSM,46,4.925,-2.25,0.75,0.27
+PAC25140,47,PD5,bidirectional,"('PD5', 'bidirectional')",PD5,47,4.925,-2.75,0.75,0.27
+PAC25140,48,PD4,bidirectional,"('PD4', 'bidirectional')",PD4,48,4.925,-3.25,0.75,0.27
+PAC25140,49,PD3/AD1,bidirectional,"('PD3/AD1', 'bidirectional')",PD3/AD1,49,4.925,-3.75,0.75,0.27
+PAC25140,50,VSS,power_in,"('VSS', 'power_in')",VSS,50,4.925,-4.25,0.75,0.27
+PAC25140,51,PD2/AD2,bidirectional,"('PD2/AD2', 'bidirectional')",PD2/AD2,51,4.25,-4.925,0.27,0.75
+PAC25140,52,PD1/AD3,bidirectional,"('PD1/AD3', 'bidirectional')",PD1/AD3,52,3.75,-4.925,0.27,0.75
+PAC25140,53,PD0/AD4,bidirectional,"('PD0/AD4', 'bidirectional')",PD0/AD4,53,3.25,-4.925,0.27,0.75
+PAC25140,54,PE0,bidirectional,"('PE0', 'bidirectional')",PE0,54,2.75,-4.925,0.27,0.75
+PAC25140,55,PE1,bidirectional,"('PE1', 'bidirectional')",PE1,55,2.25,-4.925,0.27,0.75
+PAC25140,56,PE2,bidirectional,"('PE2', 'bidirectional')",PE2,56,1.75,-4.925,0.27,0.75
+PAC25140,57,PE3,bidirectional,"('PE3', 'bidirectional')",PE3,57,1.25,-4.925,0.27,0.75
+PAC25140,58,VCC18,power_out,"('VCC18', 'power_out')",VCC18,58,0.75,-4.925,0.27,0.75
+PAC25140,59,PE4,bidirectional,"('PE4', 'bidirectional')",PE4,59,0.25,-4.925,0.27,0.75
+PAC25140,60,PE5,bidirectional,"('PE5', 'bidirectional')",PE5,60,-0.25,-4.925,0.27,0.75
+PAC25140,61,VCORE,power_out,"('VCORE', 'power_out')",VCORE,61,-0.75,-4.925,0.27,0.75
+PAC25140,62,VCCIO,power_out,"('VCCIO', 'power_out')",VCCIO,62,-1.25,-4.925,0.27,0.75
+PAC25140,63,PF7/AD7,bidirectional,"('PF7/AD7', 'bidirectional')",PF7/AD7,63,-1.75,-4.925,0.27,0.75
+PAC25140,64,PF6/AD6,bidirectional,"('PF6/AD6', 'bidirectional')",PF6/AD6,64,-2.25,-4.925,0.27,0.75
+PAC25140,65,PF5/AD5,bidirectional,"('PF5/AD5', 'bidirectional')",PF5/AD5,65,-2.75,-4.925,0.27,0.75
+PAC25140,66,PF4/AD4,bidirectional,"('PF4/AD4', 'bidirectional')",PF4/AD4,66,-3.25,-4.925,0.27,0.75
+PAC25140,67,PF3,bidirectional,"('PF3', 'bidirectional')",PF3,67,-3.75,-4.925,0.27,0.75
+PAC25140,68,PF2,bidirectional,"('PF2', 'bidirectional')",PF2,68,-4.25,-4.925,0.27,0.75
+PAC25140,69,VSS_EP,power_in,"('VSS_EP', 'power_in')",VSS_EP,69,0,0,5.6,5.6
+ETA3000S2G,1,ISET,passive,,ISET,1,-1.1375,-0.95,1.325,0.6
+ETA3000S2G,2,BATN,power_in,,BATN,2,-1.1375,0,1.325,0.6
+ETA3000S2G,3,BIAS,passive,,BIAS,3,-1.1375,0.95,1.325,0.6
+ETA3000S2G,4,SW,output,,SW,4,1.1375,0.95,1.325,0.6
+ETA3000S2G,5,BATP,power_in,,BATP,5,1.1375,0,1.325,0.6
+ETA3000S2G,6,BATC,passive,,BATC,6,1.1375,-0.95,1.325,0.6
+ETA3000D2I,1,BATC,input,"('BATC', 'input')",BATC,1,-0.9625,-0.75,0.775,0.25
+ETA3000D2I,2,BATP,power_in,"('BATP', 'power_in')",BATP,2,-0.9625,-0.25,0.775,0.25
+ETA3000D2I,3,SW,output,"('SW', 'output')",SW,3,-0.9625,0.25,0.775,0.25
+ETA3000D2I,4,BATN,power_in,"('BATN', 'power_in')",BATN,4,-0.9625,0.75,0.775,0.25
+ETA3000D2I,5,BIAS,passive,"('BIAS', 'passive')",BIAS,5,0.9625,0.75,0.775,0.25
+ETA3000D2I,6,STAT,open_collector,"('STAT', 'open_collector')",STAT,6,0.9625,0.25,0.775,0.25
+ETA3000D2I,7,ISET,passive,"('ISET', 'passive')",ISET,7,0.9625,-0.25,0.775,0.25
+ETA3000D2I,8,EN,input,"('EN', 'input')",EN,8,0.9625,-0.75,0.775,0.25
+ETA3000D2I,9,EP,passive,"('EP', 'passive')",EP,9,0,0,0.6,1.2

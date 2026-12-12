@@ -1,0 +1,16 @@
+Логический_класс;Примеры;Правило_компоновки;Численные_параметры
+PACK_POWER;B+, P+, общие D, B−/P−;Шины, симметрия, Kelvin, DC защита;TBD по току/теплу/импульсу
+MOTOR_POWER;MOTOR+/MOTOR−;Отдельные вводы и возврат, локальный кламп;TBD
+AUX_PRIMARY;AUX_IN+/−;Отдельный возврат, фильтр, предохранитель;TBD
+AUX_SECONDARY;AUX_OUT+/−;Барьер, выходная OVP, запрет мостов;TBD по изоляции
+CELL_TAPS;CELL0..20;Защита жгута, разделить Kelvin/BAL;TBD
+CELL_SENSE;VB0..20;RC у AFE, вне SW, малые петли;TBD
+BAL_FLOAT_n;BATP/BATC/BATN/SW;Локальные опоры, SW малая площадь, независимые домены;TBD по разности потенциалов
+SHUNT_KELVIN;ISNSP/N;Парная симметрия, не силовой ток;TBD
+BUCK_SW;DRM/SRC/BST;Минимальная петля и площадь, отделение AFE;TBD
+GATE_FLOAT_n;CHG/DSG/branch gate;Рядом с FET, индивидуальные R, Kelvin source;TBD
+SAFE_HW;HW_OK/fault;Аппаратный путь, default off, не через expander;TBD
+BMS_LOGIC;3V3, SWD, GPIO;Опорная область внутри домена;TBD
+CAN_ISO;CANH/L, GND_CAN;Терминатор, TVS у ввода, барьер;TBD по кабелю и изоляции
+CHASSIS_SHIELD;Корпус/экран/плита;Контролируемый путь разряда, не мост шунта;TBD
+ISOLATION_BARRIER;Все домены/корпус;Keepout всех слоев и сборки, clearance/creepage;TBD профиль/стандарт

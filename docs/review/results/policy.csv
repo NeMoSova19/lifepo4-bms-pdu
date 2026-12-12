@@ -1,0 +1,58 @@
+﻿case,tick,input_override,M_motor_P_pre_A_aux_C_charge_D_drive,motor_latched
+plug,0,{},A,False
+plug,1,{'req': True},PA,False
+plug,2,"{'req': True, 'done': True}",MPA,False
+plug,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+plug,4,"{'req': True, 'main': True, 'off': False, 'done': True, 'plug': True}",A,False
+plug,5,"{'req': True, 'plug': True, 'pg': False}",A,False
+plug,6,"{'req': True, 'plug': True}",AC,False
+plug,7,{'req': True},A,False
+plug,8,{'req': True},A,False
+plug,9,{},A,False
+plug,10,{'req': True},PA,False
+lost_feedback,0,{},A,False
+lost_feedback,1,{'req': True},PA,False
+lost_feedback,2,"{'req': True, 'done': True}",MPA,False
+lost_feedback,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+lost_feedback,4,{'req': True},A,True
+lost_feedback,5,"{'req': True, 'main': True, 'off': False, 'done': True}",A,True
+trip,0,{},A,False
+trip,1,{'req': True},PA,False
+trip,2,"{'req': True, 'done': True}",MPA,False
+trip,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+trip,4,"{'req': True, 'main': True, 'off': False, 'done': True, 'trip': True}",-,True
+trip,5,{'req': True},-,True
+trip,6,{},-,True
+trip,7,{'clear': True},A,False
+trip,8,{'req': True},PA,False
+reset,0,{},A,False
+reset,1,{'req': True},PA,False
+reset,2,"{'req': True, 'done': True}",MPA,False
+reset,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+reset,4,"{'req': True, 'main': True, 'off': False, 'done': True, 'reset': True}",-,False
+reset,5,"{'clear': True, 'plug': True}",-,False
+reset,6,"{'clear': True, 'main': True}",-,False
+reset,7,{'clear': True},A,False
+reset,8,{'req': True},PA,False
+timeout,0,{},A,False
+timeout,1,{'req': True},PA,False
+timeout,2,{'req': True},PA,False
+timeout,3,{'req': True},PA,False
+timeout,4,{'req': True},A,True
+timeout,5,{'req': True},A,True
+motor_only,0,{},A,False
+motor_only,1,{'req': True},PA,False
+motor_only,2,"{'req': True, 'done': True}",MPA,False
+motor_only,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+motor_only,4,"{'req': True, 'main': True, 'off': False, 'done': True, 'mok': False}",A,True
+motor_only,5,{'req': True},A,True
+absent,0,"{'plug': True, 'ap': False, 'pg': False}",C,False
+absent,1,"{'ap': False, 'pg': False}",-,False
+absent,2,"{'req': True, 'ap': False, 'pg': False}",P,False
+context,0,{},A,False
+context,1,{'req': True},PA,False
+context,2,"{'req': True, 'done': True}",MPA,False
+context,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+context,4,"{'req': True, 'main': True, 'off': False, 'done': True, 'valid': False}",A,False
+context,5,{'req': True},A,False
+context,6,{'req': True},A,False

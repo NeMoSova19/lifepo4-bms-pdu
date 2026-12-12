@@ -1,0 +1,10 @@
+Item;MPN or specification;Qty per channel;14S;20S;Status
+IC;ETA3000D2I;1;19;19;"candidate; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"
+L;XAL4020-102MEC;1;19;19;"candidate; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"
+RISET;100k 1% 0603;1;19;19;"test; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"
+CISET;1nF C0G 50V;1;19;19;"test; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"
+CBIAS;10nF X7R 50V;1;19;19;"test; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"
+Cgroup;1uF X7R >=25V (MPN TBD);2;38;38;"R46/R51 test; effective C verify; historical 10uF not fixed"
+Cpair;GRM32ER71E226KE15L;0;0;0;R46 historical option, no connection until verified
+NC relay;AQY412S;1;19;19;"candidate; EN leakage unresolved; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"
+RLED;270R 1% >=0.1W;1;19;19;"test; B03 installed 19 channels, active 13/19; no solder reconfiguration TBD"

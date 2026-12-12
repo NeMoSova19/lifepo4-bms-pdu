@@ -1,0 +1,24 @@
+fault;domain;mechanism;proposed_action;recovery
+SCP;global;HW;"cut all discharge paths; inhibit precharge/BAL; charge policy TBD";latch/service
+OCD;global;HW+SW;cut discharge, global critical both branches;latch/verified recovery
+OCC;global;HW+SW;"block charge; verify direction; severe global off";qualified recovery
+BATOV;global;HW+SW;"block charge; severe global off";qualified recovery
+CELL_OV;cell;SW + PAC hardware as applicable;"block charge/BAL; discharge only if verified safe";hysteresis/ack
+CELL_UV;cell;SW + PAC hardware as applicable;"block discharge and BAL; supervised charge only if safe";hysteresis/ack
+OPEN_WIRE;cell;diagnostic;"inhibit all affected operation; default global off";service
+STALE_ADC;global;SW;inhibit all until validated;retest
+NTC_INVALID;thermal;SW;"inhibit affected modes; critical global off";retest
+BAT_TEMP;thermal;SW;"direction-specific limit; critical global off";qualified recovery
+FET_TEMP;power;SW+HW candidate;"derate; critical global off";qualified recovery
+COOLANT_LOST;power;SW/HW TBD;"derate/stop; critical cut";verified recovery
+MOTOR_OC;motor;branch HW;"cut MOTOR/precharge; AUX if present remains powered without reset in validated local fault envelope";latch/ack
+PRE_TIMEOUT;motor;SW+HW;cut motor and precharge;latch/ack
+MOTOR_FB;motor;SW+HW;"cut; escalate if actual on";service
+AUX_OC_OV;aux;branch HW;"cut AUX; inhibit drive; escalate as needed";latch/ack
+AUX_PGOOD_LOST;aux;SW/HW TBD;"if AUX_PRESENT=1 inhibit motion as appropriate; if absent not a fault; no local PGOOD dependency";verified recovery
+CAN_TIMEOUT;system;SW;"only if CAN_PRESENT and system dependency confirmed; local safety independent; safe stop per system policy";fresh command
+WD_RESET;global;HW;"all off; reset safe";retest/ack
+CONFIG_INVALID;global;SW+HW default;all off;service
+RESET_OR_BROWNOUT;global;HW+SW;"safe hardware inhibit; classify cause only with evidence; no auto restart";retest/ack
+BAL_FAULT;local/global;HW+SW;"inhibit BAL; local fuse; escalate";service
+CHARGE_ACTIVE_OR_INVALID;motor;HW+SW;"MOTOR/precharge OFF; AUX on if present, charging confirmed and safe; verify physical state";fresh request after verified charge disconnect

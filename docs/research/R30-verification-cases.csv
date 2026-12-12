@@ -1,0 +1,21 @@
+id;stimulus;expected;status
+T01;reset in each state;"no unexpected gate/precharge/AUX/BAL; fresh request";PLANNED
+T02;global hardware trip with MCU halted;"measure actual cut; independent of CPU";PLANNED
+T03;compare SCP/OCD/OCC thresholds across gain/temp;"calibrated injection; full error/time budget";PLANNED
+T04;bad config CRC or wrong cell count;all requests blocked;PLANNED
+T05;stale cell or ADC saturation;fault, no unsafe enable;PLANNED
+T06;open wire / NTC short/open;detect and inhibit;PLANNED
+T07;precharge timeout / residual reverse voltage;"no main enable; latch";PLANNED
+T08;precharge relay welded / main feedback mismatch;"detect; independent cut";PLANNED
+T09;local MOTOR fault, healthy AUX;"MOTOR cut; AUX only if global remains healthy";PLANNED
+T10;global fault during MOTOR local event;both disabled;PLANNED
+T11;AUX PGOOD loss during motion;"motion inhibit; validate brake response";PLANNED
+T12;CAN bus-off / stale command;"no new motion; safe stop";PLANNED
+T13;watchdog late/early/stuck loop;safe reset, capture cause;PLANNED
+T14;brownout/EMC reset during precharge or RUN;no unexpected restart;PLANNED
+T15;flash write interruption;valid old/new slot or lockout;PLANNED
+T16;BAL EN open/short and reset;"verify physical inhibit; failure local protection";PLANNED
+T17;charge/discharge with one bank off;verify diode paths, no unsafe current;PLANNED
+T18;hibernate and wake sources;"outputs off; required monitoring availability";PLANNED
+T19;simultaneous events / timer wrap;priority invariant, no blocked fault handling;PLANNED
+T20;loss of cooling or invalid sensor;derate/critical cut as specified;PLANNED

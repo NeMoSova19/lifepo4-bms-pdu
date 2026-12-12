@@ -1,0 +1,10 @@
+Pin,ETA3000 datasheet,KiCad symbol,Result,Note
+1,BATC,BATC,MATCH,Textual pin table checked
+2,BATP,BATP,MATCH,Textual pin table checked
+3,SW,SW,MATCH,Textual pin table checked
+4,BATN,BATN,MATCH,Textual pin table checked
+5,BIAS,BIAS,MATCH,Textual pin table checked
+6,STAT,STAT,MATCH,Textual pin table checked
+7,ISET,ISET,MATCH,Textual pin table checked
+8,EN,EN,MATCH,Textual pin table checked
+9,EP,EP,MATCH,EP represented by pin 9; local BATN

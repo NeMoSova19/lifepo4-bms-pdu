@@ -1,0 +1,10 @@
+message,rate_Hz_candidate,frames_per_update_20S,payload_draft,status
+CELL_BLOCK,10,7,index u8; sequence u8; 3*u16 mV LE,proposal
+PACK,10,1,pack_mV u32; signed current_mA i32,"proposal: 8-byte payload, quality in STATUS"
+STATUS,10,1,N u8; sequence u8; flags and quality TBD,proposal
+MOTOR,10,1,motor_mV u32; status/feedback TBD,proposal
+AUX,10,1,PGOOD/voltage/current summary TBD,proposal
+LIMITS,10,1,DCL and CCL u32 mA; unavailable sentinel TBD,proposal
+TEMP,5,2,sensor blocks with validity/index TBD,proposal
+SOC_ENERGY,5,1,SOC/validity and energy encoding TBD,proposal
+HEARTBEAT,5,1,uptime/reset/health TBD,proposal

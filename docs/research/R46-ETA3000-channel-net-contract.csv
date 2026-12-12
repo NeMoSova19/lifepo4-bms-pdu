@@ -1,0 +1,29 @@
+Component;Terminal;Logical_net;Function_or_value;Evidence_status
+U_BAL;1;A_k_C;BATC;confirmed pin / midpoint
+U_BAL;2;A_k_P;BATP;confirmed pin
+U_BAL;3;A_k_SW;SW;confirmed pin
+U_BAL;4;A_k_N;BATN;confirmed pin
+U_BAL;5;A_k_BIAS;BIAS;confirmed pin
+U_BAL;6;A_k_STAT;STAT;"local reserve; feedback TBD"
+U_BAL;7;A_k_ISET;ISET;confirmed pin
+U_BAL;8;A_k_EN;EN;local control candidate
+U_BAL;9;A_k_N;EP;local pad convention
+L;1;A_k_SW;1uH initial;functional connection supported by Fig1 description
+L;2;A_k_C;1uH initial;current candidate only
+CTOP;1;A_k_P;1uF initial;"p4; effective C verify"
+CTOP;2;A_k_C;1uF initial;p4
+CBOT;1;A_k_C;1uF initial;p4
+CBOT;2;A_k_N;1uF initial;p4
+CBIAS;1;A_k_BIAS;10nF;p4
+CBIAS;2;A_k_SW;10nF;p4
+CISET;1;A_k_ISET;1nF;p4
+CISET;2;A_k_N;1nF;p4
+RISET;1;A_k_ISET;100k / test variants;p8
+RISET;2;A_k_N;100k / test variants;p8
+NC_RELAY;CONTACT_A;A_k_EN;AQY412S candidate;physical number TBD
+NC_RELAY;CONTACT_B;A_k_N;AQY412S candidate;physical number TBD
+NC_RELAY;LED_A;LED_k_A;AQY412S candidate;physical number TBD
+NC_RELAY;LED_K;BAL_BANK_SINK;AQY412S candidate;"physical number TBD; bank driver open"
+RLED;1;AUX_3V3_BMS;270R candidate;reserve supply
+RLED;2;LED_k_A;270R candidate;separate resistor
+CPAIREXTRA;TBD;TBD;22uF historical;not wired until figure verified
