@@ -185,6 +185,8 @@ if __name__ == "__main__":
     ]:
         execute(RESEARCH / name)
     check_charge_interlock()
+    for name in ("pac", "harness"):
+        execute(ROOT / "docs/platform" / (name + ".py"))
     reproduce(args.full or args.spice, args.spice)
     print(
         "Host checks only. Electrical safety and hardware operation remain unverified."
