@@ -70,7 +70,7 @@ def change():
         8,
     )
     logic("KEY_IDLE", "CLEAR")
-    logic("ARM_N", "ARM_BASE", "KEY_IDLE")
+    logic("ARM_N", "ARM_BASE", "KEY_IDLE", "PRE_HOLD_OK")
     logic("WINDOW_IDLE", "WINDOW")
     logic("DRY", "DONE")
     logic("M_NOT_ON", "MT_ON_FB")
@@ -125,12 +125,13 @@ def change():
     logic("ISOLATED_P", "P_OFF", "NO_PT", "NO_PB", "PT_OFF_FB", "PB_OFF_FB")
     logic("OFF_M", "OFF_BASE", "ISOLATED_P", "MT_OFF_FB", "M_NOT_ON")
     logic("ALLOW_RUN", "WINDOW", "RUN_PROVED", kind="OR")
-    logic("NOT_RUNNING", "RUN_PROVED")
+    # U322: once GO_M has risen, loss of isolation must disarm even before U327.
+    logic("PRE_HOLD_OK", "BEFORE_GO", "ISOLATED_P", kind="OR")
     logic("RUN_OK", "ISOLATED_P", "M_ON_FB")
     logic("HOLD_OK", "NOT_RUNNING", "RUN_OK", kind="OR")
     logic("KEEP_MAIN", "KEEP_BASE", "ALLOW_RUN", "HOLD_OK")
     logic("GO_M", "MAIN_BASE", "ISOLATED_P", "ALLOW_RUN")
-    latch("M_ON_FB", "GO_M", "MAIN_GRANTED", "RUN_PROVED")
+    latch("M_ON_FB", "GO_M", "MAIN_GRANTED", "RUN_PROVED", "NOT_RUNNING")
     connector(
         "SCOPE",
         "PT_ON_FB PB_ON_FB M_ON_FB P_OFF PRE_PROVED GO_P GO_M WINDOW RUN_PROVED VSS",
@@ -162,6 +163,10 @@ def change():
     c(IO)
     r("SPARE_SW", G, "100k")
     connector("SYNC", "PE2_LIVE HOST_EDGE SAMPLE_OK VSS", "LAB")
+    # Append U335 without renumbering existing parts. CLEAR resets the history
+    # while KEY_IDLE also forces U276 low. A returning OFF cannot clock ARM.
+    cad.PAGE = "feedback"
+    latch("GO_M", "MAIN_GRANTED", "KEY_IDLE", NC, "BEFORE_GO")
     for j in (1, 2, 3):
         cad.PAGE = "eta_" + str(j)
         cad.pages[cad.PAGE]["note"] = (

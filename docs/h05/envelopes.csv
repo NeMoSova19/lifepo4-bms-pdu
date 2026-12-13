@@ -967,7 +967,7 @@ C413,can,CAN,CAN,C,3,2,6,2
 J122,can,CAN,CAN,Header3,12,10,120,3
 U275,deadline,control,BASE,NOT,5,5,25,5
 C414,deadline,control,BASE,C,3,2,6,2
-U276,deadline,control,BASE,AND,5,5,25,5
+U276,deadline,control,BASE,AND3,5,5,25,6
 C415,deadline,control,BASE,C,3,2,6,2
 U277,deadline,control,BASE,NOT,5,5,25,5
 C416,deadline,control,BASE,C,3,2,6,2
@@ -1088,7 +1088,7 @@ U320,feedback,control,BASE,AND,5,5,25,5
 C465,feedback,control,BASE,C,3,2,6,2
 U321,feedback,control,BASE,OR,5,5,25,5
 C466,feedback,control,BASE,C,3,2,6,2
-U322,feedback,control,BASE,NOT,5,5,25,5
+U322,feedback,control,BASE,OR,5,5,25,5
 C467,feedback,control,BASE,C,3,2,6,2
 U323,feedback,control,BASE,AND,5,5,25,5
 C468,feedback,control,BASE,C,3,2,6,2
@@ -1121,6 +1121,8 @@ U334,domains,control,BASE,AnalogSW,8,9,72,14
 C479,domains,control,BASE,C,3,2,6,2
 R456,domains,control,BASE,R,3,2,6,2
 J125,domains,control,LAB,Header4,10.160000,4,40.640000,4
+U335,feedback,control,BASE,Latch,6,6,36,8
+C480,feedback,control,BASE,C,3,2,6,2
 J126,eta_1,balance,LAB,Header4,10.160000,4,40.640000,4
 J127,eta_1,balance,LAB,Header4,10.160000,4,40.640000,4
 J128,eta_1,balance,LAB,Header4,10.160000,4,40.640000,4
