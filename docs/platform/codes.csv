@@ -1,0 +1,12 @@
+groups,ID0_first,hex,aliases4,aliases8,reverse_unchanged,contiguous4_alias
+10,11011000,0x1B,9,1,False,0
+11,01110100,0x2E,9,1,False,1
+12,10101100,0x35,9,1,False,1
+13,10110010,0x4D,10,0,False,1
+14,01101010,0x56,9,1,False,1
+15,00011110,0x78,9,1,False,0
+16,11100001,0x87,9,1,False,0
+17,10010101,0xA9,9,1,False,1
+18,01010011,0xCA,9,1,False,0
+19,10001011,0xD1,9,1,False,1
+20,00100111,0xE4,9,1,False,0
