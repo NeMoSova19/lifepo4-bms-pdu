@@ -94,9 +94,9 @@ def latch():
     print("PASS 256 ideal latch transitions including held ARM and CMD")
 
 
-def check_sheet(key, connections, cli):
+def check_sheet(key, connections, cli, cad=CAD):
     schematic = key + ".kicad_sch"
-    sheet = tree(CAD / schematic)
+    sheet = tree(cad / schematic)
     assert len(nodes(sheet, "symbol")) == len(connections)
     assert all(first(s, "on_board")[1] == "no" for s in nodes(sheet, "symbol"))
     expected = {
@@ -109,8 +109,8 @@ def check_sheet(key, connections, cli):
     if not cli:
         return
     with tempfile.TemporaryDirectory() as tmp:
-        base = Path(tmp) / "H02 перенос"
-        shutil.copytree(CAD, base)
+        base = Path(tmp) / "Исследовательская схема"
+        shutil.copytree(cad, base)
         env = dict(os.environ, KICAD_CONFIG_HOME=str(Path(tmp) / "config"))
         for args in (
             ["erc", "--format", "json", "-o", "report.json"],
