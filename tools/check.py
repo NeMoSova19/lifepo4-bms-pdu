@@ -11,6 +11,7 @@ import tempfile
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+from check_charge_interlock import check_charge_interlock
 from kicad_check import ROOT, check_static
 
 RESEARCH = ROOT / "docs/research"
@@ -183,6 +184,7 @@ if __name__ == "__main__":
         "R51-host-interlock-check.py",
     ]:
         execute(RESEARCH / name)
+    check_charge_interlock()
     reproduce(args.full or args.spice, args.spice)
     print(
         "Host checks only. Electrical safety and hardware operation remain unverified."
