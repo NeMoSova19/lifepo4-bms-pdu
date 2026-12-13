@@ -2,8 +2,10 @@
 
 import argparse
 import csv
+import inspect
 import json
 import os
+import runpy
 import subprocess
 import sys
 import tempfile
@@ -180,7 +182,125 @@ def contracts(parts):
     print("PASS 38 FET gate paths, 19 ETA triples, 11 ID8 looms")
 
 
-def logic(parts, aux, can):
+def coupled(guard, s, step, pulse, aux, can):
+    """Guard commands -> gate netlist -> ideal sampled feedback one tick later."""
+    initial = s.copy()
+    samples = 0
+    for failure in ("ready", "power", "stale", "trip", "reset", "plug"):
+        s.clear()
+        s.update(initial)
+        g = guard()
+
+        def sample(
+            *,
+            g=g,
+            failure=failure,
+            req=False,
+            clear=False,
+            plug=False,
+            ready=False,
+            power=True,
+            fresh=True,
+            trip=False,
+            reset=False,
+            complete=False,
+        ):
+            nonlocal samples
+            samples += 1
+            old_main = s["GO_M"]
+            old_pre = s["GO_P"]
+            good = bool(aux and s.get("GO_A", False))
+            # Independent pilot and status inputs arrive before the next commands.
+            step(
+                PILOT_FREE=not plug,
+                PILOT_PLUG=plug,
+                CPU_OK=power,
+                SYS_READY=ready,
+                FAST_OK=not trip,
+                MCU_ALIVE=not reset,
+                AUX_PG=good,
+                ZERO_M=not (old_main or old_pre),
+                M_OFF=not old_main,
+                P_OFF=not old_pre,
+                C_OFF=not s["GO_C"],
+                RATIO_M=complete,
+                CLEAR=clear,
+            )
+            prev_arm = g.arm
+            m, p, a, c, running = g.tick(
+                req=req,
+                plug=plug,
+                ap=aux,
+                pg=good,
+                aux_voltage_ok=good,
+                sys_ready=ready,
+                compute_power=power,
+                ready_fresh=fresh,
+                main=old_main,
+                pre_open=not old_pre,
+                off=s["ZERO_M"],
+                done=s["DONE"],
+                done_id=g.cycle if s["DONE"] else None,
+                clear=clear,
+                trip=trip,
+                reset=reset,
+            )
+            if g.arm and not prev_arm:
+                pulse("ARM")
+            step(M_REQ=m, PRE_REQ=p, A_REQ=a, C_REQ=c)
+            # M_REQ arrives while PRE_REQ is still set. Hardware vetoes overlap.
+            assert (s["GO_M"], s["GO_P"], s["GO_C"]) == (m, p and not m, c), (
+                failure,
+                m,
+                p,
+                c,
+            )
+            if aux:
+                assert s["GO_A"] == a
+            return running
+
+        sample()
+        sample(clear=True)
+        sample()
+        sample(req=True, ready=True)
+        assert s["GO_P"] and not s["GO_M"]
+        sample(req=True, ready=True, complete=True)
+        assert s["GO_M"] and not s["GO_P"]
+        assert sample(req=True, ready=True, complete=True)
+        sample(
+            req=True,
+            ready=failure != "ready",
+            power=failure != "power",
+            fresh=failure != "stale",
+            trip=failure == "trip",
+            reset=failure == "reset",
+            plug=failure == "plug",
+            complete=True,
+        )
+        assert not s["GO_M"] and not s["GO_P"]
+        sample(req=True, ready=True)
+        assert not s["GO_M"] and not s["GO_P"]
+        if failure == "plug":
+            sample(plug=True)
+            assert s["GO_C"]
+            sample(plug=True, reset=True)
+            assert not s["GO_C"]
+            sample(plug=True)
+            sample(plug=True, clear=True)
+            sample(plug=True)
+            assert s["GO_C"]
+            sample(plug=True, trip=True, clear=True)
+            sample(clear=True)
+            sample(plug=True, clear=True)
+            assert not s["NO_TRIP"] and not s["GO_C"]
+    s.clear()
+    s.update(initial)
+    print(
+        f"PASS Guard / KiCad AUX={int(aux)} CAN={int(can)}, {samples} coupled samples"
+    )
+
+
+def logic(parts, aux, can, guard=None):
     # Rebuild equations from terminal assignments. No timing, analog behaviour or metastability.
     ops = []
     ff = []
@@ -298,6 +418,8 @@ def logic(parts, aux, can):
 
     step()
     assert not s["SYS_EN"]
+    if guard:
+        coupled(guard, s, step, pulse, aux, can)
     pulse("CLEAR")
     for odd, even in product((False, True), repeat=2):
         step(BAL_A=odd, BAL_B=even)
@@ -385,7 +507,21 @@ def logic(parts, aux, can):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--cli")
+    parser.add_argument(
+        "--with-guard",
+        action="store_true",
+        help="Require the QA-05 Guard interface from PR 6",
+    )
     args = parser.parse_args()
+    guard = (
+        runpy.run_path(str(ROOT / "docs/review/scripts/policy.py"))["Guard"]
+        if args.with_guard
+        else None
+    )
+    if guard and "sys_ready" not in inspect.signature(guard.tick).parameters:
+        parser.error(
+            "--with-guard requires the QA-05 changes from PR 6 in this checkout"
+        )
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
         design = work / "H04"
@@ -422,7 +558,7 @@ def main():
         print("PASS deterministic H04 and BOM", len(parts))
         contracts(parts)
         for aux, can in product((False, True), repeat=2):
-            logic(parts, aux, can)
+            logic(parts, aux, can, guard)
         if args.cli:
             export(args.cli, work, design, parts)
 
