@@ -23,5 +23,6 @@ jobs:
       - run: python3 -B tools/check_h04.py
       - run: python3 -B docs/h04/budgets.py
       - run: python3 -B tools/check_h05.py
+      - run: python3 -B tools/h05_transfer.py
       - run: python3 -B docs/h05/qualify.py
       - run: python3 -B docs/h05/discharge.py
