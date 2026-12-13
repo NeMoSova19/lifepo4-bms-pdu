@@ -967,7 +967,7 @@ C413,4n7,CAN,study,rating_and_package,HOLD
 J122,CAN,CAN,connector_open,connector_open,HOLD
 U275,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
 C414,100n,BASE,study,rating_and_package,HOLD
-U276,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+U276,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
 C415,100n,BASE,study,rating_and_package,HOLD
 U277,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
 C416,100n,BASE,study,rating_and_package,HOLD
@@ -1088,7 +1088,7 @@ U320,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
 C465,100n,BASE,study,rating_and_package,HOLD
 U321,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
 C466,100n,BASE,study,rating_and_package,HOLD
-U322,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+U322,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
 C467,100n,BASE,study,rating_and_package,HOLD
 U323,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
 C468,100n,BASE,study,rating_and_package,HOLD
@@ -1121,6 +1121,8 @@ U334,TMUX1511 PW,BASE,injection_open,variant_and_pin_review,HOLD
 C479,100n,BASE,study,rating_and_package,HOLD
 R456,100k,BASE,study,rating_and_package,HOLD
 J125,SYNC,LAB,fixture,floating_fixture,HOLD
+U335,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C480,100n,BASE,study,rating_and_package,HOLD
 J126,FLOAT E1,LAB,fixture,floating_fixture,HOLD
 J127,FLOAT E2,LAB,fixture,floating_fixture,HOLD
 J128,FLOAT E3,LAB,fixture,floating_fixture,HOLD

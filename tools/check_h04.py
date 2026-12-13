@@ -331,7 +331,10 @@ def circuit(parts, aux, can, inputs=None):
         p = r["pins"]
         k = r["symbol"]
         if k == "Latch":
-            ff.append((p[1], p[2], p[5], p[6]))
+            q = p[5] if p[5] != "-" else (r["reference"], "Q")
+            ff.append((p[1], p[2], q, p[6]))
+            if p[3] != "-":
+                ops.append(("NOT", None, q, p[3]))
         if k == "AND3":
             assert p[2] == "VSS" and p[5] == "L3"
             mid = (r["reference"], "AND3")
