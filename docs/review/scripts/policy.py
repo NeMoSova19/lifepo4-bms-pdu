@@ -113,6 +113,8 @@ class Guard:
         self.prev_plug = self.clear_port = self.cycle = None
         self.elapsed = 0
         self.aux_confirmed = self.aux_low = False
+        self.ready_low = self.ready_confirmed = False
+        self.ready_variant = None
 
     @property
     def tripped(self):
@@ -140,6 +142,9 @@ class Guard:
         aux_voltage_ok=False,
         done_id=None,
         done_valid=True,
+        sys_ready=False,
+        ready_fresh=False,
+        compute_power=False,
     ):
         if not all(
             type(v) is bool for k, v in locals().items() if k not in ("self", "done_id")
@@ -173,6 +178,24 @@ class Guard:
         if not mok:
             self.fault = True
 
+        # SYS_READY comes from the computer side in both variants. A powered,
+        # fresh low precedes a new high. Losing evidence consumes the request.
+        observed = (
+            context
+            and compute_power
+            and ready_fresh
+            and not (self.block or self.fault or reset or trip)
+        )
+        ready = (
+            observed
+            and sys_ready
+            and self.ready_variant is ap
+            and (self.ready_low or self.ready_confirmed)
+        )
+        self.ready_low = observed and not sys_ready and not req and isolated
+        self.ready_confirmed = ready
+        self.ready_variant = ap if observed else None
+
         # No credit for stuck-high, stale feedback or voltage from another source.
         good = (
             pg_valid and pg and aux_voltage_ok and (self.aux_low or self.aux_confirmed)
@@ -192,6 +215,7 @@ class Guard:
             self.block
             or self.fault
             or not context
+            or not ready
             or plug
             or self.prev_plug != plug
             or (ap and not (aok and good))
@@ -203,6 +227,7 @@ class Guard:
             not self.block
             and not self.fault
             and context
+            and ready
             and not plug
             and not self.last
             and req
@@ -251,7 +276,7 @@ class Guard:
             True,
             mok and not self.fault,
             cok,
-            True,
+            ready,
             self.arm,
             self.arm and not main,
             not recovering,
@@ -303,25 +328,63 @@ def recovery_tests():
     print("PASS 4096 held CLEAR sequences across resets and restarts")
 
 
+def ready_tests():
+    # Inject loss of any of the three proofs at start, PRE, transfer or RUN.
+    count = 0
+    for ap, stage in product((False, True), range(4)):
+        for bits in product((False, True), repeat=3):
+            g = Guard(Latch(False))
+            low = {"ap": ap, "compute_power": True, "ready_fresh": True}
+            high = dict(low, sys_ready=True, pg=ap, aux_voltage_ok=ap)
+            g.tick(ap=ap)
+            g.tick(**low, clear=True)
+            sequence = [
+                dict(high, req=True),
+                dict(high, req=True),
+                dict(high, req=True, done=True, done_id=1, pre_open=False),
+                dict(high, req=True, done=True, done_id=1, off=False, main=True),
+            ]
+            for inp in sequence[:stage]:
+                m, p, *_ = g.tick(**inp)
+                assert m or p
+            sample = {
+                **sequence[stage],
+                **dict(
+                    zip(
+                        ("sys_ready", "ready_fresh", "compute_power"), bits, strict=True
+                    )
+                ),
+            }
+            m, p, a, _, run = g.tick(**sample)
+            assert (m or p) == all(bits) and a == ap
+            if not all(bits):
+                assert not run and g.cycle is None
+                assert not any(g.tick(**sequence[0])[:2])
+            count += 1
+    print("PASS", count, "SYS_READY vectors across variants and traction phases")
+
+
 def tests():
     rows = []
-    high = {"pg": True, "aux_voltage_ok": True}
+    low = {"compute_power": True, "ready_fresh": True}
+    ready = dict(low, sys_ready=True)
+    high = dict(ready, pg=True, aux_voltage_ok=True)
     req = dict(high, req=True)
     pre = dict(req, pre_open=False, done=True, done_id=1)
     run = dict(req, main=True, off=False, done=True, done_id=1)
     base = [high, req, pre, run]
     ok = ["A", "PA", "MPA", "MAD"]
     plugged = dict(high, plug=True)
-    clear = {"clear": True}
-    fault = dict(clear, trip=True, plug=True)
-    held = dict(clear, plug=True)
+    clear = dict(low, clear=True)
+    fault = {"clear": True, "trip": True, "plug": True}
+    held = {"clear": True, "plug": True}
 
     def case(name, seq, expected, *, start="ready"):
         u = Guard(Latch(False) if start != "unknown" else None)
         if start == "ready":
             # Safe disconnected low then rising CLEAR, outputs previously off.
             assert not any(u.tick())
-            assert u.tick(clear=True) == (False, False, True, False, False)
+            assert u.tick(**clear) == (False, False, True, False, False)
         for i, (inp, exp) in enumerate(zip(seq, expected, strict=True)):
             if inp.get("restart"):
                 u = Guard(u.latch)
@@ -333,7 +396,8 @@ def tests():
 
     case(
         "plug",
-        base + [dict(run, plug=True), {"plug": True}, plugged, req, req, high, req],
+        base
+        + [dict(run, plug=True), dict(ready, plug=True), plugged, req, req, high, req],
         ok + ["A", "A", "AC", "A", "A", "A", "PA"],
     )
     case("lost_feedback", base + [req, run], ok + ["A", "A"])
@@ -352,7 +416,11 @@ def tests():
     case("motor_only", base + [dict(run, mok=False), req], ok + ["A", "A"])
     case(
         "absent",
-        [{"plug": True, "ap": False}, {"ap": False}, {"req": True, "ap": False}],
+        [
+            {"plug": True, "ap": False},
+            dict(low, ap=False),
+            dict(ready, req=True, ap=False),
+        ],
         ["C", "-", "P"],
     )
     case("context", base + [dict(run, valid=False), req, req], ok + ["A", "A", "A"])
@@ -428,7 +496,7 @@ def tests():
         ],
         ["-", "-", "-", "C"],
     )
-    u = case("qa04_exact", [fault, clear, held], ["-"] * 3)
+    u = case("qa04_exact", [fault, {"clear": True}, held], ["-"] * 3)
     assert u.block and u.tripped
     case("qa04_reconnect_low", [fault, clear, {"plug": True}, held, plugged], ["-"] * 5)
     case(
@@ -496,6 +564,55 @@ def tests():
         [high, req, {"restart": True}, clear, req, pre],
         ["A", "PA", "-", "A", "PA", "A"],
     )
+    case(
+        "qa05_missing_with_aux",
+        [{"pg": True, "aux_voltage_ok": True, "req": True}, pre],
+        ["A", "A"],
+    )
+    case(
+        "qa05_missing_no_aux",
+        [
+            {"ap": False},
+            {"ap": False, "req": True},
+            {"ap": False, "req": True, "done": True, "pre_open": False, "done_id": 1},
+        ],
+        ["-"] * 3,
+    )
+    case(
+        "qa05_stuck_high",
+        [
+            dict(ready, ap=False),
+            dict(ready, ap=False, clear=True),
+            dict(ready, ap=False, req=True),
+        ],
+        ["-"] * 3,
+        start="boot",
+    )
+    case(
+        "qa05_restore_no_aux",
+        [
+            dict(low, ap=False),
+            dict(ready, ap=False, req=True),
+            dict(ready, ap=False, req=True, compute_power=False),
+            dict(ready, ap=False, req=True),
+            dict(low, ap=False),
+            dict(ready, ap=False, req=True),
+        ],
+        ["-", "P", "-", "-", "-", "P"],
+    )
+    case(
+        "qa05_stale_run",
+        base + [dict(run, ready_fresh=False), run, high, req],
+        ok + ["A"] * 4,
+    )
+    case(
+        "qa05_charge_independent",
+        [
+            {"plug": True, "pg": True, "aux_voltage_ok": True},
+            {"plug": True, "ap": False},
+        ],
+        ["AC", "C"],
+    )
     with (D / "policy.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(
@@ -517,4 +634,5 @@ def tests():
 if __name__ == "__main__":
     sweep()
     recovery_tests()
+    ready_tests()
     tests()
