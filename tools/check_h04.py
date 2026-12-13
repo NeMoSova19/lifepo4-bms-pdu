@@ -5,6 +5,7 @@ import csv
 import inspect
 import json
 import os
+import re
 import runpy
 import subprocess
 import sys
@@ -23,20 +24,38 @@ def rows(p):
         return list(csv.DictReader(s))
 
 
-def export(cli, work, design, parts):
+def export(cli, work, design, parts, project="H04", sheets=24, open_power=None):
     env = dict(os.environ, KICAD_CONFIG_HOME=str(work / "profile"))
     erc = work / "erc.json"
     xml = work / "net.xml"
-    sch = design / "H04.kicad_sch"
+    sch = design / (project + ".kicad_sch")
 
     def call(*args):
         subprocess.run([cli, "sch", *args, sch], env=env, cwd=work, check=True)
 
-    call("erc", "--format", "json", "--exit-code-violations", "-o", erc)
-    report = json.loads(erc.read_text(encoding="utf-8"))
-    assert len(report["sheets"]) == 24 and not any(
-        s["violations"] for s in report["sheets"]
+    call(
+        "erc",
+        "--format",
+        "json",
+        *([] if open_power else ["--exit-code-violations"]),
+        "-o",
+        erc,
     )
+    report = json.loads(erc.read_text(encoding="utf-8"))
+    assert len(report["sheets"]) == sheets
+    issues = [v for page in report["sheets"] for v in page["violations"]]
+    assert len(issues) == len(open_power or ()), issues[:1]
+    if open_power:
+        found = set()
+        for issue in issues:
+            assert issue["type"] == "power_pin_not_driven", issue
+            (item,) = issue["items"]
+            ref, pin = re.search(
+                r"\b(U\d+)\s+\S+\s+(\d+)\b", item["description"]
+            ).groups()
+            found.add((ref, int(pin)))
+        assert found == open_power, found
+        print("OPEN ERC: supply paths require review", sorted(found))
     call("export", "netlist", "--format", "kicadxml", "-o", xml)
     root = ET.parse(xml)
     actual = {
@@ -60,10 +79,12 @@ def export(cli, work, design, parts):
         (r["reference"], i): n for r in parts for i, n in r["pins"].items() if n != "-"
     }
     assert nodes == expected, list(nodes.items() ^ expected.items())[:10]
-    print(f"PASS ERC 24 pages, {len(names)} nets, {len(nodes)} connected pins")
+    print(
+        f"PASS {project} XML {sheets} pages, {len(names)} nets, {len(nodes)} connected pins, ERC issues {len(issues)}"
+    )
 
 
-def contracts(parts):
+def contracts(parts, *, stat=False):
     def group(symbol):
         return [r["pins"] for r in parts if r["symbol"] == symbol]
 
@@ -141,7 +162,7 @@ def contracts(parts):
             e + "SW",
             e + "N",
             e + "BIAS",
-            "-",
+            e + "STAT" if stat else "-",
             e + "ISET",
             e + "EN",
             e + "N",
@@ -300,7 +321,7 @@ def coupled(guard, s, step, pulse, aux, can):
     )
 
 
-def logic(parts, aux, can, guard=None):
+def circuit(parts, aux, can, inputs=None):
     # Rebuild equations from terminal assignments. No timing, analog behaviour or metastability.
     ops = []
     ff = []
@@ -370,6 +391,8 @@ def logic(parts, aux, can, guard=None):
         )
     )
     s.update(A_FITTED=aux, NO_AUX=not aux, A_OK=aux, CAN_FIT=can)
+    if inputs:
+        s.update(inputs)
     s.update({q: False for clk, d, q, rst in ff})
 
     def settle():
@@ -418,6 +441,11 @@ def logic(parts, aux, can, guard=None):
 
     step()
     assert not s["SYS_EN"]
+    return s, step, pulse
+
+
+def logic(parts, aux, can, guard=None):
+    s, step, pulse = circuit(parts, aux, can)
     if guard:
         coupled(guard, s, step, pulse, aux, can)
     pulse("CLEAR")

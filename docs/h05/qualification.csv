@@ -1,0 +1,1142 @@
+ref,value,variant,inherited_status,check,release
+U101,PAC25140-T,BASE,revision_open,variant_and_pin_review,HOLD
+J101,SWD,LAB,fixture,floating_fixture,HOLD
+J102,PAC_TEST,LAB,fixture,floating_fixture,HOLD
+C101,4u7,BASE,study,rating_and_package,HOLD
+C102,2u2,BASE,study,rating_and_package,HOLD
+C103,4u7,BASE,study,rating_and_package,HOLD
+C104,4u7,BASE,study,rating_and_package,HOLD
+C105,10u,BASE,study,rating_and_package,HOLD
+C106,10u,BASE,study,rating_and_package,HOLD
+C107,100u,BASE,study,rating_and_package,HOLD
+R101,47k,BASE,study,rating_and_package,HOLD
+R102,47k,BASE,study,rating_and_package,HOLD
+R103,47k,BASE,study,rating_and_package,HOLD
+R104,47k,BASE,study,rating_and_package,HOLD
+R105,47k,BASE,study,rating_and_package,HOLD
+R106,47k,BASE,study,rating_and_package,HOLD
+R107,47k,BASE,study,rating_and_package,HOLD
+R108,10k,BASE,study,rating_and_package,HOLD
+RT101,103AT-2,BASE,study,rating_and_package,HOLD
+C108,10n,BASE,study,rating_and_package,HOLD
+R109,10k,BASE,study,rating_and_package,HOLD
+RT102,103AT-2,BASE,study,rating_and_package,HOLD
+C109,10n,BASE,study,rating_and_package,HOLD
+J103,J_S,BASE,connector_open,connector_open,HOLD
+R110,100R,BASE,filter_open,rating_and_package,HOLD
+R111,100R,BASE,filter_open,rating_and_package,HOLD
+C110,100n,BASE,study,rating_and_package,HOLD
+R112,100R,BASE,filter_open,rating_and_package,HOLD
+C111,100n,BASE,study,rating_and_package,HOLD
+R113,100R,BASE,filter_open,rating_and_package,HOLD
+C112,100n,BASE,study,rating_and_package,HOLD
+R114,100R,BASE,filter_open,rating_and_package,HOLD
+C113,100n,BASE,study,rating_and_package,HOLD
+R115,100R,BASE,filter_open,rating_and_package,HOLD
+C114,100n,BASE,study,rating_and_package,HOLD
+R116,100R,BASE,filter_open,rating_and_package,HOLD
+C115,100n,BASE,study,rating_and_package,HOLD
+R117,100R,BASE,filter_open,rating_and_package,HOLD
+C116,100n,BASE,study,rating_and_package,HOLD
+R118,100R,BASE,filter_open,rating_and_package,HOLD
+C117,100n,BASE,study,rating_and_package,HOLD
+R119,100R,BASE,filter_open,rating_and_package,HOLD
+C118,100n,BASE,study,rating_and_package,HOLD
+R120,100R,BASE,filter_open,rating_and_package,HOLD
+C119,100n,BASE,study,rating_and_package,HOLD
+R121,100R,BASE,filter_open,rating_and_package,HOLD
+C120,100n,BASE,study,rating_and_package,HOLD
+R122,100R,BASE,filter_open,rating_and_package,HOLD
+C121,100n,BASE,study,rating_and_package,HOLD
+R123,100R,BASE,filter_open,rating_and_package,HOLD
+C122,100n,BASE,study,rating_and_package,HOLD
+R124,100R,BASE,filter_open,rating_and_package,HOLD
+C123,100n,BASE,study,rating_and_package,HOLD
+R125,100R,BASE,filter_open,rating_and_package,HOLD
+C124,100n,BASE,study,rating_and_package,HOLD
+R126,100R,BASE,filter_open,rating_and_package,HOLD
+C125,100n,BASE,study,rating_and_package,HOLD
+R127,100R,BASE,filter_open,rating_and_package,HOLD
+C126,100n,BASE,study,rating_and_package,HOLD
+R128,100R,BASE,filter_open,rating_and_package,HOLD
+C127,100n,BASE,study,rating_and_package,HOLD
+R129,100R,BASE,filter_open,rating_and_package,HOLD
+C128,100n,BASE,study,rating_and_package,HOLD
+R130,100R,BASE,filter_open,rating_and_package,HOLD
+C129,100n,BASE,study,rating_and_package,HOLD
+R131,100R,BASE,filter_open,rating_and_package,HOLD
+R132,100R,BASE,filter_open,rating_and_package,HOLD
+C130,10n 160V,BASE,study,rating_and_package,HOLD
+C131,10n 160V,BASE,study,rating_and_package,HOLD
+F101,DC TBD,BASE,interrupt_rating_open,power_review,HOLD
+F102,DC TBD,BASE,interrupt_rating_open,power_review,HOLD
+Q101,IRFR210PBF,BASE,buck_open,power_review,HOLD
+D101,HV diode TBD,BASE,buck_open,power_review,HOLD
+L101,100uH,BASE,saturation_open,power_review,HOLD
+R133,270m,BASE,startup_open,rating_and_package,HOLD
+R134,20R,BASE,dissipation_open,rating_and_package,HOLD
+C132,1u 200V,BASE,study,rating_and_package,HOLD
+C133,100n 200V,BASE,study,rating_and_package,HOLD
+C134,22u 200V,BASE,study,rating_and_package,HOLD
+C135,2u2,BASE,study,rating_and_package,HOLD
+C136,470n 200V,BASE,study,rating_and_package,HOLD
+U102,THN 10-7212UIR,BASE,service_open,variant_and_pin_review,HOLD
+C137,1u 200V,BASE,study,rating_and_package,HOLD
+C138,22u 25V,BASE,study,rating_and_package,HOLD
+U103,TPS62162-Q1 DSG,BASE,study,logic_or_analog_review,HOLD
+L102,2u2H,BASE,saturation_open,power_review,HOLD
+C139,10u 25V,BASE,study,rating_and_package,HOLD
+C140,22u,BASE,study,rating_and_package,HOLD
+R135,10k,BASE,study,rating_and_package,HOLD
+U104,REF3025 DBZ,BASE,study,logic_or_analog_review,HOLD
+C141,100n,BASE,study,rating_and_package,HOLD
+C142,1u,BASE,study,rating_and_package,HOLD
+R136,320k,BASE,study,rating_and_package,HOLD
+R137,2k40,BASE,study,rating_and_package,HOLD
+R138,10k,BASE,study,rating_and_package,HOLD
+U105,TPS3700-Q1 DDC,BASE,study,logic_or_analog_review,HOLD
+R139,10k,BASE,study,rating_and_package,HOLD
+C143,100n,BASE,study,rating_and_package,HOLD
+R140,320k,BASE,study,rating_and_package,HOLD
+R141,2k7,BASE,study,rating_and_package,HOLD
+R142,10k,BASE,study,rating_and_package,HOLD
+U106,TPS3700-Q1 DDC,BASE,study,logic_or_analog_review,HOLD
+R143,10k,BASE,study,rating_and_package,HOLD
+C144,100n,BASE,study,rating_and_package,HOLD
+R144,55k,BASE,study,rating_and_package,HOLD
+R145,1k2,BASE,study,rating_and_package,HOLD
+R146,10k,BASE,study,rating_and_package,HOLD
+U107,TPS3700-Q1 DDC,BASE,study,logic_or_analog_review,HOLD
+R147,10k,BASE,study,rating_and_package,HOLD
+C145,100n,BASE,study,rating_and_package,HOLD
+U108,TPS3808G33 DBV,BASE,study,logic_or_analog_review,HOLD
+R148,10k,BASE,study,rating_and_package,HOLD
+C146,100n,BASE,study,rating_and_package,HOLD
+U109,TPS3808G33 DBV,BASE,study,logic_or_analog_review,HOLD
+R149,10k,BASE,study,rating_and_package,HOLD
+C147,100n,BASE,study,rating_and_package,HOLD
+U110,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C148,100n,BASE,study,rating_and_package,HOLD
+U111,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C149,100n,BASE,study,rating_and_package,HOLD
+U112,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C150,100n,BASE,study,rating_and_package,HOLD
+J104,RESET PROOF,LAB,fixture,floating_fixture,HOLD
+R150,47k,BASE,study,rating_and_package,HOLD
+U113,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C151,100n,BASE,study,rating_and_package,HOLD
+U114,SN74LVC1G17 DBV,BASE,study,logic_or_analog_review,HOLD
+C152,100n,BASE,study,rating_and_package,HOLD
+U115,SN74LVC1G17 DBV,BASE,study,logic_or_analog_review,HOLD
+C153,100n,BASE,study,rating_and_package,HOLD
+R151,4k7,BASE,study,rating_and_package,HOLD
+R152,4k7,BASE,study,rating_and_package,HOLD
+J105,HOST LINK,BASE,connector_open,connector_open,HOLD
+U116,ISO7730F DW,BASE,study,logic_or_analog_review,HOLD
+C154,100n,BASE,study,rating_and_package,HOLD
+C155,100n,BASE,study,rating_and_package,HOLD
+R153,47k,BASE,study,rating_and_package,HOLD
+R154,47k,BASE,study,rating_and_package,HOLD
+R155,47k,BASE,study,rating_and_package,HOLD
+R156,47k,BASE,study,rating_and_package,HOLD
+R157,47k,BASE,study,rating_and_package,HOLD
+R158,47k,BASE,study,rating_and_package,HOLD
+U117,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C156,100n,BASE,study,rating_and_package,HOLD
+J106,HMI,BASE,connector_open,connector_open,HOLD
+R159,47k,BASE,study,rating_and_package,HOLD
+R160,47k,BASE,study,rating_and_package,HOLD
+R161,47k,BASE,study,rating_and_package,HOLD
+R162,47k,BASE,study,rating_and_package,HOLD
+R163,10k,BASE,study,rating_and_package,HOLD
+C157,1u,BASE,study,rating_and_package,HOLD
+U118,SN74LVC1G17 DBV,BASE,study,logic_or_analog_review,HOLD
+C158,100n,BASE,study,rating_and_package,HOLD
+U119,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C159,100n,BASE,study,rating_and_package,HOLD
+U120,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C160,100n,BASE,study,rating_and_package,HOLD
+U121,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C161,100n,BASE,study,rating_and_package,HOLD
+U122,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C162,100n,BASE,study,rating_and_package,HOLD
+R164,WSBS8518L2500JK20,BASE,terminal_map_open,power_review,HOLD
+R165,100R,BASE,study,rating_and_package,HOLD
+R166,100R,BASE,study,rating_and_package,HOLD
+R167,1k,BASE,study,rating_and_package,HOLD
+R168,100R,BASE,study,rating_and_package,HOLD
+R169,49k9,BASE,study,rating_and_package,HOLD
+R170,330k,BASE,study,rating_and_package,HOLD
+C163,100n,BASE,study,rating_and_package,HOLD
+C164,100n,BASE,study,rating_and_package,HOLD
+C165,10.1n,BASE,study,rating_and_package,HOLD
+C166,100p,BASE,study,rating_and_package,HOLD
+C167,1n,BASE,study,rating_and_package,HOLD
+R171,19k8,BASE,study,rating_and_package,HOLD
+R172,1k,BASE,study,rating_and_package,HOLD
+U123,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C168,100n,BASE,study,rating_and_package,HOLD
+U124,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C169,100n,BASE,study,rating_and_package,HOLD
+R173,WSBS8518L1250JK20,BASE,terminal_map_open,power_review,HOLD
+U125,INA296A2-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C170,100n,BASE,study,rating_and_package,HOLD
+R174,10k,BASE,study,rating_and_package,HOLD
+R175,24k,BASE,study,rating_and_package,HOLD
+R176,11k,BASE,study,rating_and_package,HOLD
+R177,10k,BASE,study,rating_and_package,HOLD
+U126,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C171,100n,BASE,study,rating_and_package,HOLD
+U127,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C172,100n,BASE,study,rating_and_package,HOLD
+U128,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C173,100n,BASE,study,rating_and_package,HOLD
+U129,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C174,100n,BASE,study,rating_and_package,HOLD
+J107,DIAG,LAB,fixture,floating_fixture,HOLD
+R178,250u Kelvin,BASE,terminal_map_open,power_review,HOLD
+U130,INA296A2-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C175,100n,BASE,study,rating_and_package,HOLD
+R179,10k,BASE,study,rating_and_package,HOLD
+R180,36k,BASE,study,rating_and_package,HOLD
+U131,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C176,100n,BASE,study,rating_and_package,HOLD
+R181,120k,BASE,study,rating_and_package,HOLD
+R182,120k,BASE,study,rating_and_package,HOLD
+R183,10k,BASE,study,rating_and_package,HOLD
+C177,1n,BASE,study,rating_and_package,HOLD
+R184,500u Kelvin,AUX,terminal_map_open,power_review,HOLD
+U132,INA296A2-Q1 D,AUX,study,logic_or_analog_review,HOLD
+C178,100n,AUX,study,rating_and_package,HOLD
+R185,22k,AUX,study,rating_and_package,HOLD
+R186,39k,AUX,study,rating_and_package,HOLD
+U133,TLV3201 DBV,AUX,study,logic_or_analog_review,HOLD
+C179,100n,AUX,study,rating_and_package,HOLD
+R187,120k,AUX,study,rating_and_package,HOLD
+R188,120k,AUX,study,rating_and_package,HOLD
+R189,10k,AUX,study,rating_and_package,HOLD
+C180,1n,AUX,study,rating_and_package,HOLD
+R190,500u Kelvin,BASE,terminal_map_open,power_review,HOLD
+U134,INA296A2-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C181,100n,BASE,study,rating_and_package,HOLD
+R191,12k,BASE,study,rating_and_package,HOLD
+R192,10k,BASE,study,rating_and_package,HOLD
+U135,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C182,100n,BASE,study,rating_and_package,HOLD
+R193,120k,BASE,study,rating_and_package,HOLD
+R194,120k,BASE,study,rating_and_package,HOLD
+R195,10k,BASE,study,rating_and_package,HOLD
+C183,1n,BASE,study,rating_and_package,HOLD
+R196,120k,BASE,study,rating_and_package,HOLD
+R197,147k,BASE,study,rating_and_package,HOLD
+R198,10k,BASE,study,rating_and_package,HOLD
+R199,240k,BASE,study,rating_and_package,HOLD
+R200,10k,BASE,study,rating_and_package,HOLD
+U136,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C184,100n,BASE,study,rating_and_package,HOLD
+U137,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C185,100n,BASE,study,rating_and_package,HOLD
+U138,TLV3201 DBV,AUX,study,logic_or_analog_review,HOLD
+C186,100n,AUX,study,rating_and_package,HOLD
+R201,27k,BASE,study,rating_and_package,HOLD
+R202,10k,BASE,study,rating_and_package,HOLD
+U139,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C187,100n,BASE,study,rating_and_package,HOLD
+U140,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C188,100n,BASE,study,rating_and_package,HOLD
+U141,SN74LVC1G11 DBV,AUX,study,logic_or_analog_review,HOLD
+C189,100n,AUX,study,rating_and_package,HOLD
+U142,TPS7A2433 DBV,BASE,study,logic_or_analog_review,HOLD
+C190,1u,BASE,study,rating_and_package,HOLD
+C191,2u2,BASE,study,rating_and_package,HOLD
+R203,22k,BASE,study,rating_and_package,HOLD
+R204,21k,BASE,study,rating_and_package,HOLD
+R205,10k,BASE,study,rating_and_package,HOLD
+D102,Schottky TBD,BASE,injection_open,power_review,HOLD
+D103,Schottky TBD,BASE,injection_open,power_review,HOLD
+R206,1k2,BASE,study,rating_and_package,HOLD
+R207,39k,BASE,study,rating_and_package,HOLD
+R208,10k,BASE,study,rating_and_package,HOLD
+U143,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C192,100n,BASE,study,rating_and_package,HOLD
+U144,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R209,47k,BASE,study,rating_and_package,HOLD
+C193,100n,BASE,study,rating_and_package,HOLD
+C194,100n,BASE,study,rating_and_package,HOLD
+J108,DIFF CH,LAB,fixture,floating_fixture,HOLD
+U145,TPS7A2433 DBV,BASE,study,logic_or_analog_review,HOLD
+C195,1u,BASE,study,rating_and_package,HOLD
+C196,2u2,BASE,study,rating_and_package,HOLD
+R210,22k,BASE,study,rating_and_package,HOLD
+R211,21k,BASE,study,rating_and_package,HOLD
+R212,10k,BASE,study,rating_and_package,HOLD
+D104,Schottky TBD,BASE,injection_open,power_review,HOLD
+D105,Schottky TBD,BASE,injection_open,power_review,HOLD
+R213,1k2,BASE,study,rating_and_package,HOLD
+R214,39k,BASE,study,rating_and_package,HOLD
+R215,10k,BASE,study,rating_and_package,HOLD
+U146,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C197,100n,BASE,study,rating_and_package,HOLD
+U147,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R216,47k,BASE,study,rating_and_package,HOLD
+C198,100n,BASE,study,rating_and_package,HOLD
+C199,100n,BASE,study,rating_and_package,HOLD
+J109,DIFF DS,LAB,fixture,floating_fixture,HOLD
+U148,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C200,100n,BASE,study,rating_and_package,HOLD
+U149,TPS7A2433 DBV,BASE,study,logic_or_analog_review,HOLD
+C201,1u,BASE,study,rating_and_package,HOLD
+C202,2u2,BASE,study,rating_and_package,HOLD
+R217,39k,BASE,study,rating_and_package,HOLD
+R218,10k,BASE,study,rating_and_package,HOLD
+R219,100k,BASE,study,rating_and_package,HOLD
+R220,10k,BASE,study,rating_and_package,HOLD
+U150,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C203,100n,BASE,study,rating_and_package,HOLD
+U151,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R221,47k,BASE,study,rating_and_package,HOLD
+C204,100n,BASE,study,rating_and_package,HOLD
+C205,100n,BASE,study,rating_and_package,HOLD
+U152,TPS7A2433 DBV,BASE,study,logic_or_analog_review,HOLD
+C206,1u,BASE,study,rating_and_package,HOLD
+C207,2u2,BASE,study,rating_and_package,HOLD
+R222,39k,BASE,study,rating_and_package,HOLD
+R223,10k,BASE,study,rating_and_package,HOLD
+R224,100k,BASE,study,rating_and_package,HOLD
+R225,10k,BASE,study,rating_and_package,HOLD
+U153,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C208,100n,BASE,study,rating_and_package,HOLD
+U154,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R226,47k,BASE,study,rating_and_package,HOLD
+C209,100n,BASE,study,rating_and_package,HOLD
+C210,100n,BASE,study,rating_and_package,HOLD
+U155,TPS7A2433 DBV,AUX,study,logic_or_analog_review,HOLD
+C211,1u,AUX,study,rating_and_package,HOLD
+C212,2u2,AUX,study,rating_and_package,HOLD
+R227,39k,AUX,study,rating_and_package,HOLD
+R228,10k,AUX,study,rating_and_package,HOLD
+R229,100k,AUX,study,rating_and_package,HOLD
+R230,10k,AUX,study,rating_and_package,HOLD
+U156,TLV3201 DBV,AUX,study,logic_or_analog_review,HOLD
+C213,100n,AUX,study,rating_and_package,HOLD
+U157,ISO7710F D,AUX,study,logic_or_analog_review,HOLD
+R231,47k,AUX,study,rating_and_package,HOLD
+C214,100n,AUX,study,rating_and_package,HOLD
+C215,100n,AUX,study,rating_and_package,HOLD
+U158,TPS7A2433 DBV,BASE,study,logic_or_analog_review,HOLD
+C216,1u,BASE,study,rating_and_package,HOLD
+C217,2u2,BASE,study,rating_and_package,HOLD
+R232,39k,BASE,study,rating_and_package,HOLD
+R233,10k,BASE,study,rating_and_package,HOLD
+R234,100k,BASE,study,rating_and_package,HOLD
+R235,10k,BASE,study,rating_and_package,HOLD
+U159,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C218,100n,BASE,study,rating_and_package,HOLD
+U160,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R236,47k,BASE,study,rating_and_package,HOLD
+C219,100n,BASE,study,rating_and_package,HOLD
+C220,100n,BASE,study,rating_and_package,HOLD
+U161,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C221,100n,BASE,study,rating_and_package,HOLD
+U162,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C222,100n,BASE,study,rating_and_package,HOLD
+U163,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C223,100n,BASE,study,rating_and_package,HOLD
+U164,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C224,100n,BASE,study,rating_and_package,HOLD
+U165,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C225,100n,BASE,study,rating_and_package,HOLD
+U166,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C226,100n,BASE,study,rating_and_package,HOLD
+U167,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C227,100n,BASE,study,rating_and_package,HOLD
+U168,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C228,100n,BASE,study,rating_and_package,HOLD
+U169,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C229,100n,BASE,study,rating_and_package,HOLD
+U170,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C230,100n,BASE,study,rating_and_package,HOLD
+U171,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C231,100n,BASE,study,rating_and_package,HOLD
+U172,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C232,100n,BASE,study,rating_and_package,HOLD
+U173,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C233,100n,BASE,study,rating_and_package,HOLD
+U174,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C234,100n,BASE,study,rating_and_package,HOLD
+U175,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C235,100n,BASE,study,rating_and_package,HOLD
+U176,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C236,100n,BASE,study,rating_and_package,HOLD
+U177,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C237,100n,BASE,study,rating_and_package,HOLD
+U178,SN74LVC1G08 DBV,AUX,study,logic_or_analog_review,HOLD
+C238,100n,AUX,study,rating_and_package,HOLD
+U179,SN74LVC1G74 DCU,AUX,study,logic_or_analog_review,HOLD
+C239,100n,AUX,study,rating_and_package,HOLD
+U180,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C240,100n,BASE,study,rating_and_package,HOLD
+U181,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C241,100n,BASE,study,rating_and_package,HOLD
+U182,SN74LVC1G08 DBV,AUX,study,logic_or_analog_review,HOLD
+C242,100n,AUX,study,rating_and_package,HOLD
+R237,47k,BASE,study,rating_and_package,HOLD
+R238,47k,BASE,study,rating_and_package,HOLD
+R239,47k,BASE,study,rating_and_package,HOLD
+J110,ASSEMBLY,BASE,connector_open,connector_open,HOLD
+R240,47k,BASE,study,rating_and_package,HOLD
+U183,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C243,100n,BASE,study,rating_and_package,HOLD
+U184,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C244,100n,BASE,study,rating_and_package,HOLD
+U185,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C245,100n,BASE,study,rating_and_package,HOLD
+U186,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C246,100n,BASE,study,rating_and_package,HOLD
+U187,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C247,100n,BASE,study,rating_and_package,HOLD
+U188,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C248,100n,BASE,study,rating_and_package,HOLD
+U189,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C249,100n,BASE,study,rating_and_package,HOLD
+U190,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C250,100n,BASE,study,rating_and_package,HOLD
+U191,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C251,100n,BASE,study,rating_and_package,HOLD
+U192,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C252,100n,BASE,study,rating_and_package,HOLD
+U193,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C253,100n,BASE,study,rating_and_package,HOLD
+U194,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C254,100n,BASE,study,rating_and_package,HOLD
+U195,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C255,100n,BASE,study,rating_and_package,HOLD
+U196,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C256,100n,BASE,study,rating_and_package,HOLD
+U197,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C257,100n,BASE,study,rating_and_package,HOLD
+U198,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C258,100n,BASE,study,rating_and_package,HOLD
+U199,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C259,100n,BASE,study,rating_and_package,HOLD
+U200,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C260,100n,BASE,study,rating_and_package,HOLD
+U201,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C261,100n,BASE,study,rating_and_package,HOLD
+U202,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C262,100n,BASE,study,rating_and_package,HOLD
+U203,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C263,100n,BASE,study,rating_and_package,HOLD
+U204,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C264,100n,BASE,study,rating_and_package,HOLD
+U205,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C265,100n,BASE,study,rating_and_package,HOLD
+U206,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C266,100n,BASE,study,rating_and_package,HOLD
+U207,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C267,100n,BASE,study,rating_and_package,HOLD
+U208,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C268,100n,BASE,study,rating_and_package,HOLD
+U209,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C269,100n,BASE,study,rating_and_package,HOLD
+U210,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C270,100n,BASE,study,rating_and_package,HOLD
+U211,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C271,100n,BASE,study,rating_and_package,HOLD
+U212,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C272,100n,BASE,study,rating_and_package,HOLD
+U213,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C273,100n,BASE,study,rating_and_package,HOLD
+U214,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C274,100n,BASE,study,rating_and_package,HOLD
+U215,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C275,100n,BASE,study,rating_and_package,HOLD
+U216,SN74LVC1G32 DBV,AUX,study,logic_or_analog_review,HOLD
+C276,100n,AUX,study,rating_and_package,HOLD
+U217,SN74LVC1G11 DBV,AUX,study,logic_or_analog_review,HOLD
+C277,100n,AUX,study,rating_and_package,HOLD
+U218,SN74LVC1G11 DBV,AUX,study,logic_or_analog_review,HOLD
+C278,100n,AUX,study,rating_and_package,HOLD
+U219,SN74LVC1G08 DBV,AUX,study,logic_or_analog_review,HOLD
+C279,100n,AUX,study,rating_and_package,HOLD
+U220,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C280,100n,BASE,study,rating_and_package,HOLD
+U221,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C281,100n,BASE,study,rating_and_package,HOLD
+U222,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C282,100n,BASE,study,rating_and_package,HOLD
+U223,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C283,100n,BASE,study,rating_and_package,HOLD
+U224,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C284,100n,BASE,study,rating_and_package,HOLD
+U225,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C285,100n,BASE,study,rating_and_package,HOLD
+U226,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C286,100n,BASE,study,rating_and_package,HOLD
+U227,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C287,100n,BASE,study,rating_and_package,HOLD
+J111,DIAG,LAB,fixture,floating_fixture,HOLD
+J112,BATTERY,BASE,connector_open,connector_open,HOLD
+F103,Fbat DC TBD,BASE,interrupt_rating_open,power_review,HOLD
+D106,30KPA78CA,BASE,pulse_open,power_review,HOLD
+D107,30KPA78CA,BASE,pulse_open,power_review,HOLD
+R241,150m pulse,BASE,pulse_open,rating_and_package,HOLD
+C288,470n 200V,BASE,study,rating_and_package,HOLD
+U228,TMR 1-1212,BASE,study,variant_and_pin_review,HOLD
+C289,2u2,BASE,study,rating_and_package,HOLD
+C290,4u7,BASE,study,rating_and_package,HOLD
+R242,47k,BASE,study,rating_and_package,HOLD
+U229,UCC5350SB-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C291,100n,BASE,study,rating_and_package,HOLD
+C292,100n,BASE,study,rating_and_package,HOLD
+R243,2R2,BASE,study,rating_and_package,HOLD
+R244,1R0,BASE,study,rating_and_package,HOLD
+R245,10k,BASE,study,rating_and_package,HOLD
+Q102,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R246,10R,BASE,study,rating_and_package,HOLD
+R247,47k,BASE,study,rating_and_package,HOLD
+Q103,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R248,10R,BASE,study,rating_and_package,HOLD
+R249,47k,BASE,study,rating_and_package,HOLD
+Q104,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R250,10R,BASE,study,rating_and_package,HOLD
+R251,47k,BASE,study,rating_and_package,HOLD
+Q105,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R252,10R,BASE,study,rating_and_package,HOLD
+R253,47k,BASE,study,rating_and_package,HOLD
+Q106,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R254,10R,BASE,study,rating_and_package,HOLD
+R255,47k,BASE,study,rating_and_package,HOLD
+Q107,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R256,10R,BASE,study,rating_and_package,HOLD
+R257,47k,BASE,study,rating_and_package,HOLD
+Q108,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R258,10R,BASE,study,rating_and_package,HOLD
+R259,47k,BASE,study,rating_and_package,HOLD
+Q109,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R260,10R,BASE,study,rating_and_package,HOLD
+R261,47k,BASE,study,rating_and_package,HOLD
+U230,TMR 1-1212,BASE,study,variant_and_pin_review,HOLD
+C293,2u2,BASE,study,rating_and_package,HOLD
+C294,4u7,BASE,study,rating_and_package,HOLD
+R262,47k,BASE,study,rating_and_package,HOLD
+U231,UCC5350SB-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C295,100n,BASE,study,rating_and_package,HOLD
+C296,100n,BASE,study,rating_and_package,HOLD
+R263,2R2,BASE,study,rating_and_package,HOLD
+R264,1R0,BASE,study,rating_and_package,HOLD
+R265,10k,BASE,study,rating_and_package,HOLD
+Q110,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R266,10R,BASE,study,rating_and_package,HOLD
+R267,47k,BASE,study,rating_and_package,HOLD
+Q111,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R268,10R,BASE,study,rating_and_package,HOLD
+R269,47k,BASE,study,rating_and_package,HOLD
+Q112,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R270,10R,BASE,study,rating_and_package,HOLD
+R271,47k,BASE,study,rating_and_package,HOLD
+Q113,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R272,10R,BASE,study,rating_and_package,HOLD
+R273,47k,BASE,study,rating_and_package,HOLD
+Q114,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R274,10R,BASE,study,rating_and_package,HOLD
+R275,47k,BASE,study,rating_and_package,HOLD
+Q115,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R276,10R,BASE,study,rating_and_package,HOLD
+R277,47k,BASE,study,rating_and_package,HOLD
+Q116,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R278,10R,BASE,study,rating_and_package,HOLD
+R279,47k,BASE,study,rating_and_package,HOLD
+Q117,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R280,10R,BASE,study,rating_and_package,HOLD
+R281,47k,BASE,study,rating_and_package,HOLD
+J113,MOTOR,BASE,connector_open,connector_open,HOLD
+F104,FM DC TBD,BASE,interrupt_rating_open,power_review,HOLD
+D108,30KPA78CA,BASE,pulse_open,power_review,HOLD
+D109,30KPA78CA,BASE,pulse_open,power_review,HOLD
+R282,150m pulse,BASE,pulse_open,rating_and_package,HOLD
+C297,470n 200V,BASE,study,rating_and_package,HOLD
+R283,2k35 2W,BASE,discharge_open,rating_and_package,HOLD
+R284,2k35 2W,BASE,discharge_open,rating_and_package,HOLD
+U232,TMR 1-1212,BASE,study,variant_and_pin_review,HOLD
+C298,2u2,BASE,study,rating_and_package,HOLD
+C299,4u7,BASE,study,rating_and_package,HOLD
+R285,47k,BASE,study,rating_and_package,HOLD
+U233,UCC5350SB-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C300,100n,BASE,study,rating_and_package,HOLD
+C301,100n,BASE,study,rating_and_package,HOLD
+R286,2R2,BASE,study,rating_and_package,HOLD
+R287,1R0,BASE,study,rating_and_package,HOLD
+R288,10k,BASE,study,rating_and_package,HOLD
+Q118,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R289,10R,BASE,study,rating_and_package,HOLD
+R290,47k,BASE,study,rating_and_package,HOLD
+Q119,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R291,10R,BASE,study,rating_and_package,HOLD
+R292,47k,BASE,study,rating_and_package,HOLD
+Q120,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R293,10R,BASE,study,rating_and_package,HOLD
+R294,47k,BASE,study,rating_and_package,HOLD
+Q121,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R295,10R,BASE,study,rating_and_package,HOLD
+R296,47k,BASE,study,rating_and_package,HOLD
+Q122,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R297,10R,BASE,study,rating_and_package,HOLD
+R298,47k,BASE,study,rating_and_package,HOLD
+Q123,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R299,10R,BASE,study,rating_and_package,HOLD
+R300,47k,BASE,study,rating_and_package,HOLD
+Q124,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R301,10R,BASE,study,rating_and_package,HOLD
+R302,47k,BASE,study,rating_and_package,HOLD
+Q125,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R303,10R,BASE,study,rating_and_package,HOLD
+R304,47k,BASE,study,rating_and_package,HOLD
+Q126,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R305,10R,BASE,study,rating_and_package,HOLD
+R306,47k,BASE,study,rating_and_package,HOLD
+Q127,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R307,10R,BASE,study,rating_and_package,HOLD
+R308,47k,BASE,study,rating_and_package,HOLD
+Q128,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R309,10R,BASE,study,rating_and_package,HOLD
+R310,47k,BASE,study,rating_and_package,HOLD
+Q129,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R311,10R,BASE,study,rating_and_package,HOLD
+R312,47k,BASE,study,rating_and_package,HOLD
+F105,FP DC TBD,BASE,interrupt_rating_open,power_review,HOLD
+R313,22R pulse,BASE,pulse_open,rating_and_package,HOLD
+D110,30KPA78CA,BASE,pulse_open,power_review,HOLD
+U234,TMR 1-1212,BASE,study,variant_and_pin_review,HOLD
+C302,2u2,BASE,study,rating_and_package,HOLD
+C303,4u7,BASE,study,rating_and_package,HOLD
+R314,47k,BASE,study,rating_and_package,HOLD
+U235,UCC5350SB-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C304,100n,BASE,study,rating_and_package,HOLD
+C305,100n,BASE,study,rating_and_package,HOLD
+R315,2R2,BASE,study,rating_and_package,HOLD
+R316,1R0,BASE,study,rating_and_package,HOLD
+R317,10k,BASE,study,rating_and_package,HOLD
+Q130,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R318,10R,BASE,study,rating_and_package,HOLD
+R319,47k,BASE,study,rating_and_package,HOLD
+Q131,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R320,10R,BASE,study,rating_and_package,HOLD
+R321,47k,BASE,study,rating_and_package,HOLD
+J114,AUXILIARY,AUX,connector_open,connector_open,HOLD
+F106,FA DC TBD,AUX,interrupt_rating_open,power_review,HOLD
+D111,30KPA78CA,AUX,pulse_open,power_review,HOLD
+U236,TMR 1-1212,AUX,study,variant_and_pin_review,HOLD
+C306,2u2,AUX,study,rating_and_package,HOLD
+C307,4u7,AUX,study,rating_and_package,HOLD
+R322,47k,AUX,study,rating_and_package,HOLD
+U237,UCC5350SB-Q1 D,AUX,study,logic_or_analog_review,HOLD
+C308,100n,AUX,study,rating_and_package,HOLD
+C309,100n,AUX,study,rating_and_package,HOLD
+R323,2R2,AUX,study,rating_and_package,HOLD
+R324,1R0,AUX,study,rating_and_package,HOLD
+R325,10k,AUX,study,rating_and_package,HOLD
+Q132,IAUTN15S6N025T,AUX,SOA_open,power_review,HOLD
+R326,10R,AUX,study,rating_and_package,HOLD
+R327,47k,AUX,study,rating_and_package,HOLD
+Q133,IAUTN15S6N025T,AUX,SOA_open,power_review,HOLD
+R328,10R,AUX,study,rating_and_package,HOLD
+R329,47k,AUX,study,rating_and_package,HOLD
+Q134,IAUTN15S6N025T,AUX,SOA_open,power_review,HOLD
+R330,10R,AUX,study,rating_and_package,HOLD
+R331,47k,AUX,study,rating_and_package,HOLD
+Q135,IAUTN15S6N025T,AUX,SOA_open,power_review,HOLD
+R332,10R,AUX,study,rating_and_package,HOLD
+R333,47k,AUX,study,rating_and_package,HOLD
+J115,CHARGE,BASE,connector_open,connector_open,HOLD
+F107,FC DC TBD,BASE,interrupt_rating_open,power_review,HOLD
+D112,30KPA78CA,BASE,pulse_open,power_review,HOLD
+U238,TMR 1-1212,BASE,study,variant_and_pin_review,HOLD
+C310,2u2,BASE,study,rating_and_package,HOLD
+C311,4u7,BASE,study,rating_and_package,HOLD
+R334,47k,BASE,study,rating_and_package,HOLD
+U239,UCC5350SB-Q1 D,BASE,study,logic_or_analog_review,HOLD
+C312,100n,BASE,study,rating_and_package,HOLD
+C313,100n,BASE,study,rating_and_package,HOLD
+R335,2R2,BASE,study,rating_and_package,HOLD
+R336,1R0,BASE,study,rating_and_package,HOLD
+R337,10k,BASE,study,rating_and_package,HOLD
+Q136,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R338,10R,BASE,study,rating_and_package,HOLD
+R339,47k,BASE,study,rating_and_package,HOLD
+Q137,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R340,10R,BASE,study,rating_and_package,HOLD
+R341,47k,BASE,study,rating_and_package,HOLD
+Q138,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R342,10R,BASE,study,rating_and_package,HOLD
+R343,47k,BASE,study,rating_and_package,HOLD
+Q139,IAUTN15S6N025T,BASE,SOA_open,power_review,HOLD
+R344,10R,BASE,study,rating_and_package,HOLD
+R345,47k,BASE,study,rating_and_package,HOLD
+U240,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C314,100n,BASE,study,rating_and_package,HOLD
+Q140,AO3400A,BASE,study,logic_or_analog_review,HOLD
+R346,100k,BASE,study,rating_and_package,HOLD
+U241,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C315,100n,BASE,study,rating_and_package,HOLD
+Q141,AO3400A,BASE,study,logic_or_analog_review,HOLD
+R347,100k,BASE,study,rating_and_package,HOLD
+U242,SN74LVC1G11 DBV,DUAL,study,logic_or_analog_review,HOLD
+C316,100n,DUAL,study,rating_and_package,HOLD
+U243,SN74LVC1G11 DBV,DUAL,study,logic_or_analog_review,HOLD
+C317,100n,DUAL,study,rating_and_package,HOLD
+U244,SN74LVC1G08 DBV,DUAL,study,logic_or_analog_review,HOLD
+C318,100n,DUAL,study,rating_and_package,HOLD
+U245,SN74LVC1G04 DBV,DUAL,study,logic_or_analog_review,HOLD
+C319,100n,DUAL,study,rating_and_package,HOLD
+U246,SN74LVC1G11 DBV,DUAL,study,logic_or_analog_review,HOLD
+C320,100n,DUAL,study,rating_and_package,HOLD
+Q142,AO3400A,DUAL,study,logic_or_analog_review,HOLD
+R348,100k,DUAL,study,rating_and_package,HOLD
+U247,SN74LVC1G04 DBV,DUAL,study,logic_or_analog_review,HOLD
+C321,100n,DUAL,study,rating_and_package,HOLD
+U248,SN74LVC1G11 DBV,DUAL,study,logic_or_analog_review,HOLD
+C322,100n,DUAL,study,rating_and_package,HOLD
+Q143,AO3400A,DUAL,study,logic_or_analog_review,HOLD
+R349,100k,DUAL,study,rating_and_package,HOLD
+J116,LED TEST,LAB,fixture,floating_fixture,HOLD
+J117,J_BAL1,BASE,connector_open,connector_open,HOLD
+U249,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L103,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C323,1u,BASE,study,rating_and_package,HOLD
+C324,1u,BASE,study,rating_and_package,HOLD
+C325,10n,BASE,study,rating_and_package,HOLD
+C326,1n,BASE,study,rating_and_package,HOLD
+R350,100k,BASE,study,rating_and_package,HOLD
+R351,270R,BASE,study,rating_and_package,HOLD
+K101,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R352,270R,DUAL,study,rating_and_package,HOLD
+K102,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U250,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L104,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C327,1u,BASE,study,rating_and_package,HOLD
+C328,1u,BASE,study,rating_and_package,HOLD
+C329,10n,BASE,study,rating_and_package,HOLD
+C330,1n,BASE,study,rating_and_package,HOLD
+R353,100k,BASE,study,rating_and_package,HOLD
+R354,270R,BASE,study,rating_and_package,HOLD
+K103,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R355,270R,DUAL,study,rating_and_package,HOLD
+K104,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U251,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L105,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C331,1u,BASE,study,rating_and_package,HOLD
+C332,1u,BASE,study,rating_and_package,HOLD
+C333,10n,BASE,study,rating_and_package,HOLD
+C334,1n,BASE,study,rating_and_package,HOLD
+R356,100k,BASE,study,rating_and_package,HOLD
+R357,270R,BASE,study,rating_and_package,HOLD
+K105,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R358,270R,DUAL,study,rating_and_package,HOLD
+K106,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U252,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L106,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C335,1u,BASE,study,rating_and_package,HOLD
+C336,1u,BASE,study,rating_and_package,HOLD
+C337,10n,BASE,study,rating_and_package,HOLD
+C338,1n,BASE,study,rating_and_package,HOLD
+R359,100k,BASE,study,rating_and_package,HOLD
+R360,270R,BASE,study,rating_and_package,HOLD
+K107,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R361,270R,DUAL,study,rating_and_package,HOLD
+K108,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U253,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L107,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C339,1u,BASE,study,rating_and_package,HOLD
+C340,1u,BASE,study,rating_and_package,HOLD
+C341,10n,BASE,study,rating_and_package,HOLD
+C342,1n,BASE,study,rating_and_package,HOLD
+R362,100k,BASE,study,rating_and_package,HOLD
+R363,270R,BASE,study,rating_and_package,HOLD
+K109,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R364,270R,DUAL,study,rating_and_package,HOLD
+K110,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U254,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L108,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C343,1u,BASE,study,rating_and_package,HOLD
+C344,1u,BASE,study,rating_and_package,HOLD
+C345,10n,BASE,study,rating_and_package,HOLD
+C346,1n,BASE,study,rating_and_package,HOLD
+R365,100k,BASE,study,rating_and_package,HOLD
+R366,270R,BASE,study,rating_and_package,HOLD
+K111,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R367,270R,DUAL,study,rating_and_package,HOLD
+K112,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U255,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L109,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C347,1u,BASE,study,rating_and_package,HOLD
+C348,1u,BASE,study,rating_and_package,HOLD
+C349,10n,BASE,study,rating_and_package,HOLD
+C350,1n,BASE,study,rating_and_package,HOLD
+R368,100k,BASE,study,rating_and_package,HOLD
+R369,270R,BASE,study,rating_and_package,HOLD
+K113,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R370,270R,DUAL,study,rating_and_package,HOLD
+K114,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U256,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L110,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C351,1u,BASE,study,rating_and_package,HOLD
+C352,1u,BASE,study,rating_and_package,HOLD
+C353,10n,BASE,study,rating_and_package,HOLD
+C354,1n,BASE,study,rating_and_package,HOLD
+R371,100k,BASE,study,rating_and_package,HOLD
+R372,270R,BASE,study,rating_and_package,HOLD
+K115,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R373,270R,DUAL,study,rating_and_package,HOLD
+K116,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+J118,J_BAL2,BASE,connector_open,connector_open,HOLD
+U257,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L111,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C355,1u,BASE,study,rating_and_package,HOLD
+C356,1u,BASE,study,rating_and_package,HOLD
+C357,10n,BASE,study,rating_and_package,HOLD
+C358,1n,BASE,study,rating_and_package,HOLD
+R374,100k,BASE,study,rating_and_package,HOLD
+R375,270R,BASE,study,rating_and_package,HOLD
+K117,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R376,270R,DUAL,study,rating_and_package,HOLD
+K118,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U258,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L112,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C359,1u,BASE,study,rating_and_package,HOLD
+C360,1u,BASE,study,rating_and_package,HOLD
+C361,10n,BASE,study,rating_and_package,HOLD
+C362,1n,BASE,study,rating_and_package,HOLD
+R377,100k,BASE,study,rating_and_package,HOLD
+R378,270R,BASE,study,rating_and_package,HOLD
+K119,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R379,270R,DUAL,study,rating_and_package,HOLD
+K120,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U259,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L113,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C363,1u,BASE,study,rating_and_package,HOLD
+C364,1u,BASE,study,rating_and_package,HOLD
+C365,10n,BASE,study,rating_and_package,HOLD
+C366,1n,BASE,study,rating_and_package,HOLD
+R380,100k,BASE,study,rating_and_package,HOLD
+R381,270R,BASE,study,rating_and_package,HOLD
+K121,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R382,270R,DUAL,study,rating_and_package,HOLD
+K122,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U260,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L114,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C367,1u,BASE,study,rating_and_package,HOLD
+C368,1u,BASE,study,rating_and_package,HOLD
+C369,10n,BASE,study,rating_and_package,HOLD
+C370,1n,BASE,study,rating_and_package,HOLD
+R383,100k,BASE,study,rating_and_package,HOLD
+R384,270R,BASE,study,rating_and_package,HOLD
+K123,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R385,270R,DUAL,study,rating_and_package,HOLD
+K124,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U261,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L115,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C371,1u,BASE,study,rating_and_package,HOLD
+C372,1u,BASE,study,rating_and_package,HOLD
+C373,10n,BASE,study,rating_and_package,HOLD
+C374,1n,BASE,study,rating_and_package,HOLD
+R386,100k,BASE,study,rating_and_package,HOLD
+R387,270R,BASE,study,rating_and_package,HOLD
+K125,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R388,270R,DUAL,study,rating_and_package,HOLD
+K126,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U262,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L116,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C375,1u,BASE,study,rating_and_package,HOLD
+C376,1u,BASE,study,rating_and_package,HOLD
+C377,10n,BASE,study,rating_and_package,HOLD
+C378,1n,BASE,study,rating_and_package,HOLD
+R389,100k,BASE,study,rating_and_package,HOLD
+R390,270R,BASE,study,rating_and_package,HOLD
+K127,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R391,270R,DUAL,study,rating_and_package,HOLD
+K128,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+J119,J_BAL3,BASE,connector_open,connector_open,HOLD
+U263,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L117,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C379,1u,BASE,study,rating_and_package,HOLD
+C380,1u,BASE,study,rating_and_package,HOLD
+C381,10n,BASE,study,rating_and_package,HOLD
+C382,1n,BASE,study,rating_and_package,HOLD
+R392,100k,BASE,study,rating_and_package,HOLD
+R393,270R,BASE,study,rating_and_package,HOLD
+K129,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R394,270R,DUAL,study,rating_and_package,HOLD
+K130,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U264,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L118,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C383,1u,BASE,study,rating_and_package,HOLD
+C384,1u,BASE,study,rating_and_package,HOLD
+C385,10n,BASE,study,rating_and_package,HOLD
+C386,1n,BASE,study,rating_and_package,HOLD
+R395,100k,BASE,study,rating_and_package,HOLD
+R396,270R,BASE,study,rating_and_package,HOLD
+K131,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R397,270R,DUAL,study,rating_and_package,HOLD
+K132,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U265,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L119,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C387,1u,BASE,study,rating_and_package,HOLD
+C388,1u,BASE,study,rating_and_package,HOLD
+C389,10n,BASE,study,rating_and_package,HOLD
+C390,1n,BASE,study,rating_and_package,HOLD
+R398,100k,BASE,study,rating_and_package,HOLD
+R399,270R,BASE,study,rating_and_package,HOLD
+K133,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R400,270R,DUAL,study,rating_and_package,HOLD
+K134,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U266,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L120,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C391,1u,BASE,study,rating_and_package,HOLD
+C392,1u,BASE,study,rating_and_package,HOLD
+C393,10n,BASE,study,rating_and_package,HOLD
+C394,1n,BASE,study,rating_and_package,HOLD
+R401,100k,BASE,study,rating_and_package,HOLD
+R402,270R,BASE,study,rating_and_package,HOLD
+K135,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R403,270R,DUAL,study,rating_and_package,HOLD
+K136,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+U267,ETA3000D2I,BASE,channel_open,variant_and_pin_review,HOLD
+L121,XAL4020-102MEC,BASE,saturation_open,power_review,HOLD
+C395,1u,BASE,study,rating_and_package,HOLD
+C396,1u,BASE,study,rating_and_package,HOLD
+C397,10n,BASE,study,rating_and_package,HOLD
+C398,1n,BASE,study,rating_and_package,HOLD
+R404,100k,BASE,study,rating_and_package,HOLD
+R405,270R,BASE,study,rating_and_package,HOLD
+K137,AQY412S,BASE,EN_open,variant_and_pin_review,HOLD
+R406,270R,DUAL,study,rating_and_package,HOLD
+K138,AQY412S,DUAL,EN_open,variant_and_pin_review,HOLD
+J120,J_ID8,BASE,connector_open,connector_open,HOLD
+R407,10k,BASE,study,rating_and_package,HOLD
+R408,10k,BASE,study,rating_and_package,HOLD
+R409,10k,BASE,study,rating_and_package,HOLD
+R410,10k,BASE,study,rating_and_package,HOLD
+R411,10k,BASE,study,rating_and_package,HOLD
+R412,10k,BASE,study,rating_and_package,HOLD
+R413,10k,BASE,study,rating_and_package,HOLD
+R414,10k,BASE,study,rating_and_package,HOLD
+R415,1k,BASE,study,rating_and_package,HOLD
+R416,10k,BASE,study,rating_and_package,HOLD
+U268,SN74LVC1G17 DBV,BASE,study,logic_or_analog_review,HOLD
+C399,100n,BASE,study,rating_and_package,HOLD
+U269,TCA9539-Q1 PW,BASE,study,logic_or_analog_review,HOLD
+C400,100n,BASE,study,rating_and_package,HOLD
+U270,TCA9539-Q1 PW,BASE,study,logic_or_analog_review,HOLD
+C401,100n,BASE,study,rating_and_package,HOLD
+R417,100k,BASE,study,rating_and_package,HOLD
+R418,100k,BASE,study,rating_and_package,HOLD
+R419,100k,BASE,study,rating_and_package,HOLD
+J121,FB,LAB,fixture,floating_fixture,HOLD
+RT103,103AT-2,BASE,study,rating_and_package,HOLD
+R420,10k,BASE,study,rating_and_package,HOLD
+C402,10n,BASE,study,rating_and_package,HOLD
+RT104,103AT-2,BASE,study,rating_and_package,HOLD
+R421,10k,BASE,study,rating_and_package,HOLD
+C403,10n,BASE,study,rating_and_package,HOLD
+RT105,103AT-2,BASE,study,rating_and_package,HOLD
+R422,10k,BASE,study,rating_and_package,HOLD
+C404,10n,BASE,study,rating_and_package,HOLD
+RT106,103AT-2,BASE,study,rating_and_package,HOLD
+R423,10k,BASE,study,rating_and_package,HOLD
+C405,10n,BASE,study,rating_and_package,HOLD
+RT107,103AT-2,BASE,study,rating_and_package,HOLD
+R424,10k,BASE,study,rating_and_package,HOLD
+C406,10n,BASE,study,rating_and_package,HOLD
+U271,ADS1115-Q1 DGS,BASE,study,logic_or_analog_review,HOLD
+C407,100n,BASE,study,rating_and_package,HOLD
+U272,ADS1115-Q1 DGS,BASE,study,logic_or_analog_review,HOLD
+C408,100n,BASE,study,rating_and_package,HOLD
+R425,100k,BASE,study,rating_and_package,HOLD
+R426,1M,BASE,study,rating_and_package,HOLD
+U273,TMR 1-1211,CAN,study,variant_and_pin_review,HOLD
+C409,2u2,CAN,study,rating_and_package,HOLD
+C410,4u7,CAN,study,rating_and_package,HOLD
+U274,ISO1042-Q1 DW,CAN,study,logic_or_analog_review,HOLD
+C411,100n,CAN,study,rating_and_package,HOLD
+C412,100n,CAN,study,rating_and_package,HOLD
+R427,10k,CAN,study,rating_and_package,HOLD
+R428,60R4,CAN,end_only,rating_and_package,HOLD
+R429,60R4,CAN,end_only,rating_and_package,HOLD
+C413,4n7,CAN,study,rating_and_package,HOLD
+J122,CAN,CAN,connector_open,connector_open,HOLD
+U275,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C414,100n,BASE,study,rating_and_package,HOLD
+U276,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C415,100n,BASE,study,rating_and_package,HOLD
+U277,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C416,100n,BASE,study,rating_and_package,HOLD
+U278,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C417,100n,BASE,study,rating_and_package,HOLD
+U279,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C418,100n,BASE,study,rating_and_package,HOLD
+U280,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C419,100n,BASE,study,rating_and_package,HOLD
+U281,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C420,100n,BASE,study,rating_and_package,HOLD
+U282,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C421,100n,BASE,study,rating_and_package,HOLD
+U283,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C422,100n,BASE,study,rating_and_package,HOLD
+U284,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C423,100n,BASE,study,rating_and_package,HOLD
+U285,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C424,100n,BASE,study,rating_and_package,HOLD
+U286,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C425,100n,BASE,study,rating_and_package,HOLD
+U287,LTC6993HS6-1,BASE,deadline_open,variant_and_pin_review,HOLD
+C426,100n,BASE,study,rating_and_package,HOLD
+R430,249k 1%,BASE,study,rating_and_package,HOLD
+R431,1M 1%,BASE,study,rating_and_package,HOLD
+R432,681k 1%,BASE,study,rating_and_package,HOLD
+R433,100k,BASE,study,rating_and_package,HOLD
+U288,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C427,100n,BASE,study,rating_and_package,HOLD
+U289,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C428,100n,BASE,study,rating_and_package,HOLD
+J123,SLOT,LAB,fixture,floating_fixture,HOLD
+R434,39k,BASE,study,rating_and_package,HOLD
+R435,10k,BASE,study,rating_and_package,HOLD
+R436,10k,BASE,study,rating_and_package,HOLD
+R437,10k,BASE,study,rating_and_package,HOLD
+U290,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C429,100n,BASE,study,rating_and_package,HOLD
+U291,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R438,47k,BASE,study,rating_and_package,HOLD
+C430,100n,BASE,study,rating_and_package,HOLD
+C431,100n,BASE,study,rating_and_package,HOLD
+U292,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C432,100n,BASE,study,rating_and_package,HOLD
+U293,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R439,47k,BASE,study,rating_and_package,HOLD
+C433,100n,BASE,study,rating_and_package,HOLD
+C434,100n,BASE,study,rating_and_package,HOLD
+U294,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C435,100n,BASE,study,rating_and_package,HOLD
+R440,39k,BASE,study,rating_and_package,HOLD
+R441,10k,BASE,study,rating_and_package,HOLD
+R442,10k,BASE,study,rating_and_package,HOLD
+R443,10k,BASE,study,rating_and_package,HOLD
+U295,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C436,100n,BASE,study,rating_and_package,HOLD
+U296,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R444,47k,BASE,study,rating_and_package,HOLD
+C437,100n,BASE,study,rating_and_package,HOLD
+C438,100n,BASE,study,rating_and_package,HOLD
+U297,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C439,100n,BASE,study,rating_and_package,HOLD
+U298,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R445,47k,BASE,study,rating_and_package,HOLD
+C440,100n,BASE,study,rating_and_package,HOLD
+C441,100n,BASE,study,rating_and_package,HOLD
+U299,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C442,100n,BASE,study,rating_and_package,HOLD
+R446,39k,BASE,study,rating_and_package,HOLD
+R447,10k,BASE,study,rating_and_package,HOLD
+R448,10k,BASE,study,rating_and_package,HOLD
+R449,10k,BASE,study,rating_and_package,HOLD
+U300,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C443,100n,BASE,study,rating_and_package,HOLD
+U301,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R450,47k,BASE,study,rating_and_package,HOLD
+C444,100n,BASE,study,rating_and_package,HOLD
+C445,100n,BASE,study,rating_and_package,HOLD
+U302,TLV3201 DBV,BASE,study,logic_or_analog_review,HOLD
+C446,100n,BASE,study,rating_and_package,HOLD
+U303,ISO7710F D,BASE,study,logic_or_analog_review,HOLD
+R451,47k,BASE,study,rating_and_package,HOLD
+C447,100n,BASE,study,rating_and_package,HOLD
+C448,100n,BASE,study,rating_and_package,HOLD
+U304,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C449,100n,BASE,study,rating_and_package,HOLD
+U305,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C450,100n,BASE,study,rating_and_package,HOLD
+U306,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C451,100n,BASE,study,rating_and_package,HOLD
+U307,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C452,100n,BASE,study,rating_and_package,HOLD
+U308,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C453,100n,BASE,study,rating_and_package,HOLD
+U309,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C454,100n,BASE,study,rating_and_package,HOLD
+U310,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C455,100n,BASE,study,rating_and_package,HOLD
+U311,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C456,100n,BASE,study,rating_and_package,HOLD
+U312,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C457,100n,BASE,study,rating_and_package,HOLD
+U313,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C458,100n,BASE,study,rating_and_package,HOLD
+U314,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C459,100n,BASE,study,rating_and_package,HOLD
+U315,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C460,100n,BASE,study,rating_and_package,HOLD
+U316,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C461,100n,BASE,study,rating_and_package,HOLD
+U317,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C462,100n,BASE,study,rating_and_package,HOLD
+U318,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C463,100n,BASE,study,rating_and_package,HOLD
+U319,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C464,100n,BASE,study,rating_and_package,HOLD
+U320,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C465,100n,BASE,study,rating_and_package,HOLD
+U321,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C466,100n,BASE,study,rating_and_package,HOLD
+U322,SN74LVC1G04 DBV,BASE,study,logic_or_analog_review,HOLD
+C467,100n,BASE,study,rating_and_package,HOLD
+U323,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C468,100n,BASE,study,rating_and_package,HOLD
+U324,SN74LVC1G32 DBV,BASE,study,logic_or_analog_review,HOLD
+C469,100n,BASE,study,rating_and_package,HOLD
+U325,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C470,100n,BASE,study,rating_and_package,HOLD
+U326,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C471,100n,BASE,study,rating_and_package,HOLD
+U327,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C472,100n,BASE,study,rating_and_package,HOLD
+J124,SCOPE,LAB,fixture,floating_fixture,HOLD
+R452,10k,BASE,study,rating_and_package,HOLD
+U328,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C473,100n,BASE,study,rating_and_package,HOLD
+U329,SN74LVC1G11 DBV,BASE,study,logic_or_analog_review,HOLD
+C474,100n,BASE,study,rating_and_package,HOLD
+U330,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C475,100n,BASE,study,rating_and_package,HOLD
+U331,SN74LVC1G74 DCU,BASE,study,logic_or_analog_review,HOLD
+C476,100n,BASE,study,rating_and_package,HOLD
+U332,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C477,100n,BASE,study,rating_and_package,HOLD
+R453,1M,BASE,study,rating_and_package,HOLD
+R454,1M,BASE,study,rating_and_package,HOLD
+R455,1M,BASE,study,rating_and_package,HOLD
+U333,SN74LVC1G08 DBV,BASE,study,logic_or_analog_review,HOLD
+C478,100n,BASE,study,rating_and_package,HOLD
+U334,TMUX1511 PW,BASE,injection_open,variant_and_pin_review,HOLD
+C479,100n,BASE,study,rating_and_package,HOLD
+R456,100k,BASE,study,rating_and_package,HOLD
+J125,SYNC,LAB,fixture,floating_fixture,HOLD
+J126,FLOAT E1,LAB,fixture,floating_fixture,HOLD
+J127,FLOAT E2,LAB,fixture,floating_fixture,HOLD
+J128,FLOAT E3,LAB,fixture,floating_fixture,HOLD
+J129,FLOAT E4,LAB,fixture,floating_fixture,HOLD
+J130,FLOAT E5,LAB,fixture,floating_fixture,HOLD
+J131,FLOAT E6,LAB,fixture,floating_fixture,HOLD
+J132,FLOAT E7,LAB,fixture,floating_fixture,HOLD
+J133,FLOAT E8,LAB,fixture,floating_fixture,HOLD
+J134,FLOAT E9,LAB,fixture,floating_fixture,HOLD
+J135,FLOAT E10,LAB,fixture,floating_fixture,HOLD
+J136,FLOAT E11,LAB,fixture,floating_fixture,HOLD
+J137,FLOAT E12,LAB,fixture,floating_fixture,HOLD
+J138,FLOAT E13,LAB,fixture,floating_fixture,HOLD
+J139,FLOAT E14,LAB,fixture,floating_fixture,HOLD
+J140,FLOAT E15,LAB,fixture,floating_fixture,HOLD
+J141,FLOAT E16,LAB,fixture,floating_fixture,HOLD
+J142,FLOAT E17,LAB,fixture,floating_fixture,HOLD
+J143,FLOAT E18,LAB,fixture,floating_fixture,HOLD
+J144,FLOAT E19,LAB,fixture,floating_fixture,HOLD
