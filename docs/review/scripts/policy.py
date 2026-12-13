@@ -27,13 +27,20 @@ def grants(
     done,
     window,
     overlap,
+    *,
+    aux_held=False,
 ):
     if not all(type(v) is bool for v in locals().values()):
         raise ValueError("unknown input")
     # common permission includes fast trip, power, harness, no latched fault
     ctx = global_ok and fresh and valid
     charge_intent = ctx and plug and chg and cok and off
-    aux = global_ok and ap and aok and (areq or charge_intent)
+    aux = (
+        global_ok
+        and ap
+        and aok
+        and ((areq and (ctx or (aux_held and pgood))) or charge_intent)
+    )
     aux_ready = not ap or (aux and pgood)
     traction = ctx and not plug and mok and ready and aux_ready
     return (
@@ -52,7 +59,7 @@ def sweep():
         if not g:
             assert not any((y, q, x, l))
         if not f or not v:
-            assert not any((y, q, l))
+            assert not any((y, q, x, l))
         if z:
             assert not y and not q
         if y or q:
@@ -96,6 +103,10 @@ class Guard:
         self.elapsed = 0
         self.running = False
         self.block = False
+        self.aux_confirmed = False
+        self.charge_clear_ready = False
+        self.tripped = False
+        self.motor_requested = False
 
     def tick(
         self,
@@ -112,11 +123,39 @@ class Guard:
         pre_open=True,
         main=False,
         clear=False,
+        fresh=True,
+        aok=True,
+        cok=True,
     ):
+        if not all(type(v) is bool for k, v in locals().items() if k != "self"):
+            self.arm = self.running = self.motor_requested = False
+            self.aux_confirmed = self.charge_clear_ready = False
+            self.prev_plug = None
+            self.block = self.tripped = True
+            raise ValueError("unknown input, outputs must be inhibited")
+        context = valid and fresh
+        isolated = off and not main and pre_open
+        self.tripped |= trip
+        # A reset with the charger still attached needs two distinct samples:
+        # isolated, CLEAR low, then isolated, CLEAR high. A trip needs unplugging.
+        charge_clear = (
+            self.block
+            and not self.tripped
+            and not self.fault
+            and plug
+            and context
+            and isolated
+            and mok
+            and cok
+            and (not ap or aok)
+            and not (req or reset or trip)
+        )
+        recovering = charge_clear and self.charge_clear_ready and clear
+        self.charge_clear_ready = charge_clear and not clear
         # New edge only after a stable, known, inactive request. Illustrative transition test.
         if (
             self.running
-            and valid
+            and context
             and not plug
             and req
             and (not main or not pre_open or not done)
@@ -126,10 +165,10 @@ class Guard:
         if (
             reset
             or trip
-            or not valid
+            or not context
             or not mok
             or self.prev_plug != plug
-            or (ap and not pg)
+            or (ap and not (aok and pg))
         ):
             self.arm = False
             self.elapsed = 0
@@ -139,7 +178,7 @@ class Guard:
             self.fault = True
         if (
             clear
-            and valid
+            and context
             and not (plug or reset or trip or req or main)
             and mok
             and off
@@ -147,24 +186,33 @@ class Guard:
         ):
             self.fault = False
             self.block = False
+            self.tripped = False
+        if recovering:
+            self.block = False
         if (
             not (trip or reset or self.fault)
-            and valid
+            and context
             and not plug
             and not self.last
             and req
             and self.prev_plug == plug
-            and off
-            and not main
-            and pre_open
-            and (pg or not ap)
+            and isolated
+            and not done
+            and (not ap or (pg and aok))
         ):
             self.arm = True
         if not req:
             self.arm = False
             self.elapsed = 0
         self.last = req
-        self.prev_plug = plug if valid else None
+        self.prev_plug = plug if context else None
+        # A HIGH on entry cannot complete this cycle. An unsolicited MAIN
+        # closure or loss of DONE during transfer invalidates the cycle.
+        if self.arm and (
+            (main and not self.motor_requested) or (self.motor_requested and not done)
+        ):
+            self.arm = False
+            self.fault = True
         if self.arm and not (main and pre_open and done):
             self.elapsed += 1
             if self.elapsed > 3:
@@ -172,29 +220,52 @@ class Guard:
                 self.fault = True
         if self.block:
             self.arm = False
-        g = not self.block
         y, q, x, l = grants(
-            g,
-            True,
+            not self.block,
+            fresh,
             plug,
             valid,
             ap,
-            True,
+            aok,
             pg,
             True,
             mok and not self.fault,
-            True,
+            cok,
             True,
             self.arm,
             self.arm and not main,
-            True,
-            off and not main and pre_open,
+            not recovering,
+            isolated,
             done,
             self.elapsed <= 3,
             True,
+            aux_held=self.aux_confirmed,
         )
+        self.aux_confirmed = x and pg
+        self.motor_requested = y
         self.running = y and main and pre_open
         return y, q, x, l, self.running
+
+
+def recovery_tests():
+    # Each prerequisite must be present in both samples, even if CLEAR is stuck.
+    flags = ("fresh", "valid", "off", "pre_open", "mok", "aok", "cok", "main", "req")
+    for bits in product((False, True), repeat=len(flags)):
+        sample = dict(zip(flags, bits))
+        safe = all(bits[:7]) and not any(bits[7:])
+        for interrupted in (0, 1):
+            guard = Guard()
+            guard.tick(plug=True, reset=True)
+            for step in (0, 1):
+                result = guard.tick(
+                    plug=True,
+                    clear=bool(step),
+                    **(sample if step == interrupted else {}),
+                )
+                assert not any((result[0], result[1], result[3], result[4]))
+            assert guard.block != safe, (sample, interrupted)
+            assert guard.tick(plug=True, clear=True)[3] == safe
+    print("PASS 1024 reset recovery sequences")
 
 
 def tests():
@@ -263,6 +334,86 @@ def tests():
         base + [dict(run, valid=False), req, req],
         ["A", "PA", "MPA", "MAD", "A", "A", "A"],
     )
+    case(
+        "qa01_cold",
+        [
+            {"valid": False},
+            {"fresh": False},
+            {},
+            {"fresh": False},
+            {"valid": False, "pg": False},
+            {"valid": False},
+        ],
+        ["-", "-", "A", "A", "-", "-"],
+    )
+    case(
+        "qa02_relaunch",
+        base
+        + [
+            {},
+            dict(req, done=True),
+            req,
+            dict(req, done=True),
+            {},
+            req,
+            dict(req, done=True),
+            run,
+        ],
+        ["A", "PA", "MPA", "MAD", "A", "A", "A", "A", "A", "PA", "MPA", "MAD"],
+    )
+    plugged = dict(plug=True)
+    case(
+        "qa03_recover",
+        [
+            plugged,
+            dict(plugged, reset=True),
+            dict(plugged, clear=True),
+            plugged,
+            dict(plugged, clear=True, pg=False),
+            dict(plugged, pg=False),
+            plugged,
+        ],
+        ["AC", "-", "-", "-", "A", "A", "AC"],
+    )
+    case(
+        "qa01_no_restart",
+        [
+            {},
+            {"aok": False},
+            {"fresh": False},
+            {},
+            {"valid": False, "trip": True},
+            {"valid": False},
+        ],
+        ["A", "-", "-", "A", "-", "-"],
+    )
+    case("qa02_early_main", [{}, req, run, run], ["A", "PA", "A", "A"])
+    case(
+        "qa02_lost_done",
+        base[:3] + [req, dict(req, done=True)],
+        ["A", "PA", "MPA", "A", "A"],
+    )
+    case(
+        "qa03_trip",
+        [
+            dict(plugged, trip=True),
+            dict(plugged, reset=True),
+            plugged,
+            dict(plugged, clear=True),
+            plugged,
+        ],
+        ["-"] * 5,
+    )
+    case(
+        "qa03_absent",
+        [
+            dict(plugged, ap=False, reset=True),
+            dict(plugged, ap=False),
+            dict(plugged, ap=False, clear=True),
+            dict(plugged, ap=False),
+        ],
+        ["-", "-", "-", "C"],
+    )
     with (D / "policy.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow(
@@ -280,4 +431,5 @@ def tests():
 
 if __name__ == "__main__":
     sweep()
+    recovery_tests()
     tests()

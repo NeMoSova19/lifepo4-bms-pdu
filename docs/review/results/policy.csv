@@ -56,3 +56,52 @@ context,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
 context,4,"{'req': True, 'main': True, 'off': False, 'done': True, 'valid': False}",A,False
 context,5,{'req': True},A,False
 context,6,{'req': True},A,False
+qa01_cold,0,{'valid': False},-,False
+qa01_cold,1,{'fresh': False},-,False
+qa01_cold,2,{},A,False
+qa01_cold,3,{'fresh': False},A,False
+qa01_cold,4,"{'valid': False, 'pg': False}",-,False
+qa01_cold,5,{'valid': False},-,False
+qa02_relaunch,0,{},A,False
+qa02_relaunch,1,{'req': True},PA,False
+qa02_relaunch,2,"{'req': True, 'done': True}",MPA,False
+qa02_relaunch,3,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+qa02_relaunch,4,{},A,False
+qa02_relaunch,5,"{'req': True, 'done': True}",A,False
+qa02_relaunch,6,{'req': True},A,False
+qa02_relaunch,7,"{'req': True, 'done': True}",A,False
+qa02_relaunch,8,{},A,False
+qa02_relaunch,9,{'req': True},PA,False
+qa02_relaunch,10,"{'req': True, 'done': True}",MPA,False
+qa02_relaunch,11,"{'req': True, 'main': True, 'off': False, 'done': True}",MAD,False
+qa03_recover,0,{'plug': True},AC,False
+qa03_recover,1,"{'plug': True, 'reset': True}",-,False
+qa03_recover,2,"{'plug': True, 'clear': True}",-,False
+qa03_recover,3,{'plug': True},-,False
+qa03_recover,4,"{'plug': True, 'clear': True, 'pg': False}",A,False
+qa03_recover,5,"{'plug': True, 'pg': False}",A,False
+qa03_recover,6,{'plug': True},AC,False
+qa01_no_restart,0,{},A,False
+qa01_no_restart,1,{'aok': False},-,False
+qa01_no_restart,2,{'fresh': False},-,False
+qa01_no_restart,3,{},A,False
+qa01_no_restart,4,"{'valid': False, 'trip': True}",-,True
+qa01_no_restart,5,{'valid': False},-,True
+qa02_early_main,0,{},A,False
+qa02_early_main,1,{'req': True},PA,False
+qa02_early_main,2,"{'req': True, 'main': True, 'off': False, 'done': True}",A,True
+qa02_early_main,3,"{'req': True, 'main': True, 'off': False, 'done': True}",A,True
+qa02_lost_done,0,{},A,False
+qa02_lost_done,1,{'req': True},PA,False
+qa02_lost_done,2,"{'req': True, 'done': True}",MPA,False
+qa02_lost_done,3,{'req': True},A,True
+qa02_lost_done,4,"{'req': True, 'done': True}",A,True
+qa03_trip,0,"{'plug': True, 'trip': True}",-,True
+qa03_trip,1,"{'plug': True, 'reset': True}",-,True
+qa03_trip,2,{'plug': True},-,True
+qa03_trip,3,"{'plug': True, 'clear': True}",-,True
+qa03_trip,4,{'plug': True},-,True
+qa03_absent,0,"{'plug': True, 'ap': False, 'reset': True}",-,False
+qa03_absent,1,"{'plug': True, 'ap': False}",-,False
+qa03_absent,2,"{'plug': True, 'ap': False, 'clear': True}",-,False
+qa03_absent,3,"{'plug': True, 'ap': False}",C,False
