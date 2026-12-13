@@ -271,6 +271,9 @@ def line(*pts):
     )
 
 
+pin_roles = {}
+
+
 def definition(k, domain=""):
     w, h, pts = library[k]
     graphic = rect(-w, h, w, -h)
@@ -354,6 +357,7 @@ def definition(k, domain=""):
                 "EN2",
             ):
                 role = "input"
+        role = pin_roles.get((k, num), role)
         pins.append(
             f'(pin {role} line (at {xy(side * (w + 3), y)} {0 if side == -1 else 180}) (length 3.81) (name "{name}" {fx(1.03)}) (number "{num}" {fx(0.92)}))'
         )
@@ -451,7 +455,7 @@ def export(folder):
         y = yy[col]
         rows = (len(ports) + 1) // 2
         height = max(24, rows * 4 + 10)
-        yy[col] += height + 19
+        yy[col] += height + (17 if len(pages) > 23 else 19)
         t = info["title"]
         block = f"(sheet (at {xy(x, y)}) (size {xy(122, height)}) (stroke (width 0.254) (type default)) (fill (color 0 0 0 0.0000)) (uuid {uuid_for('block' + PAGE)})\n"
         block += f'(property "Sheetname" "{i:02}  {t}" (at {xy(x, y - 2)} 0) {fx(1.9, "left bottom")})\n'
