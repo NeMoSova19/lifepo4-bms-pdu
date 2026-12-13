@@ -1,0 +1,15 @@
+sheet,assembly,output,gate,singles,groups,saved_cases
+arbiter,AUX,GO_A,AND3,2,1,1
+arbiter,BASE,BAL_EN,AND3,2,1,1
+arbiter,BASE,CTX_LEVEL,AND3,2,1,1
+arbiter,BASE,GO_C,AND3,2,1,1
+arbiter,BASE,TRACTION,AND3,3,1,2
+banks,DUAL,SECONDARY_OK,AND3,2,1,1
+deadline,BASE,ARM_TICKET,AND3,2,1,1
+deadline,BASE,START_VALID,AND3,2,1,1
+feedback,BASE,ISOLATED_P,AND3,2,1,1
+feedback,BASE,MAIN_VALID,AND3,2,1,1
+health,BASE,PWR_OK,AND3,2,1,1
+release,BASE,ARM_N,AND3,3,1,2
+release,BASE,QUIESCENT,AND3,2,1,1
+release,BASE,ANY_REQUEST,OR,2,1,1
