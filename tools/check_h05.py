@@ -134,9 +134,40 @@ def tests(parts, aux, can):
     step(RATIO_M=True)
     step(M_REQ=True)
     assert s["MAIN_GRANTED"] and not s["GO_M"]
+    waiting = s.copy()
     step(WINDOW=False)
     step(P_OFF=True, PT_ON_FB=False, PB_ON_FB=False, PT_OFF_FB=True, PB_OFF_FB=True)
     assert not s["GO_M"]
+    # QA-08: lose PRE isolation after the first GO_M but before the motor witness.
+    for feedback in ("PT_OFF_FB", "PB_OFF_FB", "P_OFF"):
+        s.update(waiting)
+        step(P_OFF=True, PT_ON_FB=False, PB_ON_FB=False, PT_OFF_FB=True, PB_OFF_FB=True)
+        assert s["MAIN_GRANTED"] and s["GO_M"] and not s["RUN_PROVED"]
+        for level in (False, True):
+            step(**{feedback: level})
+            assert s["M_REQ"] and s["WINDOW"] and not s["RUN_PROVED"]
+            assert not (s["MAIN_GRANTED"] or s["GO_M"] or s["GO_P"]), feedback
+        step(M_REQ=False)
+        assert s["PRE_REQ"] and not s["GO_P"]
+        step(M_REQ=True)
+        assert not (s["MAIN_GRANTED"] or s["GO_M"] or s["GO_P"])
+    step(M_REQ=False, PRE_REQ=False, WINDOW=False, RATIO_M=False, ZERO_M=True)
+    pulse("ARM")
+    step(PRE_REQ=True)
+    assert not s["PRE_SEEN"]
+    step(PRE_REQ=False)
+    pulse("CLEAR")
+    pulse("ARM")
+    step(PRE_REQ=True)
+    assert s["PRE_SEEN"]
+    step(WINDOW=True)
+    assert s["GO_P"]
+    step(P_OFF=False, PT_OFF_FB=False, PB_OFF_FB=False)
+    step(PT_ON_FB=True, PB_ON_FB=True, ZERO_M=False)
+    step(RATIO_M=True)
+    step(M_REQ=True)
+    step(P_OFF=True, PT_ON_FB=False, PB_ON_FB=False, PT_OFF_FB=True, PB_OFF_FB=True)
+    assert s["GO_M"] and not s["GO_P"]
     # Command generation uses Guard. Gate ON and gate OFF are separate events within its time steps.
     for loss in ("freshness", "power", "ready", "trip", "reset", "plug"):
         s.update(pre)
@@ -250,7 +281,7 @@ def tests(parts, aux, can):
         "PASS H05",
         aux,
         can,
-        "32 transfer combinations, 8 vetoes, 6 Guard runs, timed recovery",
+        "32 transfer combinations, 8 vetoes, 3 QA-08 dropouts, 6 Guard runs, timed recovery",
     )
 
 
