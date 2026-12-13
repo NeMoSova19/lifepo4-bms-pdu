@@ -1,0 +1,163 @@
+value,symbol,assembly,status,qty_full,qty_no_aux,qty_no_can,qty_no_aux_no_can,qty_minimum
+10.1n,C,BASE,study,1,1,1,1,1
+100R,R,BASE,filter_open,23,23,23,23,23
+100R,R,BASE,study,3,3,3,3,3
+100k,R,AUX,study,1,0,1,0,0
+100k,R,BASE,study,28,28,28,28,28
+100k,R,DUAL,study,2,2,2,2,0
+100n,C,AUX,study,16,0,16,0,0
+100n,C,BASE,study,150,150,150,150,150
+100n,C,CAN,study,2,2,0,0,0
+100n,C,DUAL,study,7,7,7,7,0
+100n 200V,C,BASE,study,1,1,1,1,1
+100p,C,BASE,study,1,1,1,1,1
+100u,C,BASE,study,1,1,1,1,1
+100uH,L,BASE,saturation_open,1,1,1,1,1
+103AT-2,NTC,BASE,study,7,7,7,7,7
+10R,R,AUX,study,4,0,4,0,0
+10R,R,BASE,study,34,34,34,34,34
+10k,R,AUX,study,4,0,4,0,0
+10k,R,BASE,study,50,50,50,50,50
+10k,R,CAN,study,1,1,0,0,0
+10n,C,BASE,study,26,26,26,26,26
+10n 160V,C,BASE,study,2,2,2,2,2
+10u,C,BASE,study,2,2,2,2,2
+10u 25V,C,BASE,study,1,1,1,1,1
+11k,R,BASE,study,1,1,1,1,1
+120k,R,AUX,study,2,0,2,0,0
+120k,R,BASE,study,5,5,5,5,5
+12k,R,BASE,study,1,1,1,1,1
+147k,R,BASE,study,1,1,1,1,1
+150m pulse,R,BASE,pulse_open,2,2,2,2,2
+19k8,R,BASE,study,1,1,1,1,1
+1M,R,BASE,study,1,1,1,1,1
+1R0,R,AUX,study,1,0,1,0,0
+1R0,R,BASE,study,5,5,5,5,5
+1k,R,BASE,study,3,3,3,3,3
+1k2,R,BASE,study,3,3,3,3,3
+1n,C,AUX,study,1,0,1,0,0
+1n,C,BASE,study,22,22,22,22,22
+1u,C,AUX,study,1,0,1,0,0
+1u,C,BASE,study,45,45,45,45,45
+1u 200V,C,BASE,study,2,2,2,2,2
+20R,R,BASE,dissipation_open,1,1,1,1,1
+21k,R,BASE,study,2,2,2,2,2
+22R pulse,R,BASE,pulse_open,1,1,1,1,1
+22k,R,AUX,study,1,0,1,0,0
+22k,R,BASE,study,2,2,2,2,2
+22u,C,BASE,study,1,1,1,1,1
+22u 200V,C,BASE,study,1,1,1,1,1
+22u 25V,C,BASE,study,1,1,1,1,1
+240k,R,BASE,study,1,1,1,1,1
+24k,R,BASE,study,1,1,1,1,1
+250u Kelvin,Shunt4,BASE,terminal_map_open,1,1,1,1,1
+270R,R,BASE,study,19,19,19,19,19
+270R,R,DUAL,study,19,19,19,19,0
+270m,R,BASE,startup_open,1,1,1,1,1
+27k,R,BASE,study,1,1,1,1,1
+2R2,R,AUX,study,1,0,1,0,0
+2R2,R,BASE,study,5,5,5,5,5
+2k35 2W,R,BASE,discharge_open,2,2,2,2,2
+2k40,R,BASE,study,1,1,1,1,1
+2k7,R,BASE,study,1,1,1,1,1
+2u2,C,AUX,study,2,0,2,0,0
+2u2,C,BASE,study,12,12,12,12,12
+2u2,C,CAN,study,1,1,0,0,0
+2u2H,L,BASE,saturation_open,1,1,1,1,1
+30KPA78CA,TVS,AUX,pulse_open,1,0,1,0,0
+30KPA78CA,TVS,BASE,pulse_open,6,6,6,6,6
+320k,R,BASE,study,2,2,2,2,2
+330k,R,BASE,study,1,1,1,1,1
+36k,R,BASE,study,1,1,1,1,1
+39k,R,AUX,study,2,0,2,0,0
+39k,R,BASE,study,5,5,5,5,5
+470n 200V,C,BASE,study,3,3,3,3,3
+47k,R,AUX,study,6,0,6,0,0
+47k,R,BASE,study,66,66,66,66,66
+49k9,R,BASE,study,1,1,1,1,1
+4k7,R,BASE,study,2,2,2,2,2
+4n7,C,CAN,study,1,1,0,0,0
+4u7,C,AUX,study,1,0,1,0,0
+4u7,C,BASE,study,8,8,8,8,8
+4u7,C,CAN,study,1,1,0,0,0
+500u Kelvin,Shunt4,AUX,terminal_map_open,1,0,1,0,0
+500u Kelvin,Shunt4,BASE,terminal_map_open,1,1,1,1,1
+55k,R,BASE,study,1,1,1,1,1
+60R4,R,CAN,end_only,2,2,0,0,0
+ADS1115-Q1 DGS,ADS1115,BASE,study,2,2,2,2,2
+AO3400A,Nmos,BASE,study,2,2,2,2,2
+AO3400A,Nmos,DUAL,study,2,2,2,2,0
+AQY412S,PhotoMOS,BASE,EN_open,19,19,19,19,19
+AQY412S,PhotoMOS,DUAL,EN_open,19,19,19,19,0
+ASSEMBLY,Header4,BASE,connector_open,1,1,1,1,1
+AUXILIARY,Header2,AUX,connector_open,1,0,1,0,0
+BATTERY,Header2,BASE,connector_open,1,1,1,1,1
+CAN,Header3,CAN,connector_open,1,1,0,0,0
+CHARGE,Header2,BASE,connector_open,1,1,1,1,1
+DC TBD,F,BASE,interrupt_rating_open,2,2,2,2,2
+DIAG,Header13,LAB,fixture,1,1,1,1,1
+DIAG,Header6,LAB,fixture,1,1,1,1,1
+DIFF CH,Header4,LAB,fixture,1,1,1,1,1
+DIFF DS,Header4,LAB,fixture,1,1,1,1,1
+ETA3000D2I,ETA3000,BASE,channel_open,19,19,19,19,19
+FA DC TBD,F,AUX,interrupt_rating_open,1,0,1,0,0
+FB,Header4,LAB,fixture,1,1,1,1,1
+FC DC TBD,F,BASE,interrupt_rating_open,1,1,1,1,1
+FM DC TBD,F,BASE,interrupt_rating_open,1,1,1,1,1
+FP DC TBD,F,BASE,interrupt_rating_open,1,1,1,1,1
+Fbat DC TBD,F,BASE,interrupt_rating_open,1,1,1,1,1
+HMI,Header6,BASE,connector_open,1,1,1,1,1
+HOST LINK,Header5,BASE,connector_open,1,1,1,1,1
+HV diode TBD,D,BASE,buck_open,1,1,1,1,1
+IAUTN15S6N025T,IAUTN,AUX,SOA_open,4,0,4,0,0
+IAUTN15S6N025T,IAUTN,BASE,SOA_open,34,34,34,34,34
+INA296A2-Q1 D,INA296,AUX,study,1,0,1,0,0
+INA296A2-Q1 D,INA296,BASE,study,3,3,3,3,3
+IRFR210PBF,BuckFET,BASE,buck_open,1,1,1,1,1
+ISO1042-Q1 DW,ISO1042,CAN,study,1,1,0,0,0
+ISO7710F D,ISO7710,AUX,study,1,0,1,0,0
+ISO7710F D,ISO7710,BASE,study,5,5,5,5,5
+ISO7730F DW,ISO7730,BASE,study,1,1,1,1,1
+J_BAL1,Header24,BASE,connector_open,1,1,1,1,1
+J_BAL2,Header18,BASE,connector_open,1,1,1,1,1
+J_BAL3,Header16,BASE,connector_open,1,1,1,1,1
+J_ID8,Header12,BASE,connector_open,1,1,1,1,1
+J_S,Header22,BASE,connector_open,1,1,1,1,1
+LED TEST,Header5,LAB,fixture,1,1,1,1,1
+MOTOR,Header2,BASE,connector_open,1,1,1,1,1
+PAC25140-T,PAC25140,BASE,revision_open,1,1,1,1,1
+PAC_TEST,Header4,LAB,fixture,1,1,1,1,1
+REF3025 DBZ,REF,BASE,study,1,1,1,1,1
+RESET PROOF,Header2,LAB,fixture,1,1,1,1,1
+SN74LVC1G04 DBV,NOT,BASE,study,8,8,8,8,8
+SN74LVC1G04 DBV,NOT,DUAL,study,2,2,2,2,0
+SN74LVC1G08 DBV,AND,AUX,study,3,0,3,0,0
+SN74LVC1G08 DBV,AND,BASE,study,24,24,24,24,24
+SN74LVC1G08 DBV,AND,DUAL,study,1,1,1,1,0
+SN74LVC1G11 DBV,AND3,AUX,study,3,0,3,0,0
+SN74LVC1G11 DBV,AND3,BASE,study,31,31,31,31,31
+SN74LVC1G11 DBV,AND3,DUAL,study,4,4,4,4,0
+SN74LVC1G17 DBV,Schmitt,BASE,study,4,4,4,4,4
+SN74LVC1G32 DBV,OR,AUX,study,1,0,1,0,0
+SN74LVC1G32 DBV,OR,BASE,study,6,6,6,6,6
+SN74LVC1G74 DCU,Latch,AUX,study,1,0,1,0,0
+SN74LVC1G74 DCU,Latch,BASE,study,6,6,6,6,6
+SWD,Header4,LAB,fixture,1,1,1,1,1
+Schottky TBD,D,BASE,injection_open,4,4,4,4,4
+TCA9539-Q1 PW,TCA9539,BASE,study,2,2,2,2,2
+THN 10-7212UIR,THN,BASE,service_open,1,1,1,1,1
+TLV3201 DBV,TLV3201,AUX,study,3,0,3,0,0
+TLV3201 DBV,TLV3201,BASE,study,14,14,14,14,14
+TMR 1-1211,TMR1,CAN,study,1,1,0,0,0
+TMR 1-1212,TMR1,AUX,study,1,0,1,0,0
+TMR 1-1212,TMR1,BASE,study,5,5,5,5,5
+TPS3700-Q1 DDC,Window,BASE,study,3,3,3,3,3
+TPS3808G33 DBV,Reset,BASE,study,2,2,2,2,2
+TPS62162-Q1 DSG,TPS62162,BASE,study,1,1,1,1,1
+TPS7A2433 DBV,LDO,AUX,study,1,0,1,0,0
+TPS7A2433 DBV,LDO,BASE,study,5,5,5,5,5
+UCC5350SB-Q1 D,UCC5350,AUX,study,1,0,1,0,0
+UCC5350SB-Q1 D,UCC5350,BASE,study,5,5,5,5,5
+WSBS8518L1250JK20,Shunt4,BASE,terminal_map_open,1,1,1,1,1
+WSBS8518L2500JK20,Shunt4,BASE,terminal_map_open,1,1,1,1,1
+XAL4020-102MEC,L,BASE,saturation_open,19,19,19,19,19
