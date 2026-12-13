@@ -13,7 +13,7 @@ sys.path.insert(0, str(HERE.parent / "review/scripts"))
 import spice
 
 
-def time_us(time, voltage, threshold):
+def time_us(time, voltage, threshold, origin_us=1):
     indices = np.flatnonzero(voltage >= threshold)
     if not indices.size:
         return None
@@ -21,7 +21,7 @@ def time_us(time, voltage, threshold):
     assert i > 0
     dt = time[i] - time[i - 1]
     fraction = (threshold - voltage[i - 1]) / (voltage[i] - voltage[i - 1])
-    return (time[i - 1] + fraction * dt) * 1e6 - 1
+    return (time[i - 1] + fraction * dt) * 1e6 - origin_us
 
 
 def simulate(cm, skew, step):
