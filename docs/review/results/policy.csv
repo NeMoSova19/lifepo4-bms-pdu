@@ -1,110 +1,110 @@
 ﻿case,tick,input_override,M_motor_P_pre_A_aux_C_charge_D_drive,motor_latched,block,retained_trip,pre_cycle
-plug,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-plug,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-plug,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-plug,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-plug,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'plug': True}",A,False,False,False,
-plug,5,{'plug': True},A,False,False,False,
-plug,6,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-plug,7,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
-plug,8,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
-plug,9,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-plug,10,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
-lost_feedback,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-lost_feedback,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-lost_feedback,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-lost_feedback,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-lost_feedback,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
-lost_feedback,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,True,False,False,
-trip,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-trip,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-trip,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-trip,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-trip,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'trip': True}",-,True,True,True,
-trip,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",-,True,True,True,
+plug,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+plug,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+plug,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+plug,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+plug,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'plug': True}",A,False,False,False,
+plug,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'plug': True}",A,False,False,False,
+plug,6,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+plug,7,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+plug,8,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+plug,9,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+plug,10,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
+lost_feedback,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+lost_feedback,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+lost_feedback,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+lost_feedback,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+lost_feedback,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
+lost_feedback,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,True,False,False,
+trip,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+trip,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+trip,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+trip,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+trip,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'trip': True}",-,True,True,True,
+trip,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",-,True,True,True,
 trip,6,{},-,True,True,True,
-trip,7,{'clear': True},A,False,False,False,
-trip,8,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
-reset,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-reset,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-reset,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-reset,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-reset,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'reset': True}",-,False,True,False,
+trip,7,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
+trip,8,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
+reset,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+reset,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+reset,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+reset,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+reset,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'reset': True}",-,False,True,False,
 reset,5,"{'clear': True, 'plug': True}",-,False,True,False,
-reset,6,"{'clear': True, 'main': True}",-,False,True,False,
-reset,7,{'clear': True},-,False,True,False,
+reset,6,"{'compute_power': True, 'ready_fresh': True, 'clear': True, 'main': True}",-,False,True,False,
+reset,7,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",-,False,True,False,
 reset,8,{},-,False,True,False,
-reset,9,{'clear': True},A,False,False,False,
-reset,10,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
-timeout,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-timeout,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-timeout,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-timeout,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-timeout,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
-timeout,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
-motor_only,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-motor_only,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-motor_only,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-motor_only,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-motor_only,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'mok': False}",A,True,False,False,
-motor_only,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
+reset,9,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
+reset,10,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
+timeout,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+timeout,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+timeout,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+timeout,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+timeout,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
+timeout,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
+motor_only,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+motor_only,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+motor_only,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+motor_only,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+motor_only,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'mok': False}",A,True,False,False,
+motor_only,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
 absent,0,"{'plug': True, 'ap': False}",C,False,False,False,
-absent,1,{'ap': False},-,False,False,False,
-absent,2,"{'req': True, 'ap': False}",P,False,False,False,1
-context,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-context,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-context,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-context,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-context,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'valid': False}",A,False,False,False,
-context,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
-context,6,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+absent,1,"{'compute_power': True, 'ready_fresh': True, 'ap': False}",-,False,False,False,
+absent,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'req': True, 'ap': False}",P,False,False,False,1
+context,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+context,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+context,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+context,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+context,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1, 'valid': False}",A,False,False,False,
+context,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+context,6,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
 qa01_cold,0,{'valid': False},-,False,True,False,
 qa01_cold,1,{'fresh': False},-,False,True,False,
 qa01_cold,2,{},-,False,True,False,
-qa01_cold,3,{'clear': True},A,False,False,False,
-qa01_cold,4,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-qa01_cold,5,"{'pg': True, 'aux_voltage_ok': True, 'fresh': False}",A,False,False,False,
+qa01_cold,3,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
+qa01_cold,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa01_cold,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'fresh': False}",A,False,False,False,
 qa01_cold,6,{'valid': False},-,False,False,False,
 qa01_cold,7,{'valid': False},-,False,False,False,
-qa01_no_restart,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa01_no_restart,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
 qa01_no_restart,1,{'aok': False},-,False,False,False,
 qa01_no_restart,2,{'fresh': False},-,False,False,False,
 qa01_no_restart,3,{},A,False,False,False,
 qa01_no_restart,4,"{'valid': False, 'trip': True}",-,True,True,True,
 qa01_no_restart,5,{'valid': False},-,True,True,True,
-qa02_relaunch,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-qa02_relaunch,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-qa02_relaunch,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-qa02_relaunch,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-qa02_relaunch,4,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-qa02_relaunch,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'done': True}",A,False,False,False,
-qa02_relaunch,6,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
-qa02_relaunch,7,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,False,False,False,
-qa02_relaunch,8,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-qa02_relaunch,9,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
-qa02_relaunch,10,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 2}",MPA,False,False,False,2
-qa02_relaunch,11,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 2}",MAD,False,False,False,2
-qa02_early_main,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-qa02_early_main,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-qa02_early_main,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,True,False,False,
-qa02_early_main,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,True,False,False,
-qa02_lost_done,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-qa02_lost_done,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-qa02_lost_done,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-qa02_lost_done,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
-qa02_lost_done,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
-qa03_recover,0,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-qa03_recover,1,"{'pg': True, 'aux_voltage_ok': True, 'plug': True, 'reset': True}",-,False,True,False,
+qa02_relaunch,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa02_relaunch,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+qa02_relaunch,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+qa02_relaunch,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+qa02_relaunch,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa02_relaunch,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'done': True}",A,False,False,False,
+qa02_relaunch,6,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+qa02_relaunch,7,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,False,False,False,
+qa02_relaunch,8,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa02_relaunch,9,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
+qa02_relaunch,10,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 2}",MPA,False,False,False,2
+qa02_relaunch,11,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 2}",MAD,False,False,False,2
+qa02_early_main,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa02_early_main,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+qa02_early_main,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,True,False,False,
+qa02_early_main,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,True,False,False,
+qa02_lost_done,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa02_lost_done,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+qa02_lost_done,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+qa02_lost_done,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,True,False,False,
+qa02_lost_done,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
+qa03_recover,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+qa03_recover,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True, 'reset': True}",-,False,True,False,
 qa03_recover,2,"{'clear': True, 'plug': True}",-,False,True,False,
-qa03_recover,3,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,False,True,False,
+qa03_recover,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,False,True,False,
 qa03_recover,4,"{'clear': True, 'plug': True}",A,False,False,False,
 qa03_recover,5,{'plug': True},A,False,False,False,
-qa03_recover,6,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-qa03_trip,0,"{'pg': True, 'aux_voltage_ok': True, 'plug': True, 'trip': True}",-,True,True,True,
-qa03_trip,1,"{'pg': True, 'aux_voltage_ok': True, 'plug': True, 'reset': True}",-,True,True,True,
-qa03_trip,2,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+qa03_recover,6,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+qa03_trip,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True, 'trip': True}",-,True,True,True,
+qa03_trip,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True, 'reset': True}",-,True,True,True,
+qa03_trip,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
 qa03_trip,3,"{'clear': True, 'plug': True}",-,True,True,True,
-qa03_trip,4,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+qa03_trip,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
 qa03_absent,0,"{'plug': True, 'ap': False, 'reset': True}",-,False,True,False,
 qa03_absent,1,"{'plug': True, 'ap': False}",-,False,True,False,
 qa03_absent,2,"{'plug': True, 'ap': False, 'clear': True}",-,False,False,False,
@@ -113,71 +113,95 @@ qa04_exact,0,"{'clear': True, 'trip': True, 'plug': True}",-,True,True,True,
 qa04_exact,1,{'clear': True},-,True,True,True,
 qa04_exact,2,"{'clear': True, 'plug': True}",-,True,True,True,
 qa04_reconnect_low,0,"{'clear': True, 'trip': True, 'plug': True}",-,True,True,True,
-qa04_reconnect_low,1,{'clear': True},-,True,True,True,
+qa04_reconnect_low,1,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",-,True,True,True,
 qa04_reconnect_low,2,{'plug': True},-,True,True,True,
 qa04_reconnect_low,3,"{'clear': True, 'plug': True}",-,True,True,True,
-qa04_reconnect_low,4,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+qa04_reconnect_low,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
 qa04_new_edge,0,"{'clear': True, 'trip': True, 'plug': True}",-,True,True,True,
-qa04_new_edge,1,{'clear': True},-,True,True,True,
+qa04_new_edge,1,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",-,True,True,True,
 qa04_new_edge,2,"{'clear': True, 'plug': True}",-,True,True,True,
 qa04_new_edge,3,{},-,True,True,True,
-qa04_new_edge,4,{'clear': True},A,False,False,False,
-qa04_new_edge,5,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+qa04_new_edge,4,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
+qa04_new_edge,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
 qa04_port_edge,0,"{'clear': True, 'trip': True, 'plug': True}",-,True,True,True,
 qa04_port_edge,1,{'plug': True},-,True,True,True,
-qa04_port_edge,2,{'clear': True},-,True,True,True,
-qa04_port_edge,3,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+qa04_port_edge,2,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",-,True,True,True,
+qa04_port_edge,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
 local_restart,0,{'mok': False},A,True,False,False,
 local_restart,1,"{'restart': True, 'plug': True}",-,True,True,False,
 local_restart,2,"{'clear': True, 'plug': True}",-,True,True,False,
-local_restart,3,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,False,
+local_restart,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,False,
 local_restart,4,{},-,True,True,False,
-local_restart,5,{'clear': True},A,False,False,False,
+local_restart,5,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
 qa04_restart,0,"{'clear': True, 'trip': True, 'plug': True}",-,True,True,True,
 qa04_restart,1,{'restart': True},-,True,True,True,
 qa04_restart,2,"{'restart': True, 'plug': True}",-,True,True,True,
 qa04_restart,3,"{'clear': True, 'plug': True}",-,True,True,True,
-qa04_restart,4,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
-lost_memory,0,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+qa04_restart,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+lost_memory,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
 lost_memory,1,"{'clear': True, 'plug': True}",-,True,True,True,
-lost_memory,2,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
+lost_memory,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,True,True,True,
 lost_memory,3,{},-,True,True,True,
-lost_memory,4,{'clear': True},A,False,False,False,
-lost_memory,5,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-stuck_pg,0,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,False,True,False,
-stuck_pg,1,"{'pg': True, 'aux_voltage_ok': True, 'plug': True, 'clear': True}",A,False,False,False,
-stuck_pg,2,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
-stuck_pg,3,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
+lost_memory,4,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
+lost_memory,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+stuck_pg,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",-,False,True,False,
+stuck_pg,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True, 'clear': True}",A,False,False,False,
+stuck_pg,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
+stuck_pg,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
 stuck_pg,4,{'plug': True},A,False,False,False,
-stuck_pg,5,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-invalid_pg,0,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-invalid_pg,1,"{'pg': True, 'aux_voltage_ok': True, 'plug': True, 'pg_valid': False}",A,False,False,False,
-invalid_pg,2,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
+stuck_pg,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+invalid_pg,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+invalid_pg,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True, 'pg_valid': False}",A,False,False,False,
+invalid_pg,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
 invalid_pg,3,{'plug': True},A,False,False,False,
-invalid_pg,4,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+invalid_pg,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
 false_pg,0,"{'plug': True, 'pg': True}",A,False,False,False,
-false_pg,1,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
+false_pg,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",A,False,False,False,
 false_pg,2,{'plug': True},A,False,False,False,
-false_pg,3,"{'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
-wrong_id,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-wrong_id,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-wrong_id,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
-wrong_id,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
-wrong_id,4,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-wrong_id,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
-wrong_id,6,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
-wrong_id,7,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 2}",A,True,False,False,
-stale_done,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-stale_done,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-stale_done,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1, 'done_valid': False}",A,True,False,False,
-stale_done,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
-pre_not_closed,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-pre_not_closed,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
-pre_not_closed,2,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': True, 'done': True, 'done_id': 1}",A,True,False,False,
-pre_not_closed,3,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
-restart_replay,0,"{'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
-restart_replay,1,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+false_pg,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'plug': True}",AC,False,False,False,
+wrong_id,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+wrong_id,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+wrong_id,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+wrong_id,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+wrong_id,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+wrong_id,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
+wrong_id,6,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
+wrong_id,7,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 2}",A,True,False,False,
+stale_done,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+stale_done,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+stale_done,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1, 'done_valid': False}",A,True,False,False,
+stale_done,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
+pre_not_closed,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+pre_not_closed,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+pre_not_closed,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': True, 'done': True, 'done_id': 1}",A,True,False,False,
+pre_not_closed,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
+restart_replay,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+restart_replay,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
 restart_replay,2,{'restart': True},-,False,True,False,
-restart_replay,3,{'clear': True},A,False,False,False,
-restart_replay,4,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
-restart_replay,5,"{'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
+restart_replay,3,"{'compute_power': True, 'ready_fresh': True, 'clear': True}",A,False,False,False,
+restart_replay,4,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,2
+restart_replay,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,True,False,False,
+qa05_missing_with_aux,0,"{'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+qa05_missing_with_aux,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",A,False,False,False,
+qa05_missing_no_aux,0,{'ap': False},-,False,False,False,
+qa05_missing_no_aux,1,"{'ap': False, 'req': True}",-,False,False,False,
+qa05_missing_no_aux,2,"{'ap': False, 'req': True, 'done': True, 'pre_open': False, 'done_id': 1}",-,False,False,False,
+qa05_stuck_high,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'ap': False}",-,False,True,False,
+qa05_stuck_high,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'ap': False, 'clear': True}",-,False,False,False,
+qa05_stuck_high,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'ap': False, 'req': True}",-,False,False,False,
+qa05_restore_no_aux,0,"{'compute_power': True, 'ready_fresh': True, 'ap': False}",-,False,False,False,
+qa05_restore_no_aux,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'ap': False, 'req': True}",P,False,False,False,1
+qa05_restore_no_aux,2,"{'compute_power': False, 'ready_fresh': True, 'sys_ready': True, 'ap': False, 'req': True}",-,False,False,False,
+qa05_restore_no_aux,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'ap': False, 'req': True}",-,False,False,False,
+qa05_restore_no_aux,4,"{'compute_power': True, 'ready_fresh': True, 'ap': False}",-,False,False,False,
+qa05_restore_no_aux,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'ap': False, 'req': True}",P,False,False,False,2
+qa05_stale_run,0,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa05_stale_run,1,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",PA,False,False,False,1
+qa05_stale_run,2,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'pre_open': False, 'done': True, 'done_id': 1}",MPA,False,False,False,1
+qa05_stale_run,3,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",MAD,False,False,False,1
+qa05_stale_run,4,"{'compute_power': True, 'ready_fresh': False, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,False,False,False,
+qa05_stale_run,5,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True, 'main': True, 'off': False, 'done': True, 'done_id': 1}",A,False,False,False,
+qa05_stale_run,6,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True}",A,False,False,False,
+qa05_stale_run,7,"{'compute_power': True, 'ready_fresh': True, 'sys_ready': True, 'pg': True, 'aux_voltage_ok': True, 'req': True}",A,False,False,False,
+qa05_charge_independent,0,"{'plug': True, 'pg': True, 'aux_voltage_ok': True}",AC,False,False,False,
+qa05_charge_independent,1,"{'plug': True, 'ap': False}",C,False,False,False,
